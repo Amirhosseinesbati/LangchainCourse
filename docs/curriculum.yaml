@@ -1,0 +1,1032 @@
+{
+  "version": "1.0-draft",
+  "language": "Python",
+  "unit_count": 149,
+  "modules": [
+    {
+      "id": "M01",
+      "slug": "python-engineering",
+      "title": "Python & Software Engineering",
+      "book": "تکمیلی",
+      "prerequisites": [],
+      "project": "Python API client",
+      "units": [
+        {
+          "id": "M01.01",
+          "title": "معرفی دوره و محیط توسعه",
+          "status": "pilot_draft"
+        },
+        {
+          "id": "M01.02",
+          "title": "Python مقدماتی و ساختارهای داده",
+          "status": "planned"
+        },
+        {
+          "id": "M01.03",
+          "title": "Python پیشرفته، OOP و اصول طراحی",
+          "status": "planned"
+        },
+        {
+          "id": "M01.04",
+          "title": "Typing، Pydantic و JSON Schema",
+          "status": "planned"
+        },
+        {
+          "id": "M01.05",
+          "title": "Asyncio، Concurrency، HTTP و API",
+          "status": "planned"
+        },
+        {
+          "id": "M01.06",
+          "title": "Git، وابستگی‌ها، pytest و Debugging",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "slug": "llm-foundations",
+      "title": "LLM & Generative AI Foundations",
+      "book": "مقدمه",
+      "prerequisites": [
+        "M01"
+      ],
+      "project": "Attention and sampling lab",
+      "units": [
+        {
+          "id": "M02.01",
+          "title": "تاریخچه AI و مدل‌های بنیادی",
+          "status": "planned"
+        },
+        {
+          "id": "M02.02",
+          "title": "جبر خطی، احتمال و بهینه‌سازی",
+          "status": "planned"
+        },
+        {
+          "id": "M02.03",
+          "title": "Tokenization و BPE",
+          "status": "planned"
+        },
+        {
+          "id": "M02.04",
+          "title": "Language Modeling و Autoregressive Generation",
+          "status": "planned"
+        },
+        {
+          "id": "M02.05",
+          "title": "Transformer و Attention",
+          "status": "planned"
+        },
+        {
+          "id": "M02.06",
+          "title": "Pretraining، SFT، RLHF و DPO",
+          "status": "planned"
+        },
+        {
+          "id": "M02.07",
+          "title": "Inference، Sampling، KV Cache و Quantization",
+          "status": "planned"
+        },
+        {
+          "id": "M02.08",
+          "title": "Reasoning، Multimodality و محدودیت‌ها",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "slug": "prompt-engineering",
+      "title": "LLM Interaction & Prompt Engineering",
+      "book": "مقدمه؛ فصل ۱، ص ۷–۱۵",
+      "prerequisites": [
+        "M01",
+        "M02"
+      ],
+      "project": "Prompt comparison lab",
+      "units": [
+        {
+          "id": "M03.01",
+          "title": "API مستقیم مدل‌ها",
+          "status": "planned"
+        },
+        {
+          "id": "M03.02",
+          "title": "پیام‌ها و نقش‌ها",
+          "status": "planned"
+        },
+        {
+          "id": "M03.03",
+          "title": "Zero-shot و Few-shot",
+          "status": "planned"
+        },
+        {
+          "id": "M03.04",
+          "title": "Decomposition و Self-consistency",
+          "status": "planned"
+        },
+        {
+          "id": "M03.05",
+          "title": "Structured Output و Constrained Generation",
+          "status": "planned"
+        },
+        {
+          "id": "M03.06",
+          "title": "Prompt Evaluation و Versioning",
+          "status": "planned"
+        },
+        {
+          "id": "M03.07",
+          "title": "انتخاب مدل، هزینه و کیفیت",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "slug": "langchain-core",
+      "title": "LangChain Core",
+      "book": "فصل ۱، ص ۱–۲۲",
+      "prerequisites": [
+        "M01",
+        "M03"
+      ],
+      "project": "Structura AI",
+      "units": [
+        {
+          "id": "M04.01",
+          "title": "معماری اکوسیستم و اولین ایجنت ساده",
+          "status": "planned"
+        },
+        {
+          "id": "M04.02",
+          "title": "Chat Models و init_chat_model",
+          "status": "planned"
+        },
+        {
+          "id": "M04.03",
+          "title": "Messages و Content Blocks",
+          "status": "planned"
+        },
+        {
+          "id": "M04.04",
+          "title": "Prompts، Parsers و Structured Output",
+          "status": "planned"
+        },
+        {
+          "id": "M04.05",
+          "title": "Runnable Interface",
+          "status": "planned"
+        },
+        {
+          "id": "M04.06",
+          "title": "LCEL، Composition و Branching",
+          "status": "planned"
+        },
+        {
+          "id": "M04.07",
+          "title": "Streaming، Async، Batch، Retry و Fallback",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "slug": "tools-integrations",
+      "title": "Tools & Integrations",
+      "book": "فصل ۶، ص ۱۳۵–۱۵۳",
+      "prerequisites": [
+        "M04"
+      ],
+      "project": "ToolPilot",
+      "units": [
+        {
+          "id": "M05.01",
+          "title": "Tool Calling در برابر اجرای واقعی",
+          "status": "planned"
+        },
+        {
+          "id": "M05.02",
+          "title": "ساخت ابزار Python و @tool",
+          "status": "planned"
+        },
+        {
+          "id": "M05.03",
+          "title": "Tool Schema و ToolMessage",
+          "status": "planned"
+        },
+        {
+          "id": "M05.04",
+          "title": "حلقه دستی Model–Tool و مدیریت خطا",
+          "status": "planned"
+        },
+        {
+          "id": "M05.05",
+          "title": "Web، API، SQL و Files",
+          "status": "planned"
+        },
+        {
+          "id": "M05.06",
+          "title": "Dynamic Tools و Permissions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "slug": "indexing",
+      "title": "Document Ingestion & Indexing",
+      "book": "فصل ۲، ص ۲۳–۵۶",
+      "prerequisites": [
+        "M02",
+        "M04"
+      ],
+      "project": "Bilingual semantic search",
+      "units": [
+        {
+          "id": "M06.01",
+          "title": "Information Retrieval و Knowledge Pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "M06.02",
+          "title": "Parsing، OCR، PDF و جداول",
+          "status": "planned"
+        },
+        {
+          "id": "M06.03",
+          "title": "Chunking و Metadata",
+          "status": "planned"
+        },
+        {
+          "id": "M06.04",
+          "title": "Sparse/Dense Embeddings و Contrastive Learning",
+          "status": "planned"
+        },
+        {
+          "id": "M06.05",
+          "title": "Similarity و Vector Search از پایه",
+          "status": "planned"
+        },
+        {
+          "id": "M06.06",
+          "title": "Vector Stores، HNSW و IVF",
+          "status": "planned"
+        },
+        {
+          "id": "M06.07",
+          "title": "Incremental Indexing و Deduplication",
+          "status": "planned"
+        },
+        {
+          "id": "M06.08",
+          "title": "Multi-vector، Parent-child، RAPTOR و ColBERT",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "slug": "rag-engineering",
+      "title": "Advanced RAG Engineering",
+      "book": "فصل ۳؛ فصل ۱۰، Self-Corrective RAG",
+      "prerequisites": [
+        "M06",
+        "M05"
+      ],
+      "project": "Persian Knowledge Engine",
+      "units": [
+        {
+          "id": "M07.01",
+          "title": "2-Step RAG و پاسخ مستند",
+          "status": "planned"
+        },
+        {
+          "id": "M07.02",
+          "title": "BM25، Dense، Hybrid و MMR",
+          "status": "planned"
+        },
+        {
+          "id": "M07.03",
+          "title": "Query Rewriting، Multi-query و Decomposition",
+          "status": "planned"
+        },
+        {
+          "id": "M07.04",
+          "title": "HyDE، RAG-Fusion و RRF",
+          "status": "planned"
+        },
+        {
+          "id": "M07.05",
+          "title": "Reranking و Late Interaction",
+          "status": "planned"
+        },
+        {
+          "id": "M07.06",
+          "title": "Routing، Metadata Filtering و Text-to-SQL",
+          "status": "planned"
+        },
+        {
+          "id": "M07.07",
+          "title": "Context Compression، Citations و Abstention",
+          "status": "planned"
+        },
+        {
+          "id": "M07.08",
+          "title": "Corrective، Adaptive، Agentic، Graph و Multimodal RAG",
+          "status": "planned"
+        },
+        {
+          "id": "M07.09",
+          "title": "Evaluation، Benchmarking و Freshness",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "slug": "langgraph",
+      "title": "LangGraph Engineering",
+      "book": "فصل‌های ۴، ۵ و ۸",
+      "prerequisites": [
+        "M04",
+        "M05"
+      ],
+      "project": "WorkflowOS",
+      "units": [
+        {
+          "id": "M08.01",
+          "title": "Graph Theory و State Machines",
+          "status": "planned"
+        },
+        {
+          "id": "M08.02",
+          "title": "StateGraph، Nodes و Edges",
+          "status": "planned"
+        },
+        {
+          "id": "M08.03",
+          "title": "Reducers و Channels",
+          "status": "planned"
+        },
+        {
+          "id": "M08.04",
+          "title": "Conditional Edges، Command، Send و Parallel",
+          "status": "planned"
+        },
+        {
+          "id": "M08.05",
+          "title": "Pregel، Supersteps و Functional API",
+          "status": "planned"
+        },
+        {
+          "id": "M08.06",
+          "title": "Persistence، Threads، Checkpointers و Stores",
+          "status": "planned"
+        },
+        {
+          "id": "M08.07",
+          "title": "Streaming، Interrupts، Resume، Time Travel و Fault Tolerance",
+          "status": "planned"
+        },
+        {
+          "id": "M08.08",
+          "title": "Subgraphs، State Migration، Studio و Testing",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "slug": "memory-context",
+      "title": "Memory & Context Engineering",
+      "book": "فصل‌های ۴ و ۱۱",
+      "prerequisites": [
+        "M06",
+        "M08"
+      ],
+      "project": "MemoryMate",
+      "units": [
+        {
+          "id": "M09.01",
+          "title": "Context، State و Memory",
+          "status": "planned"
+        },
+        {
+          "id": "M09.02",
+          "title": "Short-term Memory",
+          "status": "planned"
+        },
+        {
+          "id": "M09.03",
+          "title": "Long-term، Semantic، Episodic و Procedural Memory",
+          "status": "planned"
+        },
+        {
+          "id": "M09.04",
+          "title": "Trimming، Summarization و Compression",
+          "status": "planned"
+        },
+        {
+          "id": "M09.05",
+          "title": "Storage، Retrieval، Update و Consolidation",
+          "status": "planned"
+        },
+        {
+          "id": "M09.06",
+          "title": "Context Engineering، Offloading و Token Budget",
+          "status": "planned"
+        },
+        {
+          "id": "M09.07",
+          "title": "Evaluation، Privacy، Forgetting و Poisoning",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "slug": "agent-patterns",
+      "title": "Agent Architecture & Design Patterns",
+      "book": "فصل‌های ۵–۸",
+      "prerequisites": [
+        "M05",
+        "M08"
+      ],
+      "project": "AgentBench Lab",
+      "units": [
+        {
+          "id": "M10.01",
+          "title": "Autonomy و Reliability",
+          "status": "planned"
+        },
+        {
+          "id": "M10.02",
+          "title": "LLM Call، Chain و Router",
+          "status": "planned"
+        },
+        {
+          "id": "M10.03",
+          "title": "Chaining، Parallelization و Orchestrator-Workers",
+          "status": "planned"
+        },
+        {
+          "id": "M10.04",
+          "title": "Agent Loop و Plan-Do از پایه",
+          "status": "planned"
+        },
+        {
+          "id": "M10.05",
+          "title": "ReAct، Always-call-tool-first و Agentic RAG",
+          "status": "planned"
+        },
+        {
+          "id": "M10.06",
+          "title": "Plan-and-Execute، Replanning و Decomposition",
+          "status": "planned"
+        },
+        {
+          "id": "M10.07",
+          "title": "Reflection، Reflexion و Evaluator-Optimizer",
+          "status": "planned"
+        },
+        {
+          "id": "M10.08",
+          "title": "Search-based Planning و Termination",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "slug": "agent-middleware",
+      "title": "LangChain Agent Runtime & Middleware",
+      "book": "تکمیل فصل‌های ۶–۸",
+      "prerequisites": [
+        "M09",
+        "M10"
+      ],
+      "project": "Commercial agent middleware",
+      "units": [
+        {
+          "id": "M11.01",
+          "title": "create_agent و Harness",
+          "status": "planned"
+        },
+        {
+          "id": "M11.02",
+          "title": "AgentState، Context Schema و Runtime",
+          "status": "planned"
+        },
+        {
+          "id": "M11.03",
+          "title": "Lifecycle Hooks و Middleware",
+          "status": "planned"
+        },
+        {
+          "id": "M11.04",
+          "title": "Model/Tool Wrappers و Custom Middleware",
+          "status": "planned"
+        },
+        {
+          "id": "M11.05",
+          "title": "Dynamic Prompts، Model Routing و Dynamic Tools",
+          "status": "planned"
+        },
+        {
+          "id": "M11.06",
+          "title": "Structured Output Strategies",
+          "status": "planned"
+        },
+        {
+          "id": "M11.07",
+          "title": "Retries، Fallbacks، Limits و Guardrails",
+          "status": "planned"
+        },
+        {
+          "id": "M11.08",
+          "title": "HITL، Streaming و Steering",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "slug": "multi-agent",
+      "title": "Multi-Agent Systems",
+      "book": "فصل ۷، ص ۱۵۵–۱۷۰",
+      "prerequisites": [
+        "M08",
+        "M09",
+        "M10",
+        "M11"
+      ],
+      "project": "ResearchTeam AI",
+      "units": [
+        {
+          "id": "M12.01",
+          "title": "چرا Multi-Agent؟",
+          "status": "planned"
+        },
+        {
+          "id": "M12.02",
+          "title": "Supervisor، Hierarchical و Manager-Worker",
+          "status": "planned"
+        },
+        {
+          "id": "M12.03",
+          "title": "Subagents، Delegation و Context Isolation",
+          "status": "planned"
+        },
+        {
+          "id": "M12.04",
+          "title": "Handoffs، Router و Skills",
+          "status": "planned"
+        },
+        {
+          "id": "M12.05",
+          "title": "Parallel و Async Coordination",
+          "status": "planned"
+        },
+        {
+          "id": "M12.06",
+          "title": "Shared State، Communication و Failure Modes",
+          "status": "planned"
+        },
+        {
+          "id": "M12.07",
+          "title": "Multi-agent Evaluation و Single-agent Baseline",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "slug": "deep-agents",
+      "title": "Deep Agents & Harness Engineering",
+      "book": "تکمیلی",
+      "prerequisites": [
+        "M09",
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "project": "DeepResearch Engine",
+      "units": [
+        {
+          "id": "M13.01",
+          "title": "Deep Agents SDK و create_deep_agent",
+          "status": "planned"
+        },
+        {
+          "id": "M13.02",
+          "title": "Planning و Long-horizon Execution",
+          "status": "planned"
+        },
+        {
+          "id": "M13.03",
+          "title": "Filesystem، Backends و Context Offloading",
+          "status": "planned"
+        },
+        {
+          "id": "M13.04",
+          "title": "Sandboxes، Interpreters و Browser Use",
+          "status": "planned"
+        },
+        {
+          "id": "M13.05",
+          "title": "Skills، Memory، Profiles، Retrieval و OpenWiki",
+          "status": "planned"
+        },
+        {
+          "id": "M13.06",
+          "title": "Static، Dynamic و Async Subagents",
+          "status": "planned"
+        },
+        {
+          "id": "M13.07",
+          "title": "Steering، Rubrics، Middleware و Recovery",
+          "status": "planned"
+        },
+        {
+          "id": "M13.08",
+          "title": "Deep Research، Managed و Self-hosted",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "slug": "agent-protocols",
+      "title": "Agent Protocols & Interoperability",
+      "book": "تکمیلی",
+      "prerequisites": [
+        "M05",
+        "M11"
+      ],
+      "project": "Knowledge MCP server",
+      "units": [
+        {
+          "id": "M14.01",
+          "title": "MCP Architecture، Tools، Resources و Prompts",
+          "status": "planned"
+        },
+        {
+          "id": "M14.02",
+          "title": "MCP Server و Client در Python",
+          "status": "planned"
+        },
+        {
+          "id": "M14.03",
+          "title": "Transport، Sessions، Auth و Security",
+          "status": "planned"
+        },
+        {
+          "id": "M14.04",
+          "title": "A2A، Agent Cards و Tasks",
+          "status": "planned"
+        },
+        {
+          "id": "M14.05",
+          "title": "ACP، AG-UI و Adapters",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "slug": "agentic-product",
+      "title": "Agentic Product & UX Engineering",
+      "book": "فصل‌های ۸ و ۱۱",
+      "prerequisites": [
+        "M10",
+        "M11"
+      ],
+      "project": "Agent UI",
+      "units": [
+        {
+          "id": "M15.01",
+          "title": "Problem، MVP و Success Metrics",
+          "status": "planned"
+        },
+        {
+          "id": "M15.02",
+          "title": "Chatbots و Copilots",
+          "status": "planned"
+        },
+        {
+          "id": "M15.03",
+          "title": "Collaborative Editing، Artifacts و Undo",
+          "status": "planned"
+        },
+        {
+          "id": "M15.04",
+          "title": "Ambient Agents، Triggers و Jobs",
+          "status": "planned"
+        },
+        {
+          "id": "M15.05",
+          "title": "Python UI، Streaming، Streamlit/Gradio",
+          "status": "planned"
+        },
+        {
+          "id": "M15.06",
+          "title": "Trust، Feedback و Product Evaluation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "slug": "evaluation",
+      "title": "LLM & Agent Evaluation",
+      "book": "فصل ۱۰، ص ۲۱۵–۲۵۰",
+      "prerequisites": [
+        "M04"
+      ],
+      "project": "Evaluation harness",
+      "units": [
+        {
+          "id": "M16.01",
+          "title": "Unit، Integration و E2E",
+          "status": "planned"
+        },
+        {
+          "id": "M16.02",
+          "title": "Datasets، Ground Truth، Annotation و Leakage",
+          "status": "planned"
+        },
+        {
+          "id": "M16.03",
+          "title": "Code-based و Human Evaluators",
+          "status": "planned"
+        },
+        {
+          "id": "M16.04",
+          "title": "LLM Judge، Calibration و Pairwise",
+          "status": "planned"
+        },
+        {
+          "id": "M16.05",
+          "title": "RAG Evaluation و Groundedness",
+          "status": "planned"
+        },
+        {
+          "id": "M16.06",
+          "title": "Agent Trajectories و Tool Calls",
+          "status": "planned"
+        },
+        {
+          "id": "M16.07",
+          "title": "LangSmith Experiments و Online/Offline Evals",
+          "status": "planned"
+        },
+        {
+          "id": "M16.08",
+          "title": "Regression، Ablation و Confidence Intervals",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M17",
+      "slug": "agentops",
+      "title": "Observability & AgentOps",
+      "book": "فصل ۱۰، ص ۲۴۷–۲۵۰",
+      "prerequisites": [
+        "M04",
+        "M16"
+      ],
+      "project": "AgentOps Studio",
+      "units": [
+        {
+          "id": "M17.01",
+          "title": "Logs، Metrics، Traces و Spans",
+          "status": "planned"
+        },
+        {
+          "id": "M17.02",
+          "title": "LangSmith Tracing، Tags و Debugging",
+          "status": "planned"
+        },
+        {
+          "id": "M17.03",
+          "title": "Latency، Throughput، Tokens و Cost",
+          "status": "planned"
+        },
+        {
+          "id": "M17.04",
+          "title": "Dashboards، Alerts، SLI/SLO و Incidents",
+          "status": "planned"
+        },
+        {
+          "id": "M17.05",
+          "title": "Feedback، Failure Mining و Regression Data",
+          "status": "planned"
+        },
+        {
+          "id": "M17.06",
+          "title": "Continuous Improvement و Engine",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M18",
+      "slug": "security",
+      "title": "Agent Security & Governance",
+      "book": "فصل ۹، ص ۲۱۳–۲۱۴؛ تکمیلی",
+      "prerequisites": [
+        "M05"
+      ],
+      "project": "Permissioned agent",
+      "units": [
+        {
+          "id": "M18.01",
+          "title": "Threat Modeling و Trust Boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "M18.02",
+          "title": "Prompt Injection، Leakage و Excessive Agency",
+          "status": "planned"
+        },
+        {
+          "id": "M18.03",
+          "title": "Auth، RBAC و Least Privilege",
+          "status": "planned"
+        },
+        {
+          "id": "M18.04",
+          "title": "Sandboxing، Tool Permissions و Approvals",
+          "status": "planned"
+        },
+        {
+          "id": "M18.05",
+          "title": "PII، Isolation، Retention و Secrets",
+          "status": "planned"
+        },
+        {
+          "id": "M18.06",
+          "title": "Model/Tool Gateway و Audit Trails",
+          "status": "planned"
+        },
+        {
+          "id": "M18.07",
+          "title": "Defensive Red Teaming و Supply Chain",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M19",
+      "slug": "deployment",
+      "title": "Production Deployment & Infrastructure",
+      "book": "فصل ۹، ص ۱۹۱–۲۱۴",
+      "prerequisites": [
+        "M08",
+        "M16",
+        "M17",
+        "M18"
+      ],
+      "project": "Deploy agent service",
+      "units": [
+        {
+          "id": "M19.01",
+          "title": "FastAPI Backend",
+          "status": "planned"
+        },
+        {
+          "id": "M19.02",
+          "title": "Linux، Docker و Networking",
+          "status": "planned"
+        },
+        {
+          "id": "M19.03",
+          "title": "PostgreSQL، Redis و Persistent State",
+          "status": "planned"
+        },
+        {
+          "id": "M19.04",
+          "title": "Workers، Queues، Retry و Idempotency",
+          "status": "planned"
+        },
+        {
+          "id": "M19.05",
+          "title": "Agent Server، Assistants، Threads، Runs و Scheduling",
+          "status": "planned"
+        },
+        {
+          "id": "M19.06",
+          "title": "Local، LangSmith و Self-hosted Deployment",
+          "status": "planned"
+        },
+        {
+          "id": "M19.07",
+          "title": "Scaling، Caching، Limits و Backpressure",
+          "status": "planned"
+        },
+        {
+          "id": "M19.08",
+          "title": "CI/CD، Rollback، Backup و Recovery",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M20",
+      "slug": "frontier-research",
+      "title": "Frontier Agentic AI Research",
+      "book": "تکمیلی",
+      "prerequisites": [
+        "M07",
+        "M12",
+        "M13",
+        "M16"
+      ],
+      "project": "Research Reproduction Lab",
+      "units": [
+        {
+          "id": "M20.01",
+          "title": "مطالعه و نقد و بازتولید مقاله",
+          "status": "planned"
+        },
+        {
+          "id": "M20.02",
+          "title": "Advanced Retrieval، GraphRAG و Multimodal",
+          "status": "planned"
+        },
+        {
+          "id": "M20.03",
+          "title": "Reasoning، Test-time Compute و Verification",
+          "status": "planned"
+        },
+        {
+          "id": "M20.04",
+          "title": "Agent Learning و Memory Adaptation",
+          "status": "planned"
+        },
+        {
+          "id": "M20.05",
+          "title": "Long-horizon، Multi-agent و Computer-use Research",
+          "status": "planned"
+        },
+        {
+          "id": "M20.06",
+          "title": "Benchmarks، Ablation و گزارش پژوهشی",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "M21",
+      "slug": "capstone",
+      "title": "Production-grade Agentic Platform",
+      "book": "ترکیبی",
+      "prerequisites": [
+        "M07",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19"
+      ],
+      "project": "AgentOS (پیشنهادی)",
+      "units": [
+        {
+          "id": "M21.01",
+          "title": "Requirements، Architecture و Acceptance Criteria",
+          "status": "planned"
+        },
+        {
+          "id": "M21.02",
+          "title": "Core Service، Knowledge Layer و RAG",
+          "status": "planned"
+        },
+        {
+          "id": "M21.03",
+          "title": "Memory، Agent Runtime و Tools",
+          "status": "planned"
+        },
+        {
+          "id": "M21.04",
+          "title": "Multi-agent، Deep Agents و Access Control",
+          "status": "planned"
+        },
+        {
+          "id": "M21.05",
+          "title": "Evaluation، Observability و Security Tests",
+          "status": "planned"
+        },
+        {
+          "id": "M21.06",
+          "title": "Deployment، Load Testing، Docs و Release",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Lesson standard
+
+Each unit has stable ID, audience, prerequisites, measurable outcomes, source/edition/date and status, concept explanation, worked example, pitfalls, lab and assessment. Produce original Persian notes, teaching script, editable slide source plus reviewed export when applicable, tested code/notebook, exercises and solutions. Core / Deep Dive / Research labels. Do not equate outline with finished video. Mark planned, draft, verified, recorded, released separately. Before recording: source/API checks, run clean environment, review scientific accuracy, typography and accessibility, record commit and dependency versions.

@@ -1,0 +1,328 @@
+{
+  "version": "0.2-draft",
+  "domains": [
+    {
+      "id": "K01",
+      "title": "Python & Software Engineering",
+      "module": "M01",
+      "topics": [
+        "معرفی دوره و محیط توسعه",
+        "Python مقدماتی و ساختارهای داده",
+        "Python پیشرفته، OOP و اصول طراحی",
+        "Typing، Pydantic و JSON Schema",
+        "Asyncio، Concurrency، HTTP و API",
+        "Git، وابستگی‌ها، pytest و Debugging"
+      ],
+      "depth": 1,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K02",
+      "title": "LLM & Generative AI Foundations",
+      "module": "M02",
+      "topics": [
+        "تاریخچه AI و مدل‌های بنیادی",
+        "جبر خطی، احتمال و بهینه‌سازی",
+        "Tokenization و BPE",
+        "Language Modeling و Autoregressive Generation",
+        "Transformer و Attention",
+        "Pretraining، SFT، RLHF و DPO",
+        "Inference، Sampling، KV Cache و Quantization",
+        "Reasoning، Multimodality و محدودیت‌ها"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K03",
+      "title": "LLM Interaction & Prompt Engineering",
+      "module": "M03",
+      "topics": [
+        "API مستقیم مدل‌ها",
+        "پیام‌ها و نقش‌ها",
+        "Zero-shot و Few-shot",
+        "Decomposition و Self-consistency",
+        "Structured Output و Constrained Generation",
+        "Prompt Evaluation و Versioning",
+        "انتخاب مدل، هزینه و کیفیت"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K04",
+      "title": "LangChain Core",
+      "module": "M04",
+      "topics": [
+        "معماری اکوسیستم و اولین ایجنت ساده",
+        "Chat Models و init_chat_model",
+        "Messages و Content Blocks",
+        "Prompts، Parsers و Structured Output",
+        "Runnable Interface",
+        "LCEL، Composition و Branching",
+        "Streaming، Async، Batch، Retry و Fallback"
+      ],
+      "depth": 3,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K05",
+      "title": "Tools & Integrations",
+      "module": "M05",
+      "topics": [
+        "Tool Calling در برابر اجرای واقعی",
+        "ساخت ابزار Python و @tool",
+        "Tool Schema و ToolMessage",
+        "حلقه دستی Model–Tool و مدیریت خطا",
+        "Web، API، SQL و Files",
+        "Dynamic Tools و Permissions"
+      ],
+      "depth": 3,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K06",
+      "title": "Document Ingestion & Indexing",
+      "module": "M06",
+      "topics": [
+        "Information Retrieval و Knowledge Pipeline",
+        "Parsing، OCR، PDF و جداول",
+        "Chunking و Metadata",
+        "Sparse/Dense Embeddings و Contrastive Learning",
+        "Similarity و Vector Search از پایه",
+        "Vector Stores، HNSW و IVF",
+        "Incremental Indexing و Deduplication",
+        "Multi-vector، Parent-child، RAPTOR و ColBERT"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K07",
+      "title": "Advanced RAG Engineering",
+      "module": "M07",
+      "topics": [
+        "2-Step RAG و پاسخ مستند",
+        "BM25، Dense، Hybrid و MMR",
+        "Query Rewriting، Multi-query و Decomposition",
+        "HyDE، RAG-Fusion و RRF",
+        "Reranking و Late Interaction",
+        "Routing، Metadata Filtering و Text-to-SQL",
+        "Context Compression، Citations و Abstention",
+        "Corrective، Adaptive، Agentic، Graph و Multimodal RAG",
+        "Evaluation، Benchmarking و Freshness"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K08",
+      "title": "LangGraph Engineering",
+      "module": "M08",
+      "topics": [
+        "Graph Theory و State Machines",
+        "StateGraph، Nodes و Edges",
+        "Reducers و Channels",
+        "Conditional Edges، Command، Send و Parallel",
+        "Pregel، Supersteps و Functional API",
+        "Persistence، Threads، Checkpointers و Stores",
+        "Streaming، Interrupts، Resume، Time Travel و Fault Tolerance",
+        "Subgraphs، State Migration، Studio و Testing"
+      ],
+      "depth": 3,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K09",
+      "title": "Memory & Context Engineering",
+      "module": "M09",
+      "topics": [
+        "Context، State و Memory",
+        "Short-term Memory",
+        "Long-term، Semantic، Episodic و Procedural Memory",
+        "Trimming، Summarization و Compression",
+        "Storage، Retrieval، Update و Consolidation",
+        "Context Engineering، Offloading و Token Budget",
+        "Evaluation، Privacy، Forgetting و Poisoning"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K10",
+      "title": "Agent Architecture & Design Patterns",
+      "module": "M10",
+      "topics": [
+        "Autonomy و Reliability",
+        "LLM Call، Chain و Router",
+        "Chaining، Parallelization و Orchestrator-Workers",
+        "Agent Loop و Plan-Do از پایه",
+        "ReAct، Always-call-tool-first و Agentic RAG",
+        "Plan-and-Execute، Replanning و Decomposition",
+        "Reflection، Reflexion و Evaluator-Optimizer",
+        "Search-based Planning و Termination"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K11",
+      "title": "LangChain Agent Runtime & Middleware",
+      "module": "M11",
+      "topics": [
+        "create_agent و Harness",
+        "AgentState، Context Schema و Runtime",
+        "Lifecycle Hooks و Middleware",
+        "Model/Tool Wrappers و Custom Middleware",
+        "Dynamic Prompts، Model Routing و Dynamic Tools",
+        "Structured Output Strategies",
+        "Retries، Fallbacks، Limits و Guardrails",
+        "HITL، Streaming و Steering"
+      ],
+      "depth": 3,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K12",
+      "title": "Multi-Agent Systems",
+      "module": "M12",
+      "topics": [
+        "چرا Multi-Agent؟",
+        "Supervisor، Hierarchical و Manager-Worker",
+        "Subagents، Delegation و Context Isolation",
+        "Handoffs، Router و Skills",
+        "Parallel و Async Coordination",
+        "Shared State، Communication و Failure Modes",
+        "Multi-agent Evaluation و Single-agent Baseline"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K13",
+      "title": "Deep Agents & Harness Engineering",
+      "module": "M13",
+      "topics": [
+        "Deep Agents SDK و create_deep_agent",
+        "Planning و Long-horizon Execution",
+        "Filesystem، Backends و Context Offloading",
+        "Sandboxes، Interpreters و Browser Use",
+        "Skills، Memory، Profiles، Retrieval و OpenWiki",
+        "Static، Dynamic و Async Subagents",
+        "Steering، Rubrics، Middleware و Recovery",
+        "Deep Research، Managed و Self-hosted"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K14",
+      "title": "Agent Protocols & Interoperability",
+      "module": "M14",
+      "topics": [
+        "MCP Architecture، Tools، Resources و Prompts",
+        "MCP Server و Client در Python",
+        "Transport، Sessions، Auth و Security",
+        "A2A، Agent Cards و Tasks",
+        "ACP، AG-UI و Adapters"
+      ],
+      "depth": 3,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K15",
+      "title": "Agentic Product & UX Engineering",
+      "module": "M15",
+      "topics": [
+        "Problem، MVP و Success Metrics",
+        "Chatbots و Copilots",
+        "Collaborative Editing، Artifacts و Undo",
+        "Ambient Agents، Triggers و Jobs",
+        "Python UI، Streaming، Streamlit/Gradio",
+        "Trust، Feedback و Product Evaluation"
+      ],
+      "depth": 3,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K16",
+      "title": "LLM & Agent Evaluation",
+      "module": "M16",
+      "topics": [
+        "Unit، Integration و E2E",
+        "Datasets، Ground Truth، Annotation و Leakage",
+        "Code-based و Human Evaluators",
+        "LLM Judge، Calibration و Pairwise",
+        "RAG Evaluation و Groundedness",
+        "Agent Trajectories و Tool Calls",
+        "LangSmith Experiments و Online/Offline Evals",
+        "Regression، Ablation و Confidence Intervals"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K17",
+      "title": "Observability & AgentOps",
+      "module": "M17",
+      "topics": [
+        "Logs، Metrics، Traces و Spans",
+        "LangSmith Tracing، Tags و Debugging",
+        "Latency، Throughput، Tokens و Cost",
+        "Dashboards، Alerts، SLI/SLO و Incidents",
+        "Feedback، Failure Mining و Regression Data",
+        "Continuous Improvement و Engine"
+      ],
+      "depth": 3,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K18",
+      "title": "Agent Security & Governance",
+      "module": "M18",
+      "topics": [
+        "Threat Modeling و Trust Boundaries",
+        "Prompt Injection، Leakage و Excessive Agency",
+        "Auth، RBAC و Least Privilege",
+        "Sandboxing، Tool Permissions و Approvals",
+        "PII، Isolation، Retention و Secrets",
+        "Model/Tool Gateway و Audit Trails",
+        "Defensive Red Teaming و Supply Chain"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K19",
+      "title": "Production Deployment & Infrastructure",
+      "module": "M19",
+      "topics": [
+        "FastAPI Backend",
+        "Linux، Docker و Networking",
+        "PostgreSQL، Redis و Persistent State",
+        "Workers، Queues، Retry و Idempotency",
+        "Agent Server، Assistants، Threads، Runs و Scheduling",
+        "Local، LangSmith و Self-hosted Deployment",
+        "Scaling، Caching، Limits و Backpressure",
+        "CI/CD، Rollback، Backup و Recovery"
+      ],
+      "depth": 3,
+      "status": "mapped; per-topic verification pending"
+    },
+    {
+      "id": "K20",
+      "title": "Frontier Agentic AI Research",
+      "module": "M20",
+      "topics": [
+        "مطالعه و نقد و بازتولید مقاله",
+        "Advanced Retrieval، GraphRAG و Multimodal",
+        "Reasoning، Test-time Compute و Verification",
+        "Agent Learning و Memory Adaptation",
+        "Long-horizon، Multi-agent و Computer-use Research",
+        "Benchmarks، Ablation و گزارش پژوهشی"
+      ],
+      "depth": 4,
+      "status": "mapped; per-topic verification pending"
+    }
+  ]
+}
