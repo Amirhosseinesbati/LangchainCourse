@@ -18,3 +18,6 @@ Use `python scripts/build_module_media.py --module M01 --out build/slides` to re
 
 ## Typography and M02
 Install Vazirmatn regular and bold from the official v33.003 release before building. The renderer now uses this font for Persian, DejaVu Sans for formulas/labels and DejaVu Sans Mono for code. M01 old renders used Noto Sans Arabic; regenerate both M01 and M02. `python scripts/build_module_media.py --module M02 --out build/M02` produces drafts. The media workflow now builds both modules. Verify actual installed/embedded fonts, page count and visual rendering; binary fonts are not in the repo.
+
+## v2 actual lesson files
+Install python-docx==1.2.0, python-pptx==1.0.2, markdown-it-py==3.0.0, LibreOffice Writer/Impress, poppler-utils and Vazirmatn. From repo root run `python scripts/build_lesson_deliverables.py --out build/published`. The staging directory contains real note PDFs and slide PPTX/PDFs at the lesson paths and source/hash manifest. The dedicated workflow publishes these draft files to course/full-production-plan only via a fast-forward push. It performs automated PDF decode, page count, font and source hash checks; human page review is required separately. For notebook verification use the isolated-kernel validator, not root-dependent imports.

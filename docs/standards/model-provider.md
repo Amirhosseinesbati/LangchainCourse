@@ -34,3 +34,6 @@ No live requests, billing checks or account-specific capabilities verified in th
 
 ## Temporary test credentials
 Use a dedicated local temporary key and limited credit; never commit the credential or save it in notebook outputs, logs, artifacts or PRs. Rotate a key disclosed in chat. See [live API test procedure](live-api-testing.md). Live integration tests are never run in public CI. A final audit must cover reachable Git history, releases/artifacts, local secret files, traces and credential revocation by the owner. No absolute deletion guarantee for external systems.
+
+## Owner correction — independent instructional notebooks
+The shared provider module is for reference projects and tests, not notebook imports. Repeat visible minimal AvalAI configuration in each relevant notebook; use environment variables and an explicitly configured private .env path, default disabled. Do not rely on locating repository root. No real credentials in notebook source or committed outputs. See [notebook standard](notebook-standard.md).

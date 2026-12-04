@@ -1,13 +1,14 @@
-# Educational content factory — initial usable source templates
+# Educational content factory v2
 
-Full course gate: no recording until every unit and project is produced, validated, reviewed by instructor, revised and frozen. Internal batch production may proceed without recordings.
+The owner identified three critical deficiencies: notes were Markdown only, slide binaries were absent from the lesson directories, and notebooks delegated the actual learning code to shared/. Stop expansion beyond M05 until remediation of existing 34 units is reviewed.
 
-For each Mxx.yy:
-1. Read relevant book pages and exact primary docs/papers; mark verified evidence, no copied commercial content.
-2. Write original Persian notes and teaching script with measurable objective, intuition, formal explanation, pitfalls, demonstration, exercises and sources.
-3. Produce slides using the visual design system. Editable source and PDF/PPTX exports must be reviewed separately; text templates are not rendered slides.
-4. Use the actual Jupyter notebook template, shared provider settings, offline fixtures and opt-in AvalAI live examples; do not make real requests in CI.
-5. Produce solution, tests, project artifacts where appropriate. Track actual execution and review status per unit.
-6. Cross-check references, prerequisites, terminology, duplicated topics, source paths and recording gate.
+## Required student-facing files for every unit
+- notes.fa.pdf — actual readable Persian handout (Vazirmatn, RTL, page numbers, sources); notes.fa.md is an authoring source, not a substitute.
+- slides/lecture.pptx — actual editable presentation; slides/lecture.pdf — actual PDF presentation. slides/lecture.json is a regeneration source, not a substitute.
+- notebooks/lab.ipynb — independently runnable teaching notebook(s), with definitions, examples, datasets, experiments and exercises inside the file.
+- exercises.md, solutions.md, references.md and README with direct links; teaching plan and instructor material kept as appropriate.
+- For advanced projects: project code, tests, datasets and reproducible setup distinct from instructional notebooks.
 
-Templates in templates/lesson: README, notes, plan, references, exercises, slides source, notebook source, assessment and teacher guide outline (public-safe generic template only). Private instructor notes need separate private storage. Rendered slides and automated document build pipeline remain pending.
+Write original Persian content using reviewed book passages and current primary sources; distinguish retrieved excerpts from full review. Each deliverable must be available as a tracked file in its unit directory, not solely as a transient GitHub Actions artifact. Keep editable sources for updates. The media builder renders PDFs and slides, validates page counts and font presence, writes a source/hash manifest, and publishes draft binaries only to the development branch. Human visual inspection is still required. Use meaningful diagrams and worked numerical examples; do not inflate page counts.
+
+Before accepting a unit: independent kernel execution, source check, detailed educational review, visual review of each exported page, and document version evidence. CI failures block acceptance. Repeated local teaching code is permitted. Reuse shared code only in projects or reference implementations, not to hide key learning steps. No recording before global instructor review and content freeze.

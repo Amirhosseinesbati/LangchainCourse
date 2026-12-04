@@ -16,3 +16,6 @@ Use Vazirmatn (SIL OFL 1.1; reference release v33.003) for Persian text in all p
 
 ## Rich teaching visual standards
 A lesson should start with a problem, include a worked example, connect mathematical and computational views, demonstrate mistakes and trade-offs, end with a measurable exercise. Use charts from reproducible numerical examples, editable matrices, diagrams, formulas and concise captions as appropriate. Do not fabricate experimental results, decorate without purpose, or pack entire notes into slides. Distinguish toy examples from real model measurements. Formula, bar and matrix types added to the renderer; inspect all rendered slides and PDF font inventory before final approval. Rebuild previous modules to apply the shared typography.
+
+## Actual deliverables (owner correction)
+Persian handout PDF, slide PPTX and slide PDF must be tracked in every lesson folder. Build the handout with Vazirmatn and RTL, readable margins and page numbering; preserve code in LTR mono and references. Export sources remain versioned for reproducibility. Automated page renders/font checks do not replace human visual review. The previous binary-free branch was not an acceptable delivery.
