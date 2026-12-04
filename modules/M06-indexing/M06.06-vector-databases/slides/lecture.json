@@ -1,0 +1,126 @@
+{
+  "id": "M06.06",
+  "slides": [
+    {
+      "type": "title",
+      "title": "مهندسی پایگاه برداری و ANN",
+      "tag": "M06.06 · Vector Databases",
+      "body": "exact و ANN را روی FAISS، Qdrant و PostgreSQL مقایسه و PGVectorStore جدید را واقعاً راه‌اندازی کنید."
+    },
+    {
+      "type": "flow",
+      "title": "جریان مسئله",
+      "items": [
+        [
+          "Corpus",
+          "بردارهای عددی"
+        ],
+        [
+          "Exact",
+          "oracle"
+        ],
+        [
+          "ANN",
+          "HNSW / IVF"
+        ],
+        [
+          "Compare",
+          "Recall / latency"
+        ]
+      ],
+      "body": "شاهد، نتیجه و منشأ را جدا از نمایش عددی حفظ کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "Library، database و index",
+      "items": [
+        "FAISS کتابخانه ایندکس و جست‌وجو است، Qdrant موتور برداری مستقل و pgvector افزونه PostgreSQL است.",
+        "نوع ایندکس را جدا از محصول انتخاب کنید.",
+        "pgvector امکان ترکیب SQL، تراکنش و metadata با بردار را می‌دهد.",
+        "برای پروژه اصلی PostgreSQL مسیر persistence است."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "HNSW و IVF",
+      "items": [
+        "HNSW گراف همسایگی چندلایه است؛ ef_search بزرگ‌تر معمولاً recall و latency را افزایش می‌دهد.",
+        "IVF فضا را به خوشه‌ها تقسیم و زیرمجموعه‌ای از lists را جست‌وجو می‌کند؛ probes و کیفیت training مهم‌اند.",
+        "Exact oracle برای ANN recall لازم است."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Benchmark معتبر",
+      "items": [
+        "داده seeded عددی برای عملکرد الگوریتم است و نماینده کیفیت semantic نیست.",
+        "واحد سنجش Recall@k اشتراک شناسه‌های ANN با exact تقسیم بر k است، نه relevance انسانی.",
+        "زمان ساخت، query latency و تعداد داده را ثبت کنید؛ warmup و repeated runs در محیط ثابت لازم است."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "PostgreSQL و API جدید",
+      "items": [
+        "کتاب از PGVector قدیمی استفاده می‌کند؛ پروژه upstream از نسخه 0.0.14 آن را deprecated کرده است.",
+        "PGEngine و PGVectorStore مسیر جدیدند.",
+        "پورت میزبان 5433 در آزمایش قبلی کاربر، پورت داخل container 5432 است؛ این دو را اشتباه نگیرید.",
+        "از table اختصاصی و credentials محیطی استفاده کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "فیلتر و ایندکس",
+      "items": [
+        "pgvector operator <=> فاصله cosine است؛ index باید operator class سازگار داشته باشد.",
+        "SQL EXPLAIN ANALYZE نشان می‌دهد planner واقعاً چه مسیری رفته است.",
+        "فیلتر metadata ممکن است recall ANN را تغییر دهد؛ overfetch یا iterative scan با آزمون و نسخه مناسب بررسی شود.",
+        "داده آموزشی کوچک برای نتیجه‌گیری مقیاس کافی نیست."
+      ]
+    },
+    {
+      "type": "code",
+      "title": "شروع آزمایش مستقل",
+      "code": "import random,time,statistics\nfrom math import sqrt\nrng=random.Random(42)\ndef unit(v):\n    norm=sqrt(sum(x*x for x in v))\n    return [x/norm for x in v]\ndim=32",
+      "body": "قطعه آغازین؛ اجرای کامل و آزمون‌ها در lab.ipynb."
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش و مشاهده",
+      "items": [
+        "۱. oracle و داده عددی بازتولیدپذیر",
+        "۲. اندازه‌گیری مستقل از سرویس",
+        "۳. FAISS واقعی: Flat، HNSW و IVF",
+        "۴. Qdrant واقعی در local mode (نه benchmark سرور)",
+        "۵. PostgreSQL و pgvector واقعی"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین مستقل",
+      "items": [
+        "efSearch را در FAISS تغییر دهید و recall و latency را با exact مقایسه کنید.",
+        "Qdrant local را با PostgreSQL مقایسه کنید؛ محدودیت local mode را توضیح دهید.",
+        "روی جدول موقت pgvector، EXPLAIN را قبل و بعد از index ثبت و recall را حساب کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "معیار بررسی پاسخ",
+      "items": [
+        "پارامتر را به صورت sweep با چند query و seed ثابت تغییر دهید؛ سرعت بهتر بدون سنجش recall کافی نیست.",
+        "local Qdrant برای API و فیلتر مفید است، اما نماینده معماری server/distributed و HNSW واقعی نیست.",
+        "ممکن است planner در dataset کوچک seq scan انتخاب کند؛ forced index یک آزمایش کنترل‌شده است نه توصیه production."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۲، صفحات ۳۹–۴۳.",
+        "مستندات و پژوهش‌های اصلی در references.md.",
+        "اجرای خارجی و رندر نیازمند تأیید جداگانه است."
+      ]
+    }
+  ]
+}

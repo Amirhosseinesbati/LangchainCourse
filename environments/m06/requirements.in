@@ -1,0 +1,16 @@
+# Candidate dependencies; not a resolved or verified lock.
+# Use a dedicated Python 3.12 environment. Install foundation direct inputs first.
+-r ../m04/requirements.in
+-r ../notebooks.in
+langchain-community
+langchain-text-splitters
+langchain-postgres>=0.0.14
+psycopg[binary]>=3,<4
+pgvector
+pypdf
+reportlab
+numpy
+scikit-learn
+faiss-cpu
+qdrant-client
+Pillow

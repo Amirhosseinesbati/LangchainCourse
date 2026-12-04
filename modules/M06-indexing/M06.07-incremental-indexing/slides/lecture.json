@@ -1,0 +1,126 @@
+{
+  "id": "M06.07",
+  "slides": [
+    {
+      "type": "title",
+      "title": "مهندسی Incremental Indexing",
+      "tag": "M06.07 · Index Lifecycle",
+      "body": "همگام‌سازی تکرارپذیر منبع، نسخه و رکوردهای ایندکس با update/delete ایمن و PostgreSQL transactional بسازید."
+    },
+    {
+      "type": "flow",
+      "title": "جریان مسئله",
+      "items": [
+        [
+          "Snapshot",
+          "ورودی کامل یا scoped"
+        ],
+        [
+          "Hash",
+          "تشخیص تغییر"
+        ],
+        [
+          "Diff",
+          "insert/update/delete/skip"
+        ],
+        [
+          "Commit",
+          "همگام‌سازی"
+        ]
+      ],
+      "body": "شاهد، نتیجه و منشأ را جدا از نمایش عددی حفظ کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "هزینه و stale data",
+      "items": [
+        "هر اجرای کامل embedding هزینه دارد و ممکن است رکورد تکراری ایجاد کند.",
+        "منبع، نسخه، hash قطعه و fingerprint مدل باید جدا ثبت شوند.",
+        "تغییر metadata که بر جست‌وجو یا ACL اثر دارد هم تغییر واقعی محسوب می‌شود."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Diff قبل از write",
+      "items": [
+        "snapshot کامل را با state موجود مقایسه کنید.",
+        "insert برای کلید جدید، update برای fingerprint متفاوت، skip برای بدون تغییر و delete برای کلید حذف‌شده.",
+        "برای batch ناقص فقط sourceهای مشخص را update کنید؛ نبود یک سند در batch ناقص به معنی حذف نیست."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Idempotency",
+      "items": [
+        "اجرای دوباره snapshot یکسان نباید write اضافی داشته باشد.",
+        "شناسه پایدار و unique constraint از تکرار جلوگیری می‌کنند.",
+        "نگه داشتن ACL و نسخه در fingerprint اهمیت دارد.",
+        "در پروژه واقعی content-addressed embedding cache می‌تواند بین منابع مشابه reuse کند، اما مجوز نباید اشتباه ادغام شود."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Transaction و concurrency",
+      "items": [
+        "Embedding خارجی را پیش از transaction کوتاه آماده کنید؛ transaction برای هماهنگی رکوردها لازم است.",
+        "نسخه منبع یا lock برای جلوگیری از overwrite همزمان استفاده شود.",
+        "failure باید rollback شود.",
+        "این نمونه یک writer دارد؛ concurrency چندنویسنده نیاز به کنترل اضافه دارد."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "RecordManager و cleanup",
+      "items": [
+        "کتاب API index و RecordManager با cleanup incremental/full را آموزش می‌دهد.",
+        "incremental داده قدیمی همان source را پاک می‌کند؛ full حذف global براساس snapshot کامل انجام می‌دهد.",
+        "مسیر مستقل SQL در درس، semantics همین مسئله را آشکار می‌کند.",
+        "حذف بدون scope و نبود snapshot کامل خطرناک است."
+      ]
+    },
+    {
+      "type": "code",
+      "title": "شروع آزمایش مستقل",
+      "code": "import hashlib,json\ndef fingerprint(record,model=\"text-embedding-3-small\",split=\"recursive-v1\"):\n    raw=json.dumps({\"record\":record,\"model\":model,\"split\":split},sort_keys=True,ensure_ascii=False)\n    return hashlib.sha256(raw.encode()).hexdigest()\noriginal={\"returns\":{\"text\":\"مرجوعی هفت روز\",\"acl\":\"public\"},\n          \"warranty\":{\"text\":\"ضمانت دوازده ماه\",\"acl\":\"public\"}}\nchanged={\"returns\":{\"text\":\"مرجوعی ده روز\",\"acl\":\"public\"},",
+      "body": "قطعه آغازین؛ اجرای کامل و آزمون‌ها در lab.ipynb."
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش و مشاهده",
+      "items": [
+        "۱. snapshot و hash پایدار",
+        "۲. plan بدون side effect",
+        "۳. invariants",
+        "۴. PostgreSQL واقعی؛ atomic write و rollback",
+        "۵. اتصال embedding به lifecycle"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین مستقل",
+      "items": [
+        "متن یک سند را بدون تغییر شناسه عوض کنید و برنامه write را بررسی کنید.",
+        "یک batch ناقص بفرستید و نشان دهید رکورد unrelated حذف نمی‌شود.",
+        "داخل تراکنش خطا ایجاد کنید و ثابت کنید state قبلی باقی است."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "معیار بررسی پاسخ",
+      "items": [
+        "fingerprint جدید باید update ایجاد کند؛ اجرای مجدد skip است.",
+        "full=False حذف را غیرفعال می‌کند؛ برای incremental source-specific در production scope صریح لازم است.",
+        "در savepoint خطا را ایجاد و بعد از rollback تعداد و محتوا را بررسی کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۲، صفحات ۴۴–۴۸.",
+        "مستندات و پژوهش‌های اصلی در references.md.",
+        "اجرای خارجی و رندر نیازمند تأیید جداگانه است."
+      ]
+    }
+  ]
+}

@@ -1,16 +1,16 @@
 # M06 — Document Ingestion & Indexing Engineering
 
-وضعیت: تولید آغاز شده؛ ۱ از ۸ درس دارای سورس کامل پیش‌نویس. پذیرش و رندر مستقل جدا ثبت می‌شود. فصل ۲ کتاب Learning LangChain، صفحات چاپی ۲۳–۵۶ مبنا؛ مستندات و پژوهش‌های جدید مکمل.
+وضعیت: پیش‌نویس سورس ۸ درس و پروژه آموزشی؛ نتایج CI، اجرای خارجی و بازبینی رسانه مستقل از این وضعیت‌اند. فصل ۲ Learning LangChain، صفحات چاپی ۲۳–۵۶ مبنا؛ مستندات و پژوهش‌های جدید مکمل.
 
-| درس | دامنه و تمرین اصلی |
+| درس | دامنه |
 |---|---|
-| [M06.01](M06.01-ir-knowledge-pipeline/README.md) | IR، Document، inverted index، ارزیابی واقعی محلی |
-| M06.02 | Parsing واقعی متن/PDF/جدول و OCR، حفظ provenance |
-| M06.03 | Chunking و metadata؛ مقایسه اندازه و overlap |
-| M06.04 | Sparse/Dense Embeddings، contrastive learning و فراخوانی embedding واقعی |
-| M06.05 | cosine/dot/L2، رتبه‌بندی برداری از پایه و InMemoryVectorStore |
-| M06.06 | FAISS/pgvector/Qdrant، HNSW/IVF و tradeoff با اندازه‌گیری |
-| M06.07 | Incremental Indexing، deduplication، update/delete و version |
-| M06.08 | Multi-vector، Parent-child، RAPTOR و ColBERT؛ اجرای واقعی قابل تفکیک از مرور مقاله |
+| [M06.01](M06.01-ir-knowledge-pipeline/README.md) | IR، Document، inverted index |
+| [M06.02](M06.02-document-parsing/README.md) | مهندسی استخراج و خواندن اسناد |
+| [M06.03](M06.03-chunking-metadata/README.md) | مهندسی Chunking و Metadata |
+| [M06.04](M06.04-embedding-models/README.md) | مدل‌های Embedding؛ از Sparse تا Dense |
+| [M06.05](M06.05-vector-search/README.md) | مهندسی Vector Search |
+| [M06.06](M06.06-vector-databases/README.md) | مهندسی پایگاه برداری و ANN |
+| [M06.07](M06.07-incremental-indexing/README.md) | مهندسی Incremental Indexing |
+| [M06.08](M06.08-advanced-indexing/README.md) | معماری‌های پیشرفته Indexing |
 
-پروژه ماژول: هسته موتور جست‌وجوی دوزبانه دانش سازمانی، مرحله اول Persian Knowledge Engine. تکمیل پروژه پس از درس‌های مربوط. Python only. هر نوت‌بوک مستقل، هر فراخوانی خارجی مستقیم و مشخص، بدون پیش‌شرط پنهان، کلید خصوصی و بدون fallback. قبل از ضبط همه ۱۴۹ درس باید آماده و توسط مدرس بازبینی شوند.
+[پروژه ماژول](project/README.md): Persian Knowledge Engine. Python only. نوت‌بوک‌ها مستقل، فراخوانی خارجی مستقیم، بدون shared، fallback یا secret. قبل از ضبط همه ۱۴۹ درس باید آماده و توسط مدرس بازبینی شوند. M06.01 بدون تغییر حفظ شد.
