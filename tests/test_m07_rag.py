@@ -47,3 +47,15 @@ class RAGTests(unittest.TestCase):
                 return [row("a","return seven days")]
         def generate(q,rows): return Answer(claims=[Claim(text="secret",source_id="b",quote="secret")])
         self.assertTrue(RAGEngine(Store(),generate).ask("return","a").abstained)
+
+
+    def test_exact_quote_does_not_authorize_false_paraphrase(self):
+        class Store:
+            def search(self,*args,**kwargs):
+                return [row("policy","مهلت مرجوعی هفت روز است")]
+        def generate(*args):
+            return Answer(claims=[Claim(text="مهلت ده روز است",
+                                       source_id="policy",quote="هفت روز")])
+        answer=RAGEngine(Store(),generate).ask("مهلت چیست؟","shop")
+        self.assertFalse(answer.abstained)
+        self.assertEqual(answer.claims,[Claim(text="هفت روز",source_id="policy",quote="هفت روز")])

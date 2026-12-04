@@ -7,3 +7,8 @@ Scope: approved curriculum M07.01–09; Learning LangChain chapter 3 (printed pa
 All nine lesson source packages and standalone notebooks; source slides, Persian notes, teacher guides, exercises and solutions. Separate project notebook and persistent RAG layer over M06 KnowledgeStore with structured claim/quote schema, evidence budget, scope and abstention. Local lexical retrieval, manual geometry examples, real SQLite and LangGraph workflow; real paid/model and network cells marked skip-execution in offline CI. Model outputs not simulated. Tests defined first at commit 7250c24cae067998739fff66b5382b9671b6fb93. Observe RED and GREEN separately. Course media matrix includes M07; existing publication workflow publishes draft binaries only.
 
 Open gates: actual CI, isolated notebooks, draft media publishing and page-level inspection, live AvalAI embedding/chat/structured output/tool/vision, cross-encoder model download and quality, actual project PostgreSQL+provider end-to-end, deep source audit and instructor review. Project baseline hybrid only; advanced labs independent. CRAG/Adaptive/Graph/Multimodal examples limited teaching implementations, not full replications. Quote validation not entailment, no production security guarantee. Freeze remains NO-GO.
+
+
+## Gate: a citation is not entailment
+
+The runnable engine displays exact evidence excerpts, not generated paraphrases. The regression case pairs a valid Persian quote saying seven days with an invalid claim saying ten; only the cited excerpt may be displayed. This does not certify relevance, conflict resolution or semantic groundedness. The provider path remains unverified.

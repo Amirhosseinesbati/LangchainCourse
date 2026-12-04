@@ -39,7 +39,13 @@ class RAGEngine:
         if not question.strip() or not tenant: raise ValueError("query and scope required")
         evidence=pack(self.store.search(question,tenant,internal,k,mode),self.budget)
         if not evidence: return Answer(abstained=True)
-        return validate_answer(self.generate(question,evidence),evidence)
+        validated=validate_answer(self.generate(question,evidence),evidence)
+        if validated.abstained:
+            return validated
+        # A valid quote does not prove a separate paraphrase. The bundled
+        # project exposes extractive answers until an entailment gate exists.
+        return Answer(claims=[Claim(text=c.quote, source_id=c.source_id, quote=c.quote)
+                             for c in validated.claims])
 
 def model_generator(model):
     from langchain_core.prompts import ChatPromptTemplate
