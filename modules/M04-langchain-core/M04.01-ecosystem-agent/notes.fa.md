@@ -82,8 +82,12 @@ agent = create_agent(
     model=model, tools=[read_stock],
     system_prompt="Use the inventory tool for stock questions. Never invent quantities.",
 )
+sku = "BOOK"
 state = agent.invoke(
-    {"messages":[{"role":"user","content":"How many BOOK items are available?"}]},
+    {"messages": [{
+        "role": "user",
+        "content": f"How many {sku} items are available?",
+    }]},
     config={"recursion_limit":8},
 )
 for message in state["messages"]:
@@ -99,7 +103,17 @@ for message in state["messages"]:
 ```python
 tool_results = [m for m in state["messages"] if m.type == "tool"]
 print("Actual tool results:", [m.content for m in tool_results])
-print("Tool read correct:", any(m.content == "3" for m in tool_results))
+inventory_call_ids = {
+    call["id"]
+    for message in state["messages"] if message.type == "ai"
+    for call in message.tool_calls
+    if call["name"] == read_stock.name and call["args"] == {"sku": sku}
+}
+expected = str(lookup(sku))
+print("Tool read correct:", any(
+    m.tool_call_id in inventory_call_ids and m.content == expected
+    for m in tool_results
+))
 print("Final answer:", state["messages"][-1].content)
 ```
 

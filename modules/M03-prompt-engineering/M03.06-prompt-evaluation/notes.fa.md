@@ -87,6 +87,7 @@ def ask(messages, limit=120):
     return choice.message.content.strip(), response.usage
 from collections import Counter
 truth = [label for _,label in dataset]
+experiment = None
 predictions = {}
 for name, prompt in prompts.items():
     predicted = []
@@ -100,6 +101,17 @@ for name, prompt in prompts.items():
 for i,(before,after) in enumerate(zip(predictions["v1"],predictions["v2"])):
     if before != after:
         print("Changed", dataset[i], before, after)
+
+from hashlib import sha256
+experiment = {
+    "dataset": "ticket-toy-v1",
+    "model": MODEL,
+    "status": "executed",
+    "scores": {name: accuracy(truth, values)
+               for name, values in predictions.items()},
+    "prompt_sha256": {name: sha256(prompt.encode("utf-8")).hexdigest()
+                      for name, prompt in prompts.items()},
+}
 ```
 
 ### گزارش و شرط پذیرش
@@ -107,10 +119,10 @@ for i,(before,after) in enumerate(zip(predictions["v1"],predictions["v2"])):
 از داده کوچک نتیجه قطعی نگیرید. نام مدل، نسخه prompt، شناسه داده و وضعیت live را ثبت کنید.
 
 ```python
-experiment = {"dataset":"ticket-toy-v1", "model":MODEL,
-              "status":"executed",
-              "metric":"accuracy including invalid outputs"}
-print(experiment)
+if globals().get("experiment") is None:
+    print("Comparison not completed. Run both prompt versions first.")
+else:
+    print(experiment)
 ```
 
 ## خودآزمایی

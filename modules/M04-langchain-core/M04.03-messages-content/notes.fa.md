@@ -78,8 +78,13 @@ from io import BytesIO
 import base64
 image = Image.new("RGB", (480, 320), "white")
 draw = ImageDraw.Draw(image)
-draw.rectangle((100, 160, 190, 280), fill="#B44C42")
-draw.rectangle((280, 50, 370, 280), fill="#2949AC")
+red_top, blue_top, bottom = 160, 50, 280
+draw.rectangle((100, red_top, 190, bottom), fill="#B44C42")
+draw.rectangle((280, blue_top, 370, bottom), fill="#2949AC")
+if red_top == blue_top:
+    reference = "tie"
+else:
+    reference = "red" if red_top < blue_top else "blue"
 display(image)
 buffer = BytesIO()
 image.save(buffer, format="PNG")
@@ -90,12 +95,12 @@ data_url = (
 message = HumanMessage(content=[
     {
         "type": "text",
-        "text": "Which bar is taller, red or blue? Answer one color.",
+        "text": "Which bar is taller, red or blue? Answer red, blue, or tie.",
     },
     {"type":"image_url","image_url":{"url":data_url}},
 ])
 vision_answer = model.invoke([message])
-print("Answer:", vision_answer.content, "| Reference: blue")
+print("Answer:", vision_answer.content, "| Reference:", reference)
 ```
 
 ### ارتباط شناسه ابزار

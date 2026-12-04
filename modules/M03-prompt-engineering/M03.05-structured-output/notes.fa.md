@@ -82,8 +82,15 @@ for raw in ['{"category":"other","urgent":"false"}',
 مدل و پرسش یکسان هستند؛ فقط response_format تغییر می‌کند. اگر قابلیت schema پشتیبانی نشود، خطای واقعی را ثبت کنید.
 
 ```python
-messages = [{"role":"system","content":"Return a JSON object with category (billing, technical, other) and urgent (boolean)."},
-            {"role":"user","content":"رمز ورود را فراموش کرده‌ام؛ فوری نیست."}]
+instruction = (
+    "Return a JSON object with category (billing, technical, other) "
+    "and urgent (boolean)."
+)
+messages = [
+    {"role": "system", "content": instruction},
+    {"role": "user", "content": "رمز ورود را فراموش کرده‌ام؛ فوری نیست."},
+]
+expected_category, expected_urgent = "technical", False
 for label, params in [
     ("unconstrained", {}),
     ("strict_schema", {"response_format": {"type":"json_schema","json_schema":{
@@ -98,7 +105,11 @@ for label, params in [
         continue
     try:
         record = Ticket.model_validate_json(choice.message.content)
-        print(label, record.model_dump(), "semantic match:", record.category == "technical" and record.urgent is False)
+        semantic_match = (
+            record.category == expected_category
+            and record.urgent is expected_urgent
+        )
+        print(label, record.model_dump(), "semantic match:", semantic_match)
     except ValidationError:
         print(label, "schema validation failed")
 ```
