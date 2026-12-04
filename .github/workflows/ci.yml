@@ -25,3 +25,12 @@ jobs:
           python -m pip check
       - run: python -m shared.environment
       - run: python -m unittest discover -s tests -v
+      - name: Execute foundation project solutions (local only)
+        run: |
+          python -m projects.orderlab.solution
+          python -m projects.tiny_language_model.solution --tokenizer word
+          python -m projects.tiny_language_model.solution --tokenizer bpe
+          python -m projects.promptbench.solution --method baseline --split dev
+          python -m projects.promptbench.solution --method baseline --split test
+          python -m projects.structura_ai.solution --method regex --split dev
+          python -m projects.toolpilot.solution
