@@ -42,7 +42,7 @@
     },
     {
       "type": "code",
-      "title": "محدودکردن انتظار",
+      "title": "اجرای هم‌زمان دو کار",
       "code": "async def read_item(i):\n    await asyncio.sleep(0.01)\n    return i * 2\nresults = await asyncio.gather(\n    read_item(1), read_item(2))\nprint(results)",
       "body": "انتظار کنترل‌شده برای فهم concurrency؛ آزمایش HTTP واقعی جداست."
     },

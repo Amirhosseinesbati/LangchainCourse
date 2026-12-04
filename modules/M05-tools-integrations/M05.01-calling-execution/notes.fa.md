@@ -94,7 +94,9 @@ else:
 
 ```python
 def reserve_locally(sku, quantity, approved=False):
-    if not approved or type(quantity) is not int or not 1 <= quantity <= stock.get(sku,0):
+    if not approved or type(quantity) is not int:
+        return False
+    if not 1 <= quantity <= stock.get(sku, 0):
         return False
     stock[sku] -= quantity
     return True

@@ -64,7 +64,11 @@ assert not ({x for x,_ in demo} & {x for x,_ in holdout})
 
 ```python
 def build_prompt(ticket, examples=()):
-    messages = [{"role": "system", "content": "Classify as billing, technical, or other. Output only the label."}]
+    instruction = (
+        "Classify as billing, technical, or other. "
+        "Output only the label."
+    )
+    messages = [{"role": "system", "content": instruction}]
     for text, label in examples:
         messages += [{"role": "user", "content": text},
                      {"role": "assistant", "content": label}]

@@ -54,7 +54,7 @@
     },
     {
       "type": "code",
-      "title": "Fallback و callback",
+      "title": "تلاش مجدد محدود با with_retry",
       "code": "attempts = []\ndef flaky(_):\n    attempts.append(1)\n    if len(attempts) == 1:\n        raise TimeoutError('test')\n    return 'recovered'\nretrying = RunnableLambda(flaky).with_retry(\n    retry_if_exception_type=(TimeoutError,),\n    stop_after_attempt=2, wait_exponential_jitter=False)",
       "body": "خطای عمدی محلی برای آموزش retry؛ اجرای stream واقعی جداست."
     },

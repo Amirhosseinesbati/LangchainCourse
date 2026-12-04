@@ -31,6 +31,7 @@ ACCENT = "B44C42"
 PALE = "E6E9F3"
 MUTED = "5C6170"
 PARSER = MarkdownIt("commonmark", {"html": False}).enable("table")
+INLINE_IDENTIFIER = re.compile(r"((?<![\w./])\.env(?:\.[A-Za-z0-9_-]+)?(?![\w./])|(?<![\w@])@[A-Za-z_]\w*|\b\d{4}-\d{2}-\d{2}\b|\bM\d{2}\.\d{2}\b)")
 
 
 def sha(path):
@@ -86,6 +87,8 @@ def style_paragraph(p, *, rtl=True, heading=False, code=False):
     f.space_after = Pt(8 if not code else 4)
     f.line_spacing = 1.42 if not code else 1.16
     f.widow_control = True
+    if code:
+        f.keep_together = True
     if heading:
         f.keep_with_next = True
         f.space_before = Pt(12)
@@ -98,11 +101,15 @@ def render_inline(p, token, *, size=12, bold=False, color=INK):
     for child in token.children or []:
         kind = child.type
         if kind == "text":
-            add_text(p, child.content, size=size, bold=strong, italic=emph, color=color)
+            for segment in INLINE_IDENTIFIER.split(child.content):
+                if INLINE_IDENTIFIER.fullmatch(segment):
+                    # LibreOffice otherwise moves leading punctuation across the identifier.
+                    segment = f"\u200e{segment}\u200e"
+                add_text(p, segment, size=size, bold=strong, italic=emph, color=color)
             if links:
                 links[-1][1] += child.content
         elif kind == "code_inline":
-            add_text(p, child.content, size=max(9, size-1), code=True, color=TEAL)
+            add_text(p, f"\u200e{child.content}\u200e", size=max(9, size-1), code=True, color=TEAL)
         elif kind in ("softbreak", "hardbreak"):
             p.add_run().add_break() if kind == "hardbreak" else add_text(p, " ", size=size)
         elif kind == "strong_open":
@@ -145,6 +152,7 @@ def render_table(doc, tokens):
     table.style = "Table Grid"
     xml(table._tbl.tblPr, "bidiVisual", val="1")
     for r, values in enumerate(rows):
+        xml(table.rows[r]._tr.get_or_add_trPr(), "cantSplit")
         if len(values) != len(rows[0]):
             raise ValueError("Ragged Markdown table")
         for c, token in enumerate(values):
@@ -261,7 +269,8 @@ def study_figure(doc, slide):
         for label,value in zip(slide["labels"],slide["values"]):
             p=doc.add_paragraph()
             style_paragraph(p,rtl=False)
-            add_text(p,f"{label}: {value:.4g}   ",size=10,bold=True)
+            p.paragraph_format.tab_stops.add_tab_stop(Mm(47))
+            add_text(p, f"{label}: {value:.4g}\t", size=10, bold=True)
             add_text(p,"█"*round(25*value/scale),size=10,color=TEAL)
     else:
         raise ValueError("Unsupported study figure")
@@ -270,7 +279,10 @@ def study_figure(doc, slide):
     add_text(body,slide.get("body",""),size=11,color=MUTED)
     if typ in {"flow","matrix"}:
         for row in table.rows:
-            xml(row._tr.get_or_add_trPr(),"cantSplit")
+            xml(row._tr.get_or_add_trPr(), "cantSplit")
+            for cell in row.cells:
+                for paragraph in cell.paragraphs:
+                    paragraph.paragraph_format.keep_with_next = True
 
 
 def handout(notes, references, unit, out, slides=None):
