@@ -30,7 +30,7 @@ Python 3.12 یا 3.13 و محیط SDK M04 لازم است. نسخه‌های م�
 
 ## ۴. ساده‌ترین فراخوانی واقعی
 
-قطعه زیر همان منطق نوت‌بوک است. برای خوانایی، شرط فعال‌سازی اجرای پولی در این نمایش حذف شده است؛ فقط هنگام اجرای آگاهانه آن را اجرا کنید. در نوت‌بوک، اجرای سلول API به صورت پیش‌فرض False است.
+قطعه زیر همان مسیر مستقیم نوت‌بوک است. اجرای سلول درخواست واقعی و هزینه‌دار ارسال می‌کند؛ پیش از اجرا فایل خصوصی .env و مدل سازگار را تنظیم کنید. CI سلول API را اجرا نمی‌کند.
 
 ```python
 import os
@@ -45,6 +45,7 @@ model = ChatOpenAI(
     model=os.getenv("AVALAI_MODEL", "gpt-4.1-mini"),
     api_key=os.environ["AVALAI_API_KEY"],
     base_url="https://api.avalai.ir/v1",
+    use_responses_api=False,
     max_tokens=120,
     max_retries=0,
     timeout=30,
@@ -79,6 +80,7 @@ factory_model = init_chat_model(
     model_provider="openai",
     api_key=os.environ["AVALAI_API_KEY"],
     base_url="https://api.avalai.ir/v1",
+    use_responses_api=False,
     max_tokens=120,
     max_retries=0,
     timeout=30,
@@ -125,3 +127,7 @@ factory_model = init_chat_model(
 ## مسیر مطالعه بعدی
 
 در درس بعد، ساختار Messages، نقش‌ها و Content Blocks بررسی می‌شود. در درس Runnable، همین رابط فراخوانی را برای اجزای دیگر به کار می‌بریم. این جزوه بر اساس موضوع رابط مدل در فصل نخست کتاب و مستندات رسمی فعلی بازنویسی شده است. جزئیات اتصال AvalAI مکمل کتاب است، نه نقل متن کتاب.
+
+## نکته تکمیلی برای مرور
+
+دو پرسش با یک instance و تنظیمات ثابت داریم: تعریف RAG در یک جمله و توضیح با مثال. factory_model فقط ساخته می‌شود و مسیر آن زنده تأیید نشده؛ در تمرین می‌توان آن را جایگزین مدل کرد، اما در آن صورت دو متغیر را همزمان تغییر ندهید. usage ناموجود صفر نیست. از دو پرسش benchmark کلی نتیجه نگیرید.
