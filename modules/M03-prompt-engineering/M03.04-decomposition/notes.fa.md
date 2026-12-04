@@ -25,24 +25,20 @@
 
 ## راه‌اندازی آزمایش مستقل
 
-در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی و RUN_LIVE=True فقط برای اجرای آگاهانه. حداکثر 5 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
+در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی را تنظیم کنید. اجرای سلول درخواست واقعی و هزینه‌دار ارسال می‌کند؛ Run All نیز هزینه دارد. حداکثر 5 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
 
 ```python
 import os
-RUN_LIVE = False  # Enable only for a paid lab
 MODEL = "gpt-4.1-mini"  # Check availability in your account.
-if RUN_LIVE:
-    from dotenv import load_dotenv
-    from openai import OpenAI
-    load_dotenv(".env", override=False)
-    MODEL = os.getenv("AVALAI_MODEL", MODEL)
-    client = OpenAI(
-        api_key=os.environ["AVALAI_API_KEY"],
-        base_url="https://api.avalai.ir/v1",
-        timeout=30, max_retries=0,
-    )
-else:
-    print("LIVE NOT RUN — no model response generated.")
+from dotenv import load_dotenv
+from openai import OpenAI
+load_dotenv(".env", override=False)
+MODEL = os.getenv("AVALAI_MODEL", MODEL)
+client = OpenAI(
+    api_key=os.environ["AVALAI_API_KEY"],
+    base_url="https://api.avalai.ir/v1",
+    timeout=30, max_retries=0,
+)
 ```
 
 ## پیاده‌سازی نمونه
@@ -64,34 +60,28 @@ assert expected == 2660
 سه درخواست از یک مدل؛ اولین پاسخ baseline مستقیم است. تنوع واقعی تضمین نمی‌شود. نتیجه پرتکرار را با reference مقایسه کنید.
 
 ```python
-if RUN_LIVE:
+def ask(messages, limit=120):
+    response = client.chat.completions.create(
+        model=MODEL, messages=messages,
+        max_completion_tokens=limit,
+    )
+    choice = response.choices[0]
+    if choice.finish_reason != "stop" or not choice.message.content:
+        return None, response.usage
+    return choice.message.content.strip(), response.usage
+from collections import Counter
+answers = []
+for _ in range(3):
+    text, usage = ask([{"role": "user", "content": question}], limit=40)
     try:
-        def ask(messages, limit=120):
-            response = client.chat.completions.create(
-                model=MODEL, messages=messages,
-                max_completion_tokens=limit,
-            )
-            choice = response.choices[0]
-            if choice.finish_reason != "stop" or not choice.message.content:
-                return None, response.usage
-            return choice.message.content.strip(), response.usage
-        from collections import Counter
-        answers = []
-        for _ in range(3):
-            text, usage = ask([{"role": "user", "content": question}], limit=40)
-            try:
-                answers.append(int(text))
-            except (TypeError, ValueError):
-                answers.append(None)
-        valid = Counter(x for x in answers if x is not None)
-        winner = valid.most_common(2)
-        vote = winner[0][0] if winner and (len(winner)==1 or winner[0][1]>winner[1][1]) else None
-        print("Direct:", answers[0], "All:", answers, "Vote:", vote)
-        print("Direct correct:", answers[0] == expected, "Vote correct:", vote == expected)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+        answers.append(int(text))
+    except (TypeError, ValueError):
+        answers.append(None)
+valid = Counter(x for x in answers if x is not None)
+winner = valid.most_common(2)
+vote = winner[0][0] if winner and (len(winner)==1 or winner[0][1]>winner[1][1]) else None
+print("Direct:", answers[0], "All:", answers, "Vote:", vote)
+print("Direct correct:", answers[0] == expected, "Vote correct:", vote == expected)
 ```
 
 ### تفکیک استخراج از حساب
@@ -99,24 +89,18 @@ else:
 دو درخواست دیگر برای استخراج و توضیح نتیجه می‌تواند لازم باشد، ولی این آزمایش فقط یک استخراج واقعی انجام می‌دهد؛ محاسبه محلی است.
 
 ```python
-if RUN_LIVE:
-    try:
-        import json
-        text, usage = ask([{"role":"user","content":question + " Instead of calculating, extract JSON only: quantity, price, discount_percent, shipping (integers)."}])
-        if text is None:
-            print("Extraction incomplete")
-        else:
-            fields = json.loads(text)
-            keys = {"quantity", "price", "discount_percent", "shipping"}
-            if set(fields) != keys or any(type(v) is not int or v < 0 for v in fields.values()) or not 0 <= fields["discount_percent"] <= 100:
-                raise ValueError("Invalid fields")
-            subtotal = fields["quantity"] * fields["price"]
-            computed = subtotal - subtotal * fields["discount_percent"] // 100 + fields["shipping"]
-            print(fields, computed, "correct:", computed == expected)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
+import json
+text, usage = ask([{"role":"user","content":question + " Instead of calculating, extract JSON only: quantity, price, discount_percent, shipping (integers)."}])
+if text is None:
+    print("Extraction incomplete")
 else:
-    print("LIVE NOT RUN — no measured result.")
+    fields = json.loads(text)
+    keys = {"quantity", "price", "discount_percent", "shipping"}
+    if set(fields) != keys or any(type(v) is not int or v < 0 for v in fields.values()) or not 0 <= fields["discount_percent"] <= 100:
+        raise ValueError("Invalid fields")
+    subtotal = fields["quantity"] * fields["price"]
+    computed = subtotal - subtotal * fields["discount_percent"] // 100 + fields["shipping"]
+    print(fields, computed, "correct:", computed == expected)
 ```
 
 ### چرا verifier تنها کافی نیست؟

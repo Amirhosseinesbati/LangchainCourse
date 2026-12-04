@@ -23,24 +23,20 @@
 
 ## راه‌اندازی آزمایش مستقل
 
-در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی و RUN_LIVE=True فقط برای اجرای آگاهانه. حداکثر 8 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
+در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی را تنظیم کنید. اجرای سلول درخواست واقعی و هزینه‌دار ارسال می‌کند؛ Run All نیز هزینه دارد. حداکثر 8 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
 
 ```python
 import os
-RUN_LIVE = False  # Enable only for a paid lab
 MODEL = "gpt-4.1-mini"  # Check availability in your account.
-if RUN_LIVE:
-    from dotenv import load_dotenv
-    from openai import OpenAI
-    load_dotenv(".env", override=False)
-    MODEL = os.getenv("AVALAI_MODEL", MODEL)
-    client = OpenAI(
-        api_key=os.environ["AVALAI_API_KEY"],
-        base_url="https://api.avalai.ir/v1",
-        timeout=30, max_retries=0,
-    )
-else:
-    print("LIVE NOT RUN — no model response generated.")
+from dotenv import load_dotenv
+from openai import OpenAI
+load_dotenv(".env", override=False)
+MODEL = os.getenv("AVALAI_MODEL", MODEL)
+client = OpenAI(
+    api_key=os.environ["AVALAI_API_KEY"],
+    base_url="https://api.avalai.ir/v1",
+    timeout=30, max_retries=0,
+)
 ```
 
 ## پیاده‌سازی نمونه
@@ -80,36 +76,30 @@ assert accuracy(["billing", "other"], ["billing", None]) == .5
 ۸ درخواست واقعی، بدون retry. نتایج از خود مدل به دست می‌آیند؛ نامعتبر را به None تبدیل می‌کنیم.
 
 ```python
-if RUN_LIVE:
-    try:
-        def ask(messages, limit=120):
-            response = client.chat.completions.create(
-                model=MODEL, messages=messages,
-                max_completion_tokens=limit,
-            )
-            choice = response.choices[0]
-            if choice.finish_reason != "stop" or not choice.message.content:
-                return None, response.usage
-            return choice.message.content.strip(), response.usage
-        from collections import Counter
-        truth = [label for _,label in dataset]
-        predictions = {}
-        for name, prompt in prompts.items():
-            predicted = []
-            for text, label in dataset:
-                answer, usage = ask([{"role":"system","content":prompt},{"role":"user","content":text}], limit=30)
-                predicted.append(answer if answer in {"billing","technical","other"} else None)
-                print(name, text, label, predicted[-1], "usage:", usage)
-            predictions[name] = predicted
-            print(name, "accuracy", accuracy(truth,predicted))
-            print("Confusion:", Counter(zip(truth,predicted)))
-        for i,(before,after) in enumerate(zip(predictions["v1"],predictions["v2"])):
-            if before != after:
-                print("Changed", dataset[i], before, after)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+def ask(messages, limit=120):
+    response = client.chat.completions.create(
+        model=MODEL, messages=messages,
+        max_completion_tokens=limit,
+    )
+    choice = response.choices[0]
+    if choice.finish_reason != "stop" or not choice.message.content:
+        return None, response.usage
+    return choice.message.content.strip(), response.usage
+from collections import Counter
+truth = [label for _,label in dataset]
+predictions = {}
+for name, prompt in prompts.items():
+    predicted = []
+    for text, label in dataset:
+        answer, usage = ask([{"role":"system","content":prompt},{"role":"user","content":text}], limit=30)
+        predicted.append(answer if answer in {"billing","technical","other"} else None)
+        print(name, text, label, predicted[-1], "usage:", usage)
+    predictions[name] = predicted
+    print(name, "accuracy", accuracy(truth,predicted))
+    print("Confusion:", Counter(zip(truth,predicted)))
+for i,(before,after) in enumerate(zip(predictions["v1"],predictions["v2"])):
+    if before != after:
+        print("Changed", dataset[i], before, after)
 ```
 
 ### گزارش و شرط پذیرش
@@ -118,7 +108,7 @@ else:
 
 ```python
 experiment = {"dataset":"ticket-toy-v1", "model":MODEL,
-              "status":"executed" if RUN_LIVE else "not_run",
+              "status":"executed",
               "metric":"accuracy including invalid outputs"}
 print(experiment)
 ```

@@ -26,24 +26,20 @@ parser سخت‌گیر در کاربرد حساس ممکن است duplicate keys
 
 ## راه‌اندازی آزمایش مستقل
 
-در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی و RUN_LIVE=True فقط برای اجرای آگاهانه. حداکثر 2 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
+در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی را تنظیم کنید. اجرای سلول درخواست واقعی و هزینه‌دار ارسال می‌کند؛ Run All نیز هزینه دارد. حداکثر 2 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
 
 ```python
 import os
-RUN_LIVE = False  # Enable only for a paid lab
 MODEL = "gpt-4.1-mini"  # Check availability in your account.
-if RUN_LIVE:
-    from dotenv import load_dotenv
-    from openai import OpenAI
-    load_dotenv(".env", override=False)
-    MODEL = os.getenv("AVALAI_MODEL", MODEL)
-    client = OpenAI(
-        api_key=os.environ["AVALAI_API_KEY"],
-        base_url="https://api.avalai.ir/v1",
-        timeout=30, max_retries=0,
-    )
-else:
-    print("LIVE NOT RUN — no model response generated.")
+from dotenv import load_dotenv
+from openai import OpenAI
+load_dotenv(".env", override=False)
+MODEL = os.getenv("AVALAI_MODEL", MODEL)
+client = OpenAI(
+    api_key=os.environ["AVALAI_API_KEY"],
+    base_url="https://api.avalai.ir/v1",
+    timeout=30, max_retries=0,
+)
 ```
 
 ## پیاده‌سازی نمونه
@@ -86,31 +82,25 @@ for raw in ['{"category":"other","urgent":"false"}',
 مدل و پرسش یکسان هستند؛ فقط response_format تغییر می‌کند. اگر قابلیت schema پشتیبانی نشود، خطای واقعی را ثبت کنید.
 
 ```python
-if RUN_LIVE:
+messages = [{"role":"system","content":"Return a JSON object with category (billing, technical, other) and urgent (boolean)."},
+            {"role":"user","content":"رمز ورود را فراموش کرده‌ام؛ فوری نیست."}]
+for label, params in [
+    ("unconstrained", {}),
+    ("strict_schema", {"response_format": {"type":"json_schema","json_schema":{
+        "name":"ticket", "strict":True, "schema":schema}}})
+]:
+    response = client.chat.completions.create(
+        model=MODEL, messages=messages, max_completion_tokens=120, **params
+    )
+    choice = response.choices[0]
+    if choice.finish_reason != "stop" or not choice.message.content:
+        print(label, "incomplete/refused")
+        continue
     try:
-        messages = [{"role":"system","content":"Return a JSON object with category (billing, technical, other) and urgent (boolean)."},
-                    {"role":"user","content":"رمز ورود را فراموش کرده‌ام؛ فوری نیست."}]
-        for label, params in [
-            ("unconstrained", {}),
-            ("strict_schema", {"response_format": {"type":"json_schema","json_schema":{
-                "name":"ticket", "strict":True, "schema":schema}}})
-        ]:
-            response = client.chat.completions.create(
-                model=MODEL, messages=messages, max_completion_tokens=120, **params
-            )
-            choice = response.choices[0]
-            if choice.finish_reason != "stop" or not choice.message.content:
-                print(label, "incomplete/refused")
-                continue
-            try:
-                record = Ticket.model_validate_json(choice.message.content)
-                print(label, record.model_dump(), "semantic match:", record.category == "technical" and record.urgent is False)
-            except ValidationError:
-                print(label, "schema validation failed")
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+        record = Ticket.model_validate_json(choice.message.content)
+        print(label, record.model_dump(), "semantic match:", record.category == "technical" and record.urgent is False)
+    except ValidationError:
+        print(label, "schema validation failed")
 ```
 
 ### ساختار و معنا

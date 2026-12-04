@@ -51,7 +51,10 @@ def main():
         nbformat.validate(nb)
         assert_independent(nb)
         with TemporaryDirectory(prefix="course-independent-") as workdir:
-            NotebookClient(nb, timeout=180, kernel_name=args.kernel, resources={"metadata":{"path":workdir}}).execute()
+            skipped = [c.id for c in nb.cells if "skip-execution" in c.metadata.get("tags", [])]
+            NotebookClient(nb, timeout=180, kernel_name=args.kernel, skip_cells_with_tag="skip-execution", resources={"metadata":{"path":workdir}}).execute()
+        if skipped:
+            print("NOT RUN (external API):", ", ".join(skipped))
         print(f"PASS isolated kernel: {path.relative_to(root)} ({len(nb.cells)} cells)")
     print(f"Executed {len(paths)} notebooks in separate empty directories")
 

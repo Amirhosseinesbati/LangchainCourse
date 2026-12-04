@@ -25,24 +25,20 @@ baseline کلیدواژه‌ای واقعی روی چهار رکورد، سه م
 
 ## راه‌اندازی آزمایش مستقل
 
-در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی و RUN_LIVE=True فقط برای اجرای آگاهانه. حداکثر 12 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
+در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی را تنظیم کنید. اجرای سلول درخواست واقعی و هزینه‌دار ارسال می‌کند؛ Run All نیز هزینه دارد. حداکثر 12 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
 
 ```python
 import os
-RUN_LIVE = False  # Enable only for a paid lab
 MODEL = "gpt-4.1-mini"  # Check availability in your account.
-if RUN_LIVE:
-    from dotenv import load_dotenv
-    from openai import OpenAI
-    load_dotenv(".env", override=False)
-    MODEL = os.getenv("AVALAI_MODEL", MODEL)
-    client = OpenAI(
-        api_key=os.environ["AVALAI_API_KEY"],
-        base_url="https://api.avalai.ir/v1",
-        timeout=30, max_retries=0,
-    )
-else:
-    print("LIVE NOT RUN — no model response generated.")
+from dotenv import load_dotenv
+from openai import OpenAI
+load_dotenv(".env", override=False)
+MODEL = os.getenv("AVALAI_MODEL", MODEL)
+client = OpenAI(
+    api_key=os.environ["AVALAI_API_KEY"],
+    base_url="https://api.avalai.ir/v1",
+    timeout=30, max_retries=0,
+)
 ```
 
 ## پیاده‌سازی نمونه
@@ -85,32 +81,26 @@ print(select_examples("رمز ورود جدید"))
 سه روش × چهار رکورد = ۱۲ درخواست. اگر بودجه کافی ندارید فقط زیرمجموعه‌ای ثابت از هر سه روش را اجرا کنید. هیچ عدد از قبل ساخته نشده است.
 
 ```python
-if RUN_LIVE:
-    try:
-        def ask(messages, limit=120):
-            response = client.chat.completions.create(
-                model=MODEL, messages=messages,
-                max_completion_tokens=limit,
-            )
-            choice = response.choices[0]
-            if choice.finish_reason != "stop" or not choice.message.content:
-                return None, response.usage
-            return choice.message.content.strip(), response.usage
-        results = []
-        for method in ["zero", "few", "dynamic"]:
-            for ticket, truth in holdout:
-                examples = () if method == "zero" else demo if method == "few" else select_examples(ticket)
-                label, usage = ask(build_prompt(ticket, examples), limit=30)
-                results.append({"method": method, "ticket": ticket, "truth": truth,
-                                "answer": label, "correct": label == truth,
-                                "tokens": usage.total_tokens if usage else None})
-        for method in ["zero", "few", "dynamic"]:
-            rows = [r for r in results if r["method"] == method]
-            print(method, sum(r["correct"] for r in rows) / len(rows), rows)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+def ask(messages, limit=120):
+    response = client.chat.completions.create(
+        model=MODEL, messages=messages,
+        max_completion_tokens=limit,
+    )
+    choice = response.choices[0]
+    if choice.finish_reason != "stop" or not choice.message.content:
+        return None, response.usage
+    return choice.message.content.strip(), response.usage
+results = []
+for method in ["zero", "few", "dynamic"]:
+    for ticket, truth in holdout:
+        examples = () if method == "zero" else demo if method == "few" else select_examples(ticket)
+        label, usage = ask(build_prompt(ticket, examples), limit=30)
+        results.append({"method": method, "ticket": ticket, "truth": truth,
+                        "answer": label, "correct": label == truth,
+                        "tokens": usage.total_tokens if usage else None})
+for method in ["zero", "few", "dynamic"]:
+    rows = [r for r in results if r["method"] == method]
+    print(method, sum(r["correct"] for r in rows) / len(rows), rows)
 ```
 
 ### مقایسه با baseline واقعی غیرمدلی

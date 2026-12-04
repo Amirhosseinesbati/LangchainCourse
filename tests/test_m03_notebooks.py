@@ -23,8 +23,10 @@ class M03NotebooksTests(unittest.TestCase):
                     for cell in nb["cells"]:
                         if cell["cell_type"] == "code":
                             self.assertEqual(cell["outputs"], [])
-                            result = eval(compile("".join(cell["source"]), cell["id"], "exec", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT), ns)
+                            compiled = compile("".join(cell["source"]), cell["id"], "exec", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)
+                            if "skip-execution" in cell.get("metadata", {}).get("tags", []):
+                                continue
+                            result = eval(compiled, ns)
                             if inspect.iscoroutine(result):
                                 asyncio.run(result)
-                if "RUN_LIVE" in ns:
-                    self.assertFalse(ns["RUN_LIVE"])
+                self.assertNotIn("RUN_LIVE", ns)

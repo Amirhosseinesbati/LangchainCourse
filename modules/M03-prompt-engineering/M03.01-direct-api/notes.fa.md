@@ -23,24 +23,20 @@
 
 ## راه‌اندازی آزمایش مستقل
 
-در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی و RUN_LIVE=True فقط برای اجرای آگاهانه. حداکثر 2 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
+در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی را تنظیم کنید. اجرای سلول درخواست واقعی و هزینه‌دار ارسال می‌کند؛ Run All نیز هزینه دارد. حداکثر 2 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
 
 ```python
 import os
-RUN_LIVE = False  # Enable only for a paid lab
 MODEL = "gpt-4.1-mini"  # Check availability in your account.
-if RUN_LIVE:
-    from dotenv import load_dotenv
-    from openai import OpenAI
-    load_dotenv(".env", override=False)
-    MODEL = os.getenv("AVALAI_MODEL", MODEL)
-    client = OpenAI(
-        api_key=os.environ["AVALAI_API_KEY"],
-        base_url="https://api.avalai.ir/v1",
-        timeout=30, max_retries=0,
-    )
-else:
-    print("LIVE NOT RUN — no model response generated.")
+from dotenv import load_dotenv
+from openai import OpenAI
+load_dotenv(".env", override=False)
+MODEL = os.getenv("AVALAI_MODEL", MODEL)
+client = OpenAI(
+    api_key=os.environ["AVALAI_API_KEY"],
+    base_url="https://api.avalai.ir/v1",
+    timeout=30, max_retries=0,
+)
 ```
 
 ## پیاده‌سازی نمونه
@@ -59,25 +55,19 @@ print(messages)
 
 ### Chat Completions — درخواست واقعی
 
-در صورت فعال‌سازی، دقیقاً یک درخواست به مقصد تنظیم‌شده ارسال می‌شود. finish_reason طول یا tool call را از تکمیل متن جدا می‌کند.
+با اجرای این سلول، دقیقاً یک درخواست به مقصد تنظیم‌شده ارسال می‌شود. finish_reason طول یا tool call را از تکمیل متن جدا می‌کند.
 
 ```python
-if RUN_LIVE:
-    try:
-        chat = client.chat.completions.create(
-            model=MODEL, messages=messages, max_completion_tokens=120
-        )
-        choice = chat.choices[0]
-        print("Finish:", choice.finish_reason)
-        if choice.finish_reason == "stop" and choice.message.content:
-            print(choice.message.content)
-            print("Usage:", chat.usage)
-        else:
-            print("No complete text answer")
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
+chat = client.chat.completions.create(
+    model=MODEL, messages=messages, max_completion_tokens=120
+)
+choice = chat.choices[0]
+print("Finish:", choice.finish_reason)
+if choice.finish_reason == "stop" and choice.message.content:
+    print(choice.message.content)
+    print("Usage:", chat.usage)
 else:
-    print("LIVE NOT RUN — no measured result.")
+    print("No complete text answer")
 ```
 
 ### Responses — همان سؤال، قرارداد متفاوت
@@ -85,24 +75,18 @@ else:
 این مسیر برای کاربرد جدید در صورت پشتیبانی مدل توصیه شده است؛ سازگاری را جدا بررسی کنید. دستور در instructions و ورودی در input قرار دارد.
 
 ```python
-if RUN_LIVE:
-    try:
-        result = client.responses.create(
-            model=MODEL,
-            instructions=messages[0]["content"],
-            input=messages[1]["content"],
-            max_output_tokens=120,
-        )
-        print("Status:", result.status)
-        if result.status == "completed" and result.output_text:
-            print(result.output_text)
-            print("Usage:", result.usage)
-        else:
-            print("No completed text:", result.incomplete_details)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
+result = client.responses.create(
+    model=MODEL,
+    instructions=messages[0]["content"],
+    input=messages[1]["content"],
+    max_output_tokens=120,
+)
+print("Status:", result.status)
+if result.status == "completed" and result.output_text:
+    print(result.output_text)
+    print("Usage:", result.usage)
 else:
-    print("LIVE NOT RUN — no measured result.")
+    print("No completed text:", result.incomplete_details)
 ```
 
 ### بررسی قرارداد بدون شبکه

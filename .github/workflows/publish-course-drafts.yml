@@ -42,6 +42,8 @@ jobs:
           fc-match -f '%{family}\n' Vazirmatn | grep -i Vazirmatn
       - name: Test editorial media contract
         run: python -m unittest discover -s tests -p 'test_editorial_media.py' -v
+      - name: Verify actual RTL PDF alignment
+        run: python -m unittest discover -s tests -p 'test_rtl_layout.py' -v
       - name: Render handouts and slide files and validate PDFs
         run: python scripts/build_lesson_deliverables.py --out build/published
       - uses: actions/upload-artifact@v4

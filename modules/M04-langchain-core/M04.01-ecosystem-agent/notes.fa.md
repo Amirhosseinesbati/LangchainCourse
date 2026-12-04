@@ -27,26 +27,22 @@
 
 ## اجرای آزمایش
 
-محیط SDK M04 را نصب کنید. فایل .env خصوصی و RUN_LIVE=True فقط هنگام اجرای آگاهانه؛ از چاپ کلید یا trace خودداری کنید. مسیر مدل در این درس Chat Completions است. دسترسی مدل/route تأیید نشده.
+محیط SDK M04 را نصب کنید. فایل .env خصوصی و اجرای سلول API پس از تنظیم کلید فقط هنگام اجرای آگاهانه؛ از چاپ کلید یا trace خودداری کنید. مسیر مدل در این درس Chat Completions است. دسترسی مدل/route تأیید نشده.
 
 ```python
 import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
-RUN_LIVE = False
 os.environ["LANGSMITH_TRACING"] = "false"
 os.environ["LANGCHAIN_TRACING_V2"] = "false"
-if RUN_LIVE:
-    load_dotenv(".env", override=False)
-    model = ChatOpenAI(
-        model=os.getenv("AVALAI_MODEL", "gpt-4.1-mini"),
-        api_key=os.environ["AVALAI_API_KEY"],
-        base_url="https://api.avalai.ir/v1",
-        use_responses_api=False,
-        max_tokens=120, max_retries=0, timeout=30,
-    )
-else:
-    print("LIVE NOT RUN — no model response generated.")
+load_dotenv(".env", override=False)
+model = ChatOpenAI(
+    model=os.getenv("AVALAI_MODEL", "gpt-4.1-mini"),
+    api_key=os.environ["AVALAI_API_KEY"],
+    base_url="https://api.avalai.ir/v1",
+    use_responses_api=False,
+    max_tokens=120, max_retries=0, timeout=30,
+)
 ```
 
 ### تابع کافی است؟
@@ -81,25 +77,19 @@ assert read_stock.invoke({"sku": "PEN"}) == "5"
 مدل می‌تواند ابزار را انتخاب کند. ابزار فقط خواندنی است. recursion_limit=8 سقف گام گراف است، نه سقف دقیق درخواست یا هزینه؛ آزمایش را فقط با بودجه مناسب اجرا کنید.
 
 ```python
-if RUN_LIVE:
-    try:
-        from langchain.agents import create_agent
-        agent = create_agent(
-            model=model, tools=[read_stock],
-            system_prompt="Use the inventory tool for stock questions. Never invent quantities.",
-        )
-        state = agent.invoke(
-            {"messages":[{"role":"user","content":"How many BOOK items are available?"}]},
-            config={"recursion_limit":8},
-        )
-        for message in state["messages"]:
-            print(message.type, message.content)
-            if getattr(message, "tool_calls", None):
-                print("Proposed calls:", message.tool_calls)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+from langchain.agents import create_agent
+agent = create_agent(
+    model=model, tools=[read_stock],
+    system_prompt="Use the inventory tool for stock questions. Never invent quantities.",
+)
+state = agent.invoke(
+    {"messages":[{"role":"user","content":"How many BOOK items are available?"}]},
+    config={"recursion_limit":8},
+)
+for message in state["messages"]:
+    print(message.type, message.content)
+    if getattr(message, "tool_calls", None):
+        print("Proposed calls:", message.tool_calls)
 ```
 
 ### شاهد اجرا
@@ -107,16 +97,10 @@ else:
 متن نهایی با نتیجه واقعی ابزار یکی نیست. اگر مدل ابزار را فراخوانی نکرده، از موفقیت اجرای ابزار حرف نزنید.
 
 ```python
-if RUN_LIVE:
-    try:
-        tool_results = [m for m in state["messages"] if m.type == "tool"]
-        print("Actual tool results:", [m.content for m in tool_results])
-        print("Tool read correct:", any(m.content == "3" for m in tool_results))
-        print("Final answer:", state["messages"][-1].content)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+tool_results = [m for m in state["messages"] if m.type == "tool"]
+print("Actual tool results:", [m.content for m in tool_results])
+print("Tool read correct:", any(m.content == "3" for m in tool_results))
+print("Final answer:", state["messages"][-1].content)
 ```
 
 ### تمرین بدون هزینه

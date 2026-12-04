@@ -21,7 +21,7 @@ class NotebookTemplateTests(unittest.TestCase):
                     if cell['cell_type'] == 'code':
                         self.assertEqual(cell['outputs'], [])
                         exec(compile(''.join(cell['source']), cell['id'], 'exec'), namespace)
-        self.assertFalse(namespace['cfg'].live)
-        self.assertIn('OFFLINE FIXTURE:', output.getvalue())
-        self.assertIn('Live call skipped; no API request.', output.getvalue())
+        self.assertEqual(namespace['rows'], [2,1,3])
+        self.assertIn('Total: 6', output.getvalue())
+        self.assertNotIn('RUN_LIVE', namespace)
         self.assertNotIn('test-only', output.getvalue())

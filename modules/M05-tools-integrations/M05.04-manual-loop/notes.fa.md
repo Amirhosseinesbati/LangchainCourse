@@ -26,26 +26,22 @@ BOOK=3 و سیاست نمونه بازگشت ۱۴ روز است. تابع محل
 
 ## اجرای آزمایش
 
-نوت‌بوک مستقل با SDK واقعی؛ .env خصوصی و RUN_LIVE=True فقط با دسترسی معتبر. حداکثر 4 فراخوانی در یک اجرای کامل، بدون retry خودکار. شواهد زنده تأیید نشده‌اند.
+نوت‌بوک مستقل با SDK واقعی؛ .env خصوصی و اجرای سلول API پس از تنظیم کلید فقط با دسترسی معتبر. حداکثر 4 فراخوانی در یک اجرای کامل، بدون retry خودکار. شواهد زنده تأیید نشده‌اند.
 
 ```python
 import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
-RUN_LIVE = False
 os.environ["LANGSMITH_TRACING"] = "false"
 os.environ["LANGCHAIN_TRACING_V2"] = "false"
-if RUN_LIVE:
-    load_dotenv(".env", override=False)
-    model = ChatOpenAI(
-        model=os.getenv("AVALAI_MODEL", "gpt-4.1-mini"),
-        api_key=os.environ["AVALAI_API_KEY"],
-        base_url="https://api.avalai.ir/v1",
-        use_responses_api=False,
-        max_tokens=120, max_retries=0, timeout=30,
-    )
-else:
-    print("LIVE NOT RUN — no model response generated.")
+load_dotenv(".env", override=False)
+model = ChatOpenAI(
+    model=os.getenv("AVALAI_MODEL", "gpt-4.1-mini"),
+    api_key=os.environ["AVALAI_API_KEY"],
+    base_url="https://api.avalai.ir/v1",
+    use_responses_api=False,
+    max_tokens=120, max_retries=0, timeout=30,
+)
 ```
 
 ### دو ابزار خواندنی
@@ -89,38 +85,32 @@ assert json.loads(execute({"name":"unknown","args":{}}))["error"] == "unknown_to
 چهار فراخوانی مدل و حداکثر شش اجرای ابزار خواندنی. اینجا state همان messages است. پایان بودجه با پایان طبیعی تفاوت دارد.
 
 ```python
-if RUN_LIVE:
-    try:
-        bound = model.bind_tools(tools)
-        messages = [HumanMessage(content="How many BOOK items are available and what is the return policy? Use the tools.")]
-        seen = set()
-        tool_count = 0
-        status = "round_limit"
-        for _ in range(4):
-            ai = bound.invoke(messages)
-            messages.append(ai)
-            if not ai.tool_calls:
-                status = "completed" if ai.content and not ai.invalid_tool_calls else "invalid_response"
-                print("Final:", ai.content)
-                break
-            ids = [call["id"] for call in ai.tool_calls]
-            if ai.invalid_tool_calls or any(not x for x in ids) or len(set(ids)) != len(ids) or set(ids) & seen:
-                status = "protocol_error"
-                break
-            if tool_count + len(ids) > 6:
-                status = "tool_limit"
-                break
-            seen.update(ids)
-            for call in ai.tool_calls:
-                result = execute(call)
-                messages.append(ToolMessage(content=result, tool_call_id=call["id"]))
-                tool_count += 1
-                print(call["name"], result)
-        print("Status:", status, "executed tools:", tool_count)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+bound = model.bind_tools(tools)
+messages = [HumanMessage(content="How many BOOK items are available and what is the return policy? Use the tools.")]
+seen = set()
+tool_count = 0
+status = "round_limit"
+for _ in range(4):
+    ai = bound.invoke(messages)
+    messages.append(ai)
+    if not ai.tool_calls:
+        status = "completed" if ai.content and not ai.invalid_tool_calls else "invalid_response"
+        print("Final:", ai.content)
+        break
+    ids = [call["id"] for call in ai.tool_calls]
+    if ai.invalid_tool_calls or any(not x for x in ids) or len(set(ids)) != len(ids) or set(ids) & seen:
+        status = "protocol_error"
+        break
+    if tool_count + len(ids) > 6:
+        status = "tool_limit"
+        break
+    seen.update(ids)
+    for call in ai.tool_calls:
+        result = execute(call)
+        messages.append(ToolMessage(content=result, tool_call_id=call["id"]))
+        tool_count += 1
+        print(call["name"], result)
+print("Status:", status, "executed tools:", tool_count)
 ```
 
 ### تست قطعی بودجه

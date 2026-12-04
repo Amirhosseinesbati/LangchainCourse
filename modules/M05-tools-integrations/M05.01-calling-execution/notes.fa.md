@@ -23,26 +23,22 @@ Chat Completions از tool_calls و پیام tool با tool_call_id استفاد
 
 ## اجرای آزمایش
 
-نوت‌بوک مستقل با SDK واقعی؛ .env خصوصی و RUN_LIVE=True فقط با دسترسی معتبر. حداکثر 2 فراخوانی در یک اجرای کامل، بدون retry خودکار. شواهد زنده تأیید نشده‌اند.
+نوت‌بوک مستقل با SDK واقعی؛ .env خصوصی و اجرای سلول API پس از تنظیم کلید فقط با دسترسی معتبر. حداکثر 2 فراخوانی در یک اجرای کامل، بدون retry خودکار. شواهد زنده تأیید نشده‌اند.
 
 ```python
 import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
-RUN_LIVE = False
 os.environ["LANGSMITH_TRACING"] = "false"
 os.environ["LANGCHAIN_TRACING_V2"] = "false"
-if RUN_LIVE:
-    load_dotenv(".env", override=False)
-    model = ChatOpenAI(
-        model=os.getenv("AVALAI_MODEL", "gpt-4.1-mini"),
-        api_key=os.environ["AVALAI_API_KEY"],
-        base_url="https://api.avalai.ir/v1",
-        use_responses_api=False,
-        max_tokens=120, max_retries=0, timeout=30,
-    )
-else:
-    print("LIVE NOT RUN — no model response generated.")
+load_dotenv(".env", override=False)
+model = ChatOpenAI(
+    model=os.getenv("AVALAI_MODEL", "gpt-4.1-mini"),
+    api_key=os.environ["AVALAI_API_KEY"],
+    base_url="https://api.avalai.ir/v1",
+    use_responses_api=False,
+    max_tokens=120, max_retries=0, timeout=30,
+)
 ```
 
 ### تابع قطعی و state
@@ -65,18 +61,12 @@ assert read_stock.invoke({"sku":"BOOK"}) == "3"
 bind_tools قرارداد ابزار را به مدل معرفی می‌کند؛ invoke ممکن است صفر یا چند پیشنهاد برگرداند.
 
 ```python
-if RUN_LIVE:
-    try:
-        from langchain_core.messages import HumanMessage, ToolMessage
-        messages = [HumanMessage(content="Use the inventory tool to check BOOK stock.")]
-        bound = model.bind_tools([read_stock])
-        answer = bound.invoke(messages)
-        print("Proposals:", answer.tool_calls)
-        print("Stock unchanged:", stock["BOOK"])
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+from langchain_core.messages import HumanMessage, ToolMessage
+messages = [HumanMessage(content="Use the inventory tool to check BOOK stock.")]
+bound = model.bind_tools([read_stock])
+answer = bound.invoke(messages)
+print("Proposals:", answer.tool_calls)
+print("Stock unchanged:", stock["BOOK"])
 ```
 
 ### اجرا و نتیجه
@@ -84,24 +74,18 @@ else:
 فقط نام مجاز و آرگومان قابل قبول را اجرا می‌کنیم. خروجی به شناسه درخواست متصل می‌شود. در این آزمایش تنها عملیات خواندنی داریم.
 
 ```python
-if RUN_LIVE:
-    try:
-        messages.append(answer)
-        for call in answer.tool_calls:
-            if call["name"] != read_stock.name:
-                raise ValueError("Unexpected tool")
-            result = read_stock.invoke(call["args"])
-            messages.append(ToolMessage(content=result, tool_call_id=call["id"]))
-            print("Executed:", result, "ID:", call["id"])
-        if answer.tool_calls:
-            final = model.invoke(messages)
-            print("Final:", final.content)
-        else:
-            print("No tool was called; task not verified")
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
+messages.append(answer)
+for call in answer.tool_calls:
+    if call["name"] != read_stock.name:
+        raise ValueError("Unexpected tool")
+    result = read_stock.invoke(call["args"])
+    messages.append(ToolMessage(content=result, tool_call_id=call["id"]))
+    print("Executed:", result, "ID:", call["id"])
+if answer.tool_calls:
+    final = model.invoke(messages)
+    print("Final:", final.content)
 else:
-    print("LIVE NOT RUN — no measured result.")
+    print("No tool was called; task not verified")
 ```
 
 ### تغییر state و ادعای موفقیت

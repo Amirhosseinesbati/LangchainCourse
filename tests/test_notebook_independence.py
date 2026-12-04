@@ -15,11 +15,25 @@ class NotebookIndependenceTests(unittest.TestCase):
                 nb=json.loads(path.read_text(encoding="utf-8"))
                 self.assertTrue(nb["metadata"]["course"]["standalone"])
                 self.assertEqual(nb["metadata"]["course"]["live_default"],False)
+                for cell in nb["cells"]:
+                    if cell["cell_type"]=="markdown":
+                        source="".join(cell["source"])
+                        self.assertIn('dir="rtl"',source)
+                        self.assertIn("text-align: right",source)
                 codes=[c for c in nb["cells"] if c["cell_type"]=="code"]
+                tags=[c.get("metadata",{}).get("tags",[]) for c in codes]
+                for t in tags:
+                    if "requires-live-model" in t or "requires-network" in t:
+                        self.assertIn("skip-execution",t)
                 self.assertGreaterEqual(len(codes),3)
                 for c in codes:
                     src="".join(c["source"])
                     self.assertNotIn("sys.path",src)
+                    self.assertNotIn("RUN_LIVE",src)
+                    self.assertNotIn("RUN_WEB",src)
+                    # No live credentials may enter executed offline cells.
+                    if "AVALAI_API_KEY" in src:
+                        self.assertIn("skip-execution",c.get("metadata",{}).get("tags",[]))
                     self.assertEqual(c["outputs"],[])
                     self.assertIsNone(c["execution_count"])
                     for node in ast.walk(ast.parse(src)):

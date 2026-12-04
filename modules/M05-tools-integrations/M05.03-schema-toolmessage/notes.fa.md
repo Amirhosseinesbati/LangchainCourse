@@ -20,26 +20,22 @@ schema واقعی ابزار، آرگومان پیشنهادی مدل و ToolMes
 
 ## اجرای آزمایش
 
-نوت‌بوک مستقل با SDK واقعی؛ .env خصوصی و RUN_LIVE=True فقط با دسترسی معتبر. حداکثر 2 فراخوانی در یک اجرای کامل، بدون retry خودکار. شواهد زنده تأیید نشده‌اند.
+نوت‌بوک مستقل با SDK واقعی؛ .env خصوصی و اجرای سلول API پس از تنظیم کلید فقط با دسترسی معتبر. حداکثر 2 فراخوانی در یک اجرای کامل، بدون retry خودکار. شواهد زنده تأیید نشده‌اند.
 
 ```python
 import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
-RUN_LIVE = False
 os.environ["LANGSMITH_TRACING"] = "false"
 os.environ["LANGCHAIN_TRACING_V2"] = "false"
-if RUN_LIVE:
-    load_dotenv(".env", override=False)
-    model = ChatOpenAI(
-        model=os.getenv("AVALAI_MODEL", "gpt-4.1-mini"),
-        api_key=os.environ["AVALAI_API_KEY"],
-        base_url="https://api.avalai.ir/v1",
-        use_responses_api=False,
-        max_tokens=120, max_retries=0, timeout=30,
-    )
-else:
-    print("LIVE NOT RUN — no model response generated.")
+load_dotenv(".env", override=False)
+model = ChatOpenAI(
+    model=os.getenv("AVALAI_MODEL", "gpt-4.1-mini"),
+    api_key=os.environ["AVALAI_API_KEY"],
+    base_url="https://api.avalai.ir/v1",
+    use_responses_api=False,
+    max_tokens=120, max_retries=0, timeout=30,
+)
 ```
 
 ### قرارداد ابزار
@@ -67,17 +63,11 @@ assert json.loads(read_stock.invoke({"sku":"BOOK"}))["quantity"] == 3
 مدل ممکن است هر دو SKU را جدا فراخوانی کند یا همه را در یک مرحله درخواست نکند. تصمیم از قبل ساخته نشده است.
 
 ```python
-if RUN_LIVE:
-    try:
-        from langchain_core.messages import HumanMessage, ToolMessage
-        history = [HumanMessage(content="Read the stock of BOOK and PEN. Use the tool for both.")]
-        bound = model.bind_tools([read_stock])
-        ai = bound.invoke(history)
-        print(ai.tool_calls)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+from langchain_core.messages import HumanMessage, ToolMessage
+history = [HumanMessage(content="Read the stock of BOOK and PEN. Use the tool for both.")]
+bound = model.bind_tools([read_stock])
+ai = bound.invoke(history)
+print(ai.tool_calls)
 ```
 
 ### بررسی و اجرای هر فراخوانی
@@ -85,26 +75,20 @@ else:
 قبل از اجرای ابزار، idهای تکراری یا نام غیرمجاز را رد کنید. نتیجه هر درخواست با همان id برمی‌گردد.
 
 ```python
-if RUN_LIVE:
-    try:
-        ids = [call["id"] for call in ai.tool_calls]
-        if not ids or any(not x for x in ids) or len(set(ids)) != len(ids):
-            raise ValueError("No calls or invalid call IDs")
-        history.append(ai)
-        for call in ai.tool_calls:
-            if call["name"] != read_stock.name:
-                raise ValueError("Unknown tool")
-            args = StockArgs.model_validate(call["args"])
-            value = read_stock.invoke(args.model_dump())
-            message = ToolMessage(content=value, tool_call_id=call["id"])
-            history.append(message)
-            print(message.tool_call_id, message.content)
-        final = model.invoke(history)
-        print("Final:", final.content)
-    except Exception as exc:
-        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
-else:
-    print("LIVE NOT RUN — no measured result.")
+ids = [call["id"] for call in ai.tool_calls]
+if not ids or any(not x for x in ids) or len(set(ids)) != len(ids):
+    raise ValueError("No calls or invalid call IDs")
+history.append(ai)
+for call in ai.tool_calls:
+    if call["name"] != read_stock.name:
+        raise ValueError("Unknown tool")
+    args = StockArgs.model_validate(call["args"])
+    value = read_stock.invoke(args.model_dump())
+    message = ToolMessage(content=value, tool_call_id=call["id"])
+    history.append(message)
+    print(message.tool_call_id, message.content)
+final = model.invoke(history)
+print("Final:", final.content)
 ```
 
 ### تمرین correlation بدون مدل

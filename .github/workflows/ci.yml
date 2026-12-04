@@ -7,6 +7,10 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg
+      LANGSMITH_TRACING: 'false'
+      LANGCHAIN_TRACING_V2: 'false'
     strategy:
       matrix:
         python-version: ['3.12', '3.13']
@@ -15,5 +19,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
+      - name: Install teaching environments for code-cell tests
+        run: |
+          python -m pip install -r environments/m01/requirements.in -r environments/m02/requirements.in -r environments/m04/requirements.in
+          python -m pip check
       - run: python -m shared.environment
       - run: python -m unittest discover -s tests -v

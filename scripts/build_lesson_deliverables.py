@@ -73,9 +73,11 @@ def add_text(p, value, **kw):
 
 
 def style_paragraph(p, *, rtl=True, heading=False, code=False):
-    p.alignment = WD_ALIGN_PARAGRAPH.RIGHT if rtl else WD_ALIGN_PARAGRAPH.LEFT
     props = p._p.get_or_add_pPr()
     xml(props, "bidi", val="1" if rtl else "0")
+    # Logical start preserves physical right alignment in RTL on LibreOffice.
+    jc = props.get_or_add_jc()
+    jc.set(qn("w:val"), "start" if rtl else "left")
     f = p.paragraph_format
     f.space_after = Pt(8 if not code else 4)
     f.line_spacing = 1.42 if not code else 1.16
@@ -144,7 +146,7 @@ def render_table(doc, tokens):
         for c, token in enumerate(values):
             cell = table.cell(r, c)
             p = cell.paragraphs[0]
-            style_paragraph(p)
+            style_paragraph(p, rtl=bool(re.search(r"[\\u0600-\\u06ff]", token.content)))
             render_inline(p, token, size=10, bold=(r == 0))
             if r == 0:
                 xml(cell._tc.get_or_add_tcPr(), "shd", fill=PALE)

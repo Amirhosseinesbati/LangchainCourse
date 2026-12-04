@@ -10,3 +10,5 @@ A handout must explain the full lesson without a recording: prerequisites, why/i
 
 ## Gates
 Visual direction is accepted, not every rendered file. V4 renderer establishes baseline for existing 34 units; content enrichment and real-first remediation remain per-unit tasks. Inspect actual rendered pages for RTL, mixed-script, clipping, typography, diagrams and readability. Update slides, notes, notebook, lesson plan and assessment coherently. Keep M06 paused until remediation of M01–M05; no recording before global gate.
+## RTL alignment correction
+Direction and physical alignment are separate requirements. Persian prose, headings, lists and captions must begin at the physical right margin, including short lines. For Word-to-PDF rendering use logical paragraph start (`w:jc=start`) with bidi enabled; verify exported PDF geometry, not only markup. Code and standalone English identifiers remain LTR/left aligned; Persian table cells align right. Notebook Markdown uses explicit RTL/right-aligned HTML blocks where supported by the viewer, with LTR code cells. Viewer support must be checked separately.
