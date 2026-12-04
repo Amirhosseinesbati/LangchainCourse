@@ -3,7 +3,7 @@
   "slides": [
     {
       "type": "title",
-      "title": "ساخت ابزار Python و @tool",
+      "title": "تعریف ابزار نوع‌دار در پایتون",
       "tag": "Function\n→ Contract",
       "body": "ابزار typed خواندنی بسازید و schema و نتیجه اجرای کتابخانه را بررسی کنید."
     },

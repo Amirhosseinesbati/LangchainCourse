@@ -146,7 +146,7 @@ def code_slide(s,d):
     ch=3.55 if wide else 4.65
     size=min(23,max(12,int((cw-.5)*72/(.61*max(1,longest)))),max(12,int((ch-.65)*72/(1.3*len(lines)))))
     shape(s,.72,2.00,cw,ch,DARK)
-    text(s,"PYTHON",.94,2.14,cw-.44,.27,11,"C9D2EA",False,True)
+    text(s,d.get("language","PYTHON"),.94,2.14,cw-.44,.27,11,"C9D2EA",False,True)
     text(s,src,.94,2.53,cw-.44,ch-.65,size,"F2F1EE",False,font=MONO,anchor=MSO_ANCHOR.TOP)
     if wide:
         text(s,d.get("body",""),.82,5.74,11.74,.94,20,INK,True)

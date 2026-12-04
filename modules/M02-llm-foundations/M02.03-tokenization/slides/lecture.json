@@ -43,7 +43,7 @@
     {
       "type": "code",
       "title": "آزمایش فارسی",
-      "code": "merges = bpe_train(['سلام','سلام','سلامت'], 3)\ntokens = bpe_encode('سلامت', merges)\nassert ''.join(tokens) == 'سلامت'",
+      "code": "merges = bpe_train([\n    'سلام',\n    'سلام',\n    'سلامت',\n], 3)\ntokens = bpe_encode('سلامت', merges)\nassert ''.join(tokens) == 'سلامت'",
       "body": "نمونه نویسه‌ای آموزشی؛ نه tokenizer واقعی AvalAI."
     },
     {
