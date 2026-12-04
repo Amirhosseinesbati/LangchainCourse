@@ -1,5 +1,5 @@
 {
-  "source_commit": "f9d3f00cf05899f5a85d4c12b626914b29c6b808",
+  "source_commit": "3dddee9fead6a5e43970140fe8d9f773e4bace7b",
   "status": "draft",
   "design": "editorial-v4",
   "font": "Vazirmatn",
@@ -15,15 +15,15 @@
       },
       "files": {
         "modules/M01-python-engineering/M01.01-introduction/notes.fa.pdf": {
-          "sha256": "4b554850f1f3c398024433311d7be04c74d9532ec8c259b951007d487f16ca29",
+          "sha256": "4c0c71f260a9a19763264b4c20063ca08d0c4e91369fd45286de0c51880d9b88",
           "bytes": 107618
         },
         "modules/M01-python-engineering/M01.01-introduction/slides/lecture.pptx": {
-          "sha256": "9f0d6658a12be50c5a12c06131c41ef1b5784db105f70c384edc3b7933ed48d7",
+          "sha256": "b268730a4f06f110fd387831f09d274bca97aa26cada827c058c82a18b539542",
           "bytes": 48921
         },
         "modules/M01-python-engineering/M01.01-introduction/slides/lecture.pdf": {
-          "sha256": "9273f69c0306f8cc42de9d39fdb4dc85971a33bb9b6ee8d1289671fa8860be92",
+          "sha256": "ae66a66d63500aa2c30c623203f74631045d9e8b66de83a44e8e6866ce199ad9",
           "bytes": 112732
         }
       },
@@ -40,15 +40,15 @@
       },
       "files": {
         "modules/M01-python-engineering/M01.02-python-fundamentals/notes.fa.pdf": {
-          "sha256": "9ad80820d8a380d1377dc9927c1a45979550ce7dbe4b5446d9d090eff76bfcfb",
+          "sha256": "41e9aa5ae184cab5ace0170e6f08a0c98e3fdfefcea9ffb6d61031e1a65738f8",
           "bytes": 110486
         },
         "modules/M01-python-engineering/M01.02-python-fundamentals/slides/lecture.pptx": {
-          "sha256": "ff50146319bd0e860839725026c76882eaf4260e97da4bc148eaf30e54bb026b",
+          "sha256": "260f9449a6a6068896e3d2c73b8e0221972d12cf6b6bcfe8b5db48691109a27e",
           "bytes": 40318
         },
         "modules/M01-python-engineering/M01.02-python-fundamentals/slides/lecture.pdf": {
-          "sha256": "6db90509d4e171fce9b8a0f2444c23c46a39594ee8c62b66b17e277f1b416055",
+          "sha256": "dd76b2a46ba819eb09712e8abd841a3b14b0bd46480c6532f467de16affacd32",
           "bytes": 83861
         }
       },
@@ -65,15 +65,15 @@
       },
       "files": {
         "modules/M01-python-engineering/M01.03-advanced-python-design/notes.fa.pdf": {
-          "sha256": "15239c2e68fc088ca568dd0f0048eda17556953ba621b23968e065c4e6b60433",
+          "sha256": "e870dae83c28d7333cd0a028f2072e7fb9673bbf22b2dd3437e0c14c1953ac93",
           "bytes": 107780
         },
         "modules/M01-python-engineering/M01.03-advanced-python-design/slides/lecture.pptx": {
-          "sha256": "e1e229b28a56103860e2c24f8dc17ca985ff5af235e8b66734678b2171c7c9fe",
+          "sha256": "473e5b1deaa59655473df5915778db33424b00fbb25f8d7851b4bd054a7b4710",
           "bytes": 40444
         },
         "modules/M01-python-engineering/M01.03-advanced-python-design/slides/lecture.pdf": {
-          "sha256": "dad4dfb9fe38c1653db9902ea64cf1d506a7247dc13f6ddef127bd6187bd64b2",
+          "sha256": "9bc37098b6ea3e1eaf46823c09abafb4998ef8c95514f8f88958dea092e07a8a",
           "bytes": 86699
         }
       },
@@ -90,15 +90,15 @@
       },
       "files": {
         "modules/M01-python-engineering/M01.04-typing-validation/notes.fa.pdf": {
-          "sha256": "935d4fa1ad1d277ab198dfa278c211fe4cab17f18c40c9b033099c42c14beb13",
+          "sha256": "afb6a8db9a6bba823a42fe337e47be71de6aaca113dc581791f5ee573507330d",
           "bytes": 111604
         },
         "modules/M01-python-engineering/M01.04-typing-validation/slides/lecture.pptx": {
-          "sha256": "6434370e1ad032004bdfc01087eb9e572ae02ffee1db65e36bff40b3219df788",
+          "sha256": "dd312259de4a69c23b82852964be0d53440d43590283f54b0731e25248e29f62",
           "bytes": 40307
         },
         "modules/M01-python-engineering/M01.04-typing-validation/slides/lecture.pdf": {
-          "sha256": "d859bd0235a2b2d2edbb53616060be08d544e43fd6809e45b308f4bd71e1956d",
+          "sha256": "36ebc19a772133df92787efda6fc2ccb655b15551a4493b683f8230dde48433d",
           "bytes": 87863
         }
       },
@@ -115,15 +115,15 @@
       },
       "files": {
         "modules/M01-python-engineering/M01.05-async-api-engineering/notes.fa.pdf": {
-          "sha256": "3dac5c207c0d2a38f71ea8787eb886bf6eee891f539927fd3b76f451c10bf470",
+          "sha256": "a4586d5e290cf49406a546be34ac7fded721e6a9ea2088e8b5f9e8d892f5f745",
           "bytes": 124563
         },
         "modules/M01-python-engineering/M01.05-async-api-engineering/slides/lecture.pptx": {
-          "sha256": "4ab11d984031660153148883e9ebbecd9626ff5d62f5a4b34d7c5f81c9041b00",
+          "sha256": "8e3f2c04e86adc45aad9abe236e72b8e1a7dd5bbc5f60ca500a0b25a146a8a18",
           "bytes": 40477
         },
         "modules/M01-python-engineering/M01.05-async-api-engineering/slides/lecture.pdf": {
-          "sha256": "4aed6507bb801cd5cf99522df9f724750de482f9096e4f62cb5e04c3d9b3770d",
+          "sha256": "a93efb2449dabaedffc59585ac4b6908091b7922bc357a1ec9007dd8a0c1a91f",
           "bytes": 86402
         }
       },
@@ -140,15 +140,15 @@
       },
       "files": {
         "modules/M01-python-engineering/M01.06-development-workflow/notes.fa.pdf": {
-          "sha256": "6b0e97130d7de5ffb6a81c316842caf28e56326cfb4fbd9c629f17e6be6f4307",
+          "sha256": "9518d179e1de7ee2a3027fb372e4c4924463c29b02429329f5a4b49c1a5f97da",
           "bytes": 117767
         },
         "modules/M01-python-engineering/M01.06-development-workflow/slides/lecture.pptx": {
-          "sha256": "6577d161b418bfe701fb8c84ddb327d328c0683adb8e44cc33f08a510f6990ba",
+          "sha256": "9aedd956817bf6c510af95dadf30c2a3ba802844fd40f7a6bc3ee6cb44e6cf3a",
           "bytes": 40316
         },
         "modules/M01-python-engineering/M01.06-development-workflow/slides/lecture.pdf": {
-          "sha256": "93898b2c5befaab063851f89d9b07d324165787fbc0ad3eb9a1b344b45093825",
+          "sha256": "fd7fb051f07d770db8e27578469f3a483f94968df338316045f025cab750f20a",
           "bytes": 84095
         }
       },
@@ -165,15 +165,15 @@
       },
       "files": {
         "modules/M02-llm-foundations/M02.01-ai-foundations/notes.fa.pdf": {
-          "sha256": "b2929ce797664947f196f5d6261056796887e569f310c0096ea3f93ae7ef20dc",
+          "sha256": "a2790f796d61101aa08f2d7927f872ef59d8df6d43ae23659e49c2b6c4e8b229",
           "bytes": 104131
         },
         "modules/M02-llm-foundations/M02.01-ai-foundations/slides/lecture.pptx": {
-          "sha256": "d5fb4d53001659077fb517a4287c4806b678e4ee9a2b5b654e11c96b684fdb7c",
+          "sha256": "15821b835a575509b21782aa3fb886cf04455b0817353d51cb09844413ea399d",
           "bytes": 41010
         },
         "modules/M02-llm-foundations/M02.01-ai-foundations/slides/lecture.pdf": {
-          "sha256": "2a6abc1030f7cee51c2b5c9a29fd3140d9f84367f8d2f9173839c26ec17daf3c",
+          "sha256": "7b38ba781be2a7dcdfac9c874cb04da00ba62dc04b4ad543d4a8b32af6764441",
           "bytes": 79946
         }
       },
@@ -190,15 +190,15 @@
       },
       "files": {
         "modules/M02-llm-foundations/M02.02-math-foundations/notes.fa.pdf": {
-          "sha256": "6ccd5c1833385a28e4037dfe74f99a95c1bd2ed93795db8538e4140b8468586c",
+          "sha256": "27e507ff02746875644dc2220965372b46ced4ea6b98c156ef8df685fa2cea97",
           "bytes": 131357
         },
         "modules/M02-llm-foundations/M02.02-math-foundations/slides/lecture.pptx": {
-          "sha256": "77ba8ed3bf2f2b52d174cf240bcc882426969ccfc2c2c41d31f9c9edbecb42eb",
+          "sha256": "43c4514560a19df7d811358a6f7a629ceb456acf72edb5d9a6758ef00ec0878e",
           "bytes": 45229
         },
         "modules/M02-llm-foundations/M02.02-math-foundations/slides/lecture.pdf": {
-          "sha256": "1f8275c78df58ec04489ef1ba2dccb7a9b32fb3844fd987ec417986de1317319",
+          "sha256": "903cc72afe9363bad2cddc30e4c8f70fe557d05facb98ed84950cc33aa8df619",
           "bytes": 88482
         }
       },
@@ -215,15 +215,15 @@
       },
       "files": {
         "modules/M02-llm-foundations/M02.03-tokenization/notes.fa.pdf": {
-          "sha256": "14712b875ae26bae9259ffd36d3bee542f2041fe7391577e62666687dd6abe81",
+          "sha256": "135706fb16ad153f4ca01cd0e863b905a1bdce1ef1c2b72aaa755c383f78dc52",
           "bytes": 128147
         },
         "modules/M02-llm-foundations/M02.03-tokenization/slides/lecture.pptx": {
-          "sha256": "a59951700aa7abc568fcc4021d61583cedb100205e49dcdfd14eb229fb9dc61d",
+          "sha256": "50fb63cb494f70982b379f60fd7ab43fde38ebc636b2c083d93616633f091e6b",
           "bytes": 42982
         },
         "modules/M02-llm-foundations/M02.03-tokenization/slides/lecture.pdf": {
-          "sha256": "2235dd9c94fe357d8a2999cd3fdb6dffb8b74d5d6e42cbefdb90186cd4b72f9c",
+          "sha256": "008868e73041740796fb2ece4fcac4414ba01b93ba7fe02a824a48bcebbdeea9",
           "bytes": 97849
         }
       },
@@ -240,15 +240,15 @@
       },
       "files": {
         "modules/M02-llm-foundations/M02.04-language-modeling/notes.fa.pdf": {
-          "sha256": "ecaeec9d5c2c610710ee20d99077d7e8b6b0e9338119206e4003b632df1f1e8b",
+          "sha256": "1d3a5bc272be4f8854665e665f4408a94d59ee22647283a0fac76fd74509d750",
           "bytes": 117939
         },
         "modules/M02-llm-foundations/M02.04-language-modeling/slides/lecture.pptx": {
-          "sha256": "0f26908902282e2d10c0e67b1f884d4ea8dfeef8de912a1c6657ef6beb071d48",
+          "sha256": "c6a1a5161d4a62520adfb205f74f3e2adb480716da2b3b88a52f981a9d6721e7",
           "bytes": 42114
         },
         "modules/M02-llm-foundations/M02.04-language-modeling/slides/lecture.pdf": {
-          "sha256": "c74291128f3aadde06190ca61535843f39a8967c88b15d78e5d1ac8dab9fc499",
+          "sha256": "625118c04f347df2045706f8c2a7ffd904adc248c094d08231d7735746f229c4",
           "bytes": 85892
         }
       },
@@ -265,15 +265,15 @@
       },
       "files": {
         "modules/M02-llm-foundations/M02.05-transformer-attention/notes.fa.pdf": {
-          "sha256": "9c7861f83e84edba1c3e5fcc1d5de6f5da176928f988887cf5f2010c4ced84f4",
+          "sha256": "8ebda9a2b470b3525594711fe69a3a8f72e84679e9ed06f9da3129550aa15799",
           "bytes": 166034
         },
         "modules/M02-llm-foundations/M02.05-transformer-attention/slides/lecture.pptx": {
-          "sha256": "933aeafa8dc89780c6ee1d0d594d5f6f500a091f79a32aca2e1871fe12b24471",
+          "sha256": "c4e5b66ef52b63cf96a73cff7e909e824a26b2cfc3eb231758c3c07f7e84e16c",
           "bytes": 46397
         },
         "modules/M02-llm-foundations/M02.05-transformer-attention/slides/lecture.pdf": {
-          "sha256": "672a1a906c05fac96046a8722c6280654aa5fae8b97e3af117484b72bbce494d",
+          "sha256": "903b221a68051133ec47f432bb8230c54792cf09c0b6cbf0f7a0cafc95c7dc25",
           "bytes": 105858
         }
       },
@@ -290,15 +290,15 @@
       },
       "files": {
         "modules/M02-llm-foundations/M02.06-training-alignment/notes.fa.pdf": {
-          "sha256": "385641f82d00b133f7ae7c28cfa2acc0bb8dc17a4f3bae84f7d3033a866d56cc",
+          "sha256": "e216c3c6e2ad6296228ccb02058a197b797aa80140d82942b977bcd8517924c8",
           "bytes": 139961
         },
         "modules/M02-llm-foundations/M02.06-training-alignment/slides/lecture.pptx": {
-          "sha256": "2f5e0eddc6c7098467646b58f520e0a5dac1b29a74d2c5ef9828efb5289fe241",
+          "sha256": "21a9278aebd2682d16a0591ae4cabc915f6675f82e6586be34afc6d9fda7ff28",
           "bytes": 44104
         },
         "modules/M02-llm-foundations/M02.06-training-alignment/slides/lecture.pdf": {
-          "sha256": "7abc58068f65cc65caf4b25be1660cacf05b2e62997ca247896cff03a80d0130",
+          "sha256": "75adfeaea06d15455af92b9e12f6bbb98e71e0db7e906faf6e2d5d61ca78e7fe",
           "bytes": 94277
         }
       },
@@ -315,15 +315,15 @@
       },
       "files": {
         "modules/M02-llm-foundations/M02.07-inference-sampling/notes.fa.pdf": {
-          "sha256": "385327a8aa7ddd7bc1feb93c3f7b11dc3d1ae92e0b9b729ded38dcd6b0113890",
+          "sha256": "ad1abd3cf501d9710555df03def87cbe7dc8466dfa9bf762a78da9c910bc55e8",
           "bytes": 130523
         },
         "modules/M02-llm-foundations/M02.07-inference-sampling/slides/lecture.pptx": {
-          "sha256": "0013161764a73cf4b8ca56938a9b23ea36f3e3603fd07bd11c035a2755d24766",
+          "sha256": "1da84df0e2788be2a31962fbdd5bf1a668830ff4ffbd468a0caeaf58487e08f0",
           "bytes": 44065
         },
         "modules/M02-llm-foundations/M02.07-inference-sampling/slides/lecture.pdf": {
-          "sha256": "d0ff17bdc94085b8337a4025d25e16175f3b2c5b7bde4d1f272a65363f6a8d8b",
+          "sha256": "d8c10846ca2529325f6dd5be0a5f2e7689570db5bceb2c906a5e2153b030b4fa",
           "bytes": 93374
         }
       },
@@ -340,15 +340,15 @@
       },
       "files": {
         "modules/M02-llm-foundations/M02.08-reasoning-multimodal/notes.fa.pdf": {
-          "sha256": "0f5aaa4840fd5be5f65edae7c7093a7bc1346451e8837e9c0af4bbd027b80d24",
+          "sha256": "f347ec224ae398388d33e83128ac63b0424861dc19873daa71856203fd5f03a2",
           "bytes": 101508
         },
         "modules/M02-llm-foundations/M02.08-reasoning-multimodal/slides/lecture.pptx": {
-          "sha256": "03dbc70fd57d428c577ca88782b5f78ba9869d00c25b8a588077c2d70988bb5b",
+          "sha256": "4c4cc070a05009b53d9d7f43da2beb40f1df8de784490fabfaf7d2fcba9b6cbd",
           "bytes": 44523
         },
         "modules/M02-llm-foundations/M02.08-reasoning-multimodal/slides/lecture.pdf": {
-          "sha256": "cf616f8f0aea999966cdb2dfda5309c4aa5075823f6467a5e739e51835408339",
+          "sha256": "2d9e906e74a14a1d16462b32922d7b4e5b72434d2bc4ab06f027d741ef694ac1",
           "bytes": 93017
         }
       },
@@ -365,15 +365,15 @@
       },
       "files": {
         "modules/M03-prompt-engineering/M03.01-direct-api/notes.fa.pdf": {
-          "sha256": "44235ff944fdadafc0e168478376bdb54ff4d8f559fbca542a71113c1567c15e",
+          "sha256": "6e3d20d98ee995d18da70ce1dc42624df53ca76d0a6d2d5bd40f0b78362d40b5",
           "bytes": 119054
         },
         "modules/M03-prompt-engineering/M03.01-direct-api/slides/lecture.pptx": {
-          "sha256": "6366c12516e73709052fd0039ee102d3c952bd5aec56f62cb8a1e3147c34043f",
+          "sha256": "ff1444b5dc8ecf391cc333f113f70e1d0aa7c0f235e3a090c7a5afb9631e68dc",
           "bytes": 39094
         },
         "modules/M03-prompt-engineering/M03.01-direct-api/slides/lecture.pdf": {
-          "sha256": "c6ed4b18b9e3839838773a84b7735259c31bc7ba613ee4160bfd58e265a6f704",
+          "sha256": "15b2dae62d4897c933bb254fbbc33838e9a2c79caef4b1d6a47d9ef96a797ba8",
           "bytes": 83428
         }
       },
@@ -390,15 +390,15 @@
       },
       "files": {
         "modules/M03-prompt-engineering/M03.02-messages-trust/notes.fa.pdf": {
-          "sha256": "44d56ebb62310c57f9791cfed03d47c86c00ddc2f692dfd39f4b98f944e1f7ee",
+          "sha256": "7de130c622912951f6986e3d3f137a485e711b5b5ec4353ff0f15a574baf698b",
           "bytes": 113070
         },
         "modules/M03-prompt-engineering/M03.02-messages-trust/slides/lecture.pptx": {
-          "sha256": "72513eb0e63d2c2f404c11b63fe6c53242145d9301c77a1824ec2569e4b205d1",
+          "sha256": "521f019d0dcdc3605e4acd01b8be5e3bf3d26151c9ac3f9788620a19638f2d0c",
           "bytes": 39038
         },
         "modules/M03-prompt-engineering/M03.02-messages-trust/slides/lecture.pdf": {
-          "sha256": "b0ef73240fb93dd3e16d41cf1842005398b0f22e45294c5a8bbde4ff299fd359",
+          "sha256": "b7a104aa3001db8baf14c732de2e7a6fc0147d79584c02a41eeb35db52a0ea17",
           "bytes": 80200
         }
       },
@@ -415,15 +415,15 @@
       },
       "files": {
         "modules/M03-prompt-engineering/M03.03-few-shot/notes.fa.pdf": {
-          "sha256": "59cb3b1cfe0e2daba4ce285ccc4f3a4dcbf26ed0e907e9512e0a83727e58ab7a",
+          "sha256": "59388298d7ca4baf223cd60a2bc19f40c86d691706021ad505667fd32aba2190",
           "bytes": 126252
         },
         "modules/M03-prompt-engineering/M03.03-few-shot/slides/lecture.pptx": {
-          "sha256": "1fb738c700ba703caf5763487f48577c0ecea90486f5dd1a19074f4f6ed74f14",
+          "sha256": "f2e34ba058d75253a0168245d100704038a80f521bca2b94c78eed63d42c18aa",
           "bytes": 39012
         },
         "modules/M03-prompt-engineering/M03.03-few-shot/slides/lecture.pdf": {
-          "sha256": "f2b95ac9be195e3642edb6dc2ce9a70994a0261f377fba658580f9956e0cac43",
+          "sha256": "f2acb6608d0132b7b56a3fa66e6d36b1323a5123703eef68226175b855a8c684",
           "bytes": 82482
         }
       },
@@ -440,15 +440,15 @@
       },
       "files": {
         "modules/M03-prompt-engineering/M03.04-decomposition/notes.fa.pdf": {
-          "sha256": "959756c53f45f653654da6b7362dd94d77f4bc0e41d170d6af23f498327b3a18",
+          "sha256": "d08d07ab1303b9de89d4e7ad3f624ab856ee1cefeb44f119fffbbb08146fa2a9",
           "bytes": 115378
         },
         "modules/M03-prompt-engineering/M03.04-decomposition/slides/lecture.pptx": {
-          "sha256": "21cf57f58097f0e80cb5f5a071e0ffe7859fa2e0dcd4d2037c0602eb9645b029",
+          "sha256": "58d4324b7595b965fde16f60c4bd971a172f1353806fb4bdac13fbcc16113b2f",
           "bytes": 39009
         },
         "modules/M03-prompt-engineering/M03.04-decomposition/slides/lecture.pdf": {
-          "sha256": "69e8c11c2aa602c8c6d99583690ff6a7ed70785b42843d538eac77e2a4d07556",
+          "sha256": "a815d6d780efae8d759108ea842b3945a5ad8a0970b8dfa021b352e973bab519",
           "bytes": 83140
         }
       },
@@ -459,21 +459,21 @@
       "note_pages": 5,
       "slide_pages": 6,
       "sources": {
-        "modules/M03-prompt-engineering/M03.05-structured-output/notes.fa.md": "790ab06bd59284567b60d15c5214c6d11a453ff395c7c5df48c88a2fd77b1f2d",
+        "modules/M03-prompt-engineering/M03.05-structured-output/notes.fa.md": "872de5d5cae9aff3345561a893c2c206a0f31924389c8345e5c33652804d9777",
         "modules/M03-prompt-engineering/M03.05-structured-output/references.md": "515046b1515b86041dadc4baec94e1b8e63c00815c86a0357468cdd16fd27fcf",
         "modules/M03-prompt-engineering/M03.05-structured-output/slides/lecture.json": "88c481d8c9fb53eabb1f8f25fff8b15474a1ce707cd568ebd93a25c818e13513"
       },
       "files": {
         "modules/M03-prompt-engineering/M03.05-structured-output/notes.fa.pdf": {
-          "sha256": "2f5384362ff7c23fcfb4591050d234b37ffa1b451332d30ccca2c6b164eed6d5",
-          "bytes": 127735
+          "sha256": "e19398110213195d264ca3c053e9b0273617d6520fcb14bcaa3560fa2a29575c",
+          "bytes": 126065
         },
         "modules/M03-prompt-engineering/M03.05-structured-output/slides/lecture.pptx": {
-          "sha256": "2d0a6581fe05f342175a6c61bd1edd932abdc594c03db7bf04530b32fc412d7f",
+          "sha256": "cd05a2786dd105cf3c169caa01223f3155279342560a3fd72da38ea5ea4a47e1",
           "bytes": 39038
         },
         "modules/M03-prompt-engineering/M03.05-structured-output/slides/lecture.pdf": {
-          "sha256": "041a03b8a330f34915f8fc7112fc5778a50bc6407e7b1fe8e41c6fdab11701a9",
+          "sha256": "97fa561a5a4e4179c052f6a9133b73c800dab515a25cf46ea47e043385f549c4",
           "bytes": 82213
         }
       },
@@ -484,21 +484,21 @@
       "note_pages": 5,
       "slide_pages": 6,
       "sources": {
-        "modules/M03-prompt-engineering/M03.06-prompt-evaluation/notes.fa.md": "d29998c77b002126df447f099d0f315a231211209cb5872fa50bd6022bcba195",
+        "modules/M03-prompt-engineering/M03.06-prompt-evaluation/notes.fa.md": "30d0ce7d8029fc61f1f8b00fcc762bb4e35716d0255f28775a9b23f27661affb",
         "modules/M03-prompt-engineering/M03.06-prompt-evaluation/references.md": "47f1bf7dae805d0d9ad3d6757c580020e99b81586429bdc93e10a0d1db256c98",
         "modules/M03-prompt-engineering/M03.06-prompt-evaluation/slides/lecture.json": "c0f29c4579f810c89ff6d52a7070508ef57a1806a4498238f15337a4cce9c909"
       },
       "files": {
         "modules/M03-prompt-engineering/M03.06-prompt-evaluation/notes.fa.pdf": {
-          "sha256": "0dd65132fcf13850834158c3480e4861a8919564d1ebeb5e5f06f471e1549b31",
-          "bytes": 115196
+          "sha256": "61696723ce81814e160fdecb2a74171698f391c7311ca69de28580922057bf08",
+          "bytes": 115312
         },
         "modules/M03-prompt-engineering/M03.06-prompt-evaluation/slides/lecture.pptx": {
-          "sha256": "1c4507f11332a78975e54402ec7f824e82a6cf365948fff3b2d7a6bcec543949",
+          "sha256": "53f917a5b65a245df21a34c4bb0c581631196ec2e8db3d7d2bf1d874a4d65bcf",
           "bytes": 38895
         },
         "modules/M03-prompt-engineering/M03.06-prompt-evaluation/slides/lecture.pdf": {
-          "sha256": "fa71fc6e51dd27e787b18f759d6acd5054cbad392b34b9a48b5de25846fd3e8a",
+          "sha256": "db771d9c1f72b5e4a1bd71b92fb211bba5f5c7c5ebe90c9341cbe877ce295d2e",
           "bytes": 80368
         }
       },
@@ -515,15 +515,15 @@
       },
       "files": {
         "modules/M03-prompt-engineering/M03.07-model-selection/notes.fa.pdf": {
-          "sha256": "11e18ed0b69d9219534ad00018b689ea4b97689ac70ba21faef8ecfc0f35ebbf",
+          "sha256": "aadeeb9fe5cfd59b06824d3e21158b856c8793d06fb09d5a3b84cd9d0b77707b",
           "bytes": 112057
         },
         "modules/M03-prompt-engineering/M03.07-model-selection/slides/lecture.pptx": {
-          "sha256": "584ce98506a1a393cdfa75dc22ed71a06690734fd7f0bc9f512d44f99c2ec2a1",
+          "sha256": "7322529e5deb9685a8f2eb11fa83ca29b49486d355ddff8181b2a41ed5855a31",
           "bytes": 39103
         },
         "modules/M03-prompt-engineering/M03.07-model-selection/slides/lecture.pdf": {
-          "sha256": "8aeb1e1105207ef99f3e413322830ad259c1a6c7528bf12d1eb69d100b3f7aef",
+          "sha256": "e461f7f02039575d63fc10d67554e0f1d479b6acd6bc22987658dc8d93b76ae5",
           "bytes": 81809
         }
       },
@@ -540,15 +540,15 @@
       },
       "files": {
         "modules/M04-langchain-core/M04.01-ecosystem-agent/notes.fa.pdf": {
-          "sha256": "af2d974440b36ff640e817f01143ed549b53061c15daa92bd05fb0441c87cc07",
+          "sha256": "9ed375ca3534294cadcd7e1eea5b9cbf1d037bf0dfe9ad3e1ea06109a058ffa4",
           "bytes": 117972
         },
         "modules/M04-langchain-core/M04.01-ecosystem-agent/slides/lecture.pptx": {
-          "sha256": "fe6f7dcaf58520ecd084a93f505ede97c2536d4ed79d59aca16355102e0e938d",
+          "sha256": "35e844325ac3da0e5788c81e3066af07cee65d61bc8d2ac84ac3957143e00690",
           "bytes": 38911
         },
         "modules/M04-langchain-core/M04.01-ecosystem-agent/slides/lecture.pdf": {
-          "sha256": "e9a71dee99fdb56f807fe466a94b8056608061c69b3cd38796569683d3b090ff",
+          "sha256": "f266b4fc5ca4dfb416aaafecb346e78bd43aec67f7d198df81c98eea355c8971",
           "bytes": 81757
         }
       },
@@ -565,15 +565,15 @@
       },
       "files": {
         "modules/M04-langchain-core/M04.02-chat-models/notes.fa.pdf": {
-          "sha256": "df70413166dbaa4d7c2bc50e18d5620c9e13d9f3b8d8d1f1296bcb8f4e42118f",
+          "sha256": "6503e138fd4b409638be733c06ddebdf54c3a24755a86482287b71dc2b3ddd53",
           "bytes": 153569
         },
         "modules/M04-langchain-core/M04.02-chat-models/slides/lecture.pptx": {
-          "sha256": "bb57d2e16623e4dbcfdea1d733014b9b38258e2f71f2aee26cb002cd96c83edc",
+          "sha256": "1bb6cd1dd2dd92fdfdb8a2f2a6a64a194eea11f8650890fed688e2d527ae114d",
           "bytes": 46994
         },
         "modules/M04-langchain-core/M04.02-chat-models/slides/lecture.pdf": {
-          "sha256": "41ce10049b3d9b047e472c419375bc5b6badaa31966f1036fac96ce9e182b423",
+          "sha256": "ccf095c51844c446788054e19d12501a9bd9ea4718e099ec17104a6d2eb61944",
           "bytes": 107681
         }
       },
@@ -590,15 +590,15 @@
       },
       "files": {
         "modules/M04-langchain-core/M04.03-messages-content/notes.fa.pdf": {
-          "sha256": "19350d1be24255e14ee5f3ae954d8d1798c4460ab25c971c5efcc8b13e90d469",
+          "sha256": "b20099685c9d5ad7c7f8b827c56e8b5386352312404a350dc422deaec07bea40",
           "bytes": 114439
         },
         "modules/M04-langchain-core/M04.03-messages-content/slides/lecture.pptx": {
-          "sha256": "e6780681a40bdc946207638230e1f527744e7eca53a578fc680a47701d487a76",
+          "sha256": "0c8a5523dbe47ae63d3237ac6ef89d639ec863c551095f7fca4ab7f7ba5139b5",
           "bytes": 38955
         },
         "modules/M04-langchain-core/M04.03-messages-content/slides/lecture.pdf": {
-          "sha256": "82fc135d89de5ab41aeb93fb5c15614e508875ca4d4151130447f1e603190260",
+          "sha256": "00fc199b8922730af302291d0c33b570153ca20aec49255465c5f8de6a243192",
           "bytes": 80770
         }
       },
@@ -615,15 +615,15 @@
       },
       "files": {
         "modules/M04-langchain-core/M04.04-prompts-parsers/notes.fa.pdf": {
-          "sha256": "6854b36f06985118838b108607af2f51617aceaa9d058998f4b4b6130a36b596",
+          "sha256": "138c6c58034e62e1143e9a46183453357df75a97e4d767f439347d8c83b688d0",
           "bytes": 120252
         },
         "modules/M04-langchain-core/M04.04-prompts-parsers/slides/lecture.pptx": {
-          "sha256": "c45866cc89d98d5fb9f33613df7fb4bfb1d4955492f3447f72aa4696f65c386b",
+          "sha256": "7120826a2893583a56460ca97c10503ba5c4fdeb4b707862f4e8924d98bc663c",
           "bytes": 38968
         },
         "modules/M04-langchain-core/M04.04-prompts-parsers/slides/lecture.pdf": {
-          "sha256": "03a8379fdb36566064e1214216ccc206c4ba156e22204c3086eab68deec29061",
+          "sha256": "f36b2a59de931169d9b9c48493ae8c878e725b260fc8018b4ed11b9eb63cf3e6",
           "bytes": 82402
         }
       },
@@ -640,15 +640,15 @@
       },
       "files": {
         "modules/M04-langchain-core/M04.05-runnable-interface/notes.fa.pdf": {
-          "sha256": "c92dfd8c7c35423c09da5eb27fd0370830b8c5909aba3bee8d9119c3ea0ac75c",
+          "sha256": "95d9bc2d4459110b1c19fc14d17a542978f54b267396dcce8d383fab1be3810c",
           "bytes": 124579
         },
         "modules/M04-langchain-core/M04.05-runnable-interface/slides/lecture.pptx": {
-          "sha256": "bba4ab8e1bfda13aa6d8435c0ffa5b7f73127c78c23e7e69eecb08118a69ebed",
+          "sha256": "250f17ff654739bdffed623f07dac733909e5f0feaa9439f28e62f0f484339d4",
           "bytes": 40501
         },
         "modules/M04-langchain-core/M04.05-runnable-interface/slides/lecture.pdf": {
-          "sha256": "79ee35b2472c4e56a9683ca77cc2254f1d105697aa5d23bcf1baf768e6546cdf",
+          "sha256": "d83e4ff2c9ca2e1537942581bfd8a2773841579ea834a5e0594adbb8f18434f4",
           "bytes": 90396
         }
       },
@@ -665,15 +665,15 @@
       },
       "files": {
         "modules/M04-langchain-core/M04.06-lcel-composition/notes.fa.pdf": {
-          "sha256": "5daf2c691dd31916d87163c4045835c455ad937185235168f17a5bab97dd76b2",
+          "sha256": "a392a698bf100d571c19fdaaa5669c0db75e87869c718486de2d416fc8342311",
           "bytes": 110352
         },
         "modules/M04-langchain-core/M04.06-lcel-composition/slides/lecture.pptx": {
-          "sha256": "ff6eb957cc79230de43a69ce5e2a407c3384e1c95f1828a3d0363805f195491f",
+          "sha256": "fa87d16bebbb8342d022ede04105ba3e14b1fef97fb8ad5fdd2a8a4b6fb91afc",
           "bytes": 42464
         },
         "modules/M04-langchain-core/M04.06-lcel-composition/slides/lecture.pdf": {
-          "sha256": "c19562d98c8bdfd2aa7cf5f7e8f6da5ba4dbb88f5b3deb5ac8c67ccfbc1b0270",
+          "sha256": "4f05f64b0dcc429fc8e669f9715cd6b486de6b22958668b87533368d63e79bd9",
           "bytes": 96858
         }
       },
@@ -690,15 +690,15 @@
       },
       "files": {
         "modules/M04-langchain-core/M04.07-execution-resilience/notes.fa.pdf": {
-          "sha256": "9497c38ff72cfcb4ea620a16b0e5a7dd2243585c5530f8f4dcd4f7bcc3c23f14",
+          "sha256": "f99f5ffdb1647f6f5f5c215db5e07d59aea1b2a57730d2591ba9e4ee95db097b",
           "bytes": 125651
         },
         "modules/M04-langchain-core/M04.07-execution-resilience/slides/lecture.pptx": {
-          "sha256": "fff83913b2e61f557638d92e4643a9724fa84d0e9bf4a2167a915ffef8df8129",
+          "sha256": "5a4708bd66755a7f2fe7bc1095c89c7652eb9e632f6f6368ededd4a2607fe518",
           "bytes": 42770
         },
         "modules/M04-langchain-core/M04.07-execution-resilience/slides/lecture.pdf": {
-          "sha256": "2e2a109cce88c5e15c00adf9923ca6a1feb0298fb31c1f147181b42dab413781",
+          "sha256": "dd369bf1b43725c19c377a9a710243970357453063a8986b6e1f0f0b06dd180e",
           "bytes": 96801
         }
       },
@@ -715,15 +715,15 @@
       },
       "files": {
         "modules/M05-tools-integrations/M05.01-calling-execution/notes.fa.pdf": {
-          "sha256": "9eacf114253e655631fc6aa31629c6e8ef143e41a4e851d82bb981c98e1cde34",
+          "sha256": "ce070a255457a5ccb0068cb91ffdd74f76dc002d4a80e9a036e1e469a8c337f8",
           "bytes": 108859
         },
         "modules/M05-tools-integrations/M05.01-calling-execution/slides/lecture.pptx": {
-          "sha256": "680c58e42d969a4c95d8e0404fa2cba15900116b378a03d3012f4d9ab582bc6a",
+          "sha256": "190db1038baa81cbfc591f25ed20a9d42fd756e2363ed66e3cb6b0bc268ab74d",
           "bytes": 38906
         },
         "modules/M05-tools-integrations/M05.01-calling-execution/slides/lecture.pdf": {
-          "sha256": "04b48648b7c906d6e41f7cbdbd3ea596ec90c70b4b71919f827a44147f4808b8",
+          "sha256": "a201841a88732787a5b93e4cc2368a49a286fb3e46021c315a060cb7396e7501",
           "bytes": 80574
         }
       },
@@ -740,15 +740,15 @@
       },
       "files": {
         "modules/M05-tools-integrations/M05.02-typed-tool/notes.fa.pdf": {
-          "sha256": "2cd20c57cf6a33768507fe7e4f9e5a1e2e655a7694de0cee8b37a3be8679cbbe",
+          "sha256": "516dd75fafd789c93589cc7d6d3b41a55a5bb659641a2823a2192307e1d522fc",
           "bytes": 102619
         },
         "modules/M05-tools-integrations/M05.02-typed-tool/slides/lecture.pptx": {
-          "sha256": "1730a72260efdaf23e13478e4728a9cd6612435a29a72e76cc939237617d33e0",
+          "sha256": "a21f8ba3c3188f5b3b9c49d12f2ff277a5486bcdde7588c8fd0005159e724526",
           "bytes": 38570
         },
         "modules/M05-tools-integrations/M05.02-typed-tool/slides/lecture.pdf": {
-          "sha256": "9e720db36fe70ca55bba47fc271c0e37b97bd461f64ad409124f78e5f9d8673d",
+          "sha256": "8288c8de2cde5d8d7dde4cde125f9730a915161e92ce9dd518d1c158bccf82e0",
           "bytes": 79185
         }
       },
@@ -765,15 +765,15 @@
       },
       "files": {
         "modules/M05-tools-integrations/M05.03-schema-toolmessage/notes.fa.pdf": {
-          "sha256": "0b91e8936753fda5f2626fe422fdd5ee4c9d367e279c3ff7d94aa43629b4b1d3",
+          "sha256": "df7948ae9666d6f5628064118e619db92f1c6ffdc5eb9b5e52b67b5558aea60c",
           "bytes": 114842
         },
         "modules/M05-tools-integrations/M05.03-schema-toolmessage/slides/lecture.pptx": {
-          "sha256": "e547d4e259e5a24a2d090cbbe02d7edab6f9693df70f9da4dc9d9cb6f1593de5",
+          "sha256": "20e659b4027747fbd51454094af1402eb383ef89466c708888838980dd3182f5",
           "bytes": 38980
         },
         "modules/M05-tools-integrations/M05.03-schema-toolmessage/slides/lecture.pdf": {
-          "sha256": "bbc878d7f5e3dcdd0afbdda99af86a864f50511ae41cf49e9174d85ab0a2dfc0",
+          "sha256": "7dfc64c848d464f6a0dd1dab33e916f2cbb51d13cf09818b6f214b5afe86e6fd",
           "bytes": 82615
         }
       },
@@ -781,24 +781,24 @@
     },
     {
       "id": "M05.04",
-      "note_pages": 6,
+      "note_pages": 5,
       "slide_pages": 6,
       "sources": {
-        "modules/M05-tools-integrations/M05.04-manual-loop/notes.fa.md": "ff3bbf62dba63a25028c7f38c7ea4597844f438438e6efcb5febcdce36e9ccb7",
-        "modules/M05-tools-integrations/M05.04-manual-loop/references.md": "13c8212c680c719dbf6f2c6c2fc3c5b0f30f36de7c7dc69bb5e1df596bb3660f",
+        "modules/M05-tools-integrations/M05.04-manual-loop/notes.fa.md": "aeae267fa3c3190d2984ef2f22ceb95af7f5230dd5744b2cf363e56a936d5a0e",
+        "modules/M05-tools-integrations/M05.04-manual-loop/references.md": "af8793337ae38207c77e248ca130ec3c4056ea4afb2bc9b788ef22b11bbcc01b",
         "modules/M05-tools-integrations/M05.04-manual-loop/slides/lecture.json": "b7d14ac71bb51b7c96c33c468c7c4197ab21c6249583408a96cb8404cb5c676a"
       },
       "files": {
         "modules/M05-tools-integrations/M05.04-manual-loop/notes.fa.pdf": {
-          "sha256": "308140db0b5e2f62ee2cf5beb9debdfa731d3b3e30671682d76c0272118c4a1a",
-          "bytes": 112144
+          "sha256": "f6efb0fc472b305bd6776ac44be0f4297035ce7338bcc5128162606edaca1eab",
+          "bytes": 109346
         },
         "modules/M05-tools-integrations/M05.04-manual-loop/slides/lecture.pptx": {
-          "sha256": "2db530b5ae7a165dce18e1446567d871293290025416e73762613047bbe834c1",
+          "sha256": "5bc9076a56f3a0ad257602f1769462fb37653e5a97d6a317156c6198296414a9",
           "bytes": 38968
         },
         "modules/M05-tools-integrations/M05.04-manual-loop/slides/lecture.pdf": {
-          "sha256": "45d22f202932f358fc6fd4f8fd52e37fc6a0f85de832733c8ea21a7fe8766590",
+          "sha256": "e549096c6dc4f3d1a65d01baf7e217e1e3afab72ef60d2859d90ac094cebd341",
           "bytes": 81202
         }
       },
@@ -815,15 +815,15 @@
       },
       "files": {
         "modules/M05-tools-integrations/M05.05-integrations/notes.fa.pdf": {
-          "sha256": "bbaeb83f9efcb0b4e1b3cddca1c5de4b63f41f0372206f38c317cf268d1f4c7d",
+          "sha256": "0c51aeda73447ac1730f45a9fca0feaf1a0f7e1840e472330cf105a58de5d668",
           "bytes": 127772
         },
         "modules/M05-tools-integrations/M05.05-integrations/slides/lecture.pptx": {
-          "sha256": "d053f0ce57b2613d92ff34f82f7051a22559d97ebfbc60394f6d54b246cceb57",
+          "sha256": "d42d2ed1f4ccf58fbcfc6376d06a216e8fb11b5fa5fd25df2d6089e427938d39",
           "bytes": 38810
         },
         "modules/M05-tools-integrations/M05.05-integrations/slides/lecture.pdf": {
-          "sha256": "9b807711fcf44023de6e3bade54b7357087956e18d3330f3da8af17ac946368c",
+          "sha256": "7787f975e1065975b99acf84de897e1a44165cbfcbff60cb8a35aca472910180",
           "bytes": 86456
         }
       },
@@ -840,15 +840,15 @@
       },
       "files": {
         "modules/M05-tools-integrations/M05.06-dynamic-permissions/notes.fa.pdf": {
-          "sha256": "f0dc050fd4258d7a0f36c7dce265ae21dc69d86a24e378254c45e2eb652a32e6",
+          "sha256": "8e1136718de94d6c748b2c2f2d03c10acb047bcfaf05ee9ba5bc37fbf3f17b95",
           "bytes": 121604
         },
         "modules/M05-tools-integrations/M05.06-dynamic-permissions/slides/lecture.pptx": {
-          "sha256": "8fcca4e0d05aa842b50c1a3683a2bd7fc33a97f51997675af48fd219e37c93a1",
+          "sha256": "67cc2dd02fc6c9e7c1d154124b94c9c205c11d93d17326b2d499d9a57d6a5f57",
           "bytes": 40769
         },
         "modules/M05-tools-integrations/M05.06-dynamic-permissions/slides/lecture.pdf": {
-          "sha256": "b12c95221be967c3b6b927a3a0f109721c51cb15c42dff79d4e348fcd3a561a9",
+          "sha256": "0f986445a8376ef56cf365f0f5164641b5feb3aff4e2ee3fa36ccf600a4e7f16",
           "bytes": 90413
         }
       },
