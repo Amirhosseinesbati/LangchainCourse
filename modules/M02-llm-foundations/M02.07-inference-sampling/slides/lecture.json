@@ -1,0 +1,101 @@
+{
+  "id": "M02.07",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Inference و کنترل تولید",
+      "tag": "Prefill\n→ Decode\n→ Stop",
+      "body": "انتخاب decoding با کیفیت، هزینه و سرعت پیوند دارد."
+    },
+    {
+      "type": "flow",
+      "title": "زمان اجرای مدل",
+      "items": [
+        [
+          "Prompt",
+          "توکن ورودی"
+        ],
+        [
+          "Prefill",
+          "ساخت K/V"
+        ],
+        [
+          "Decode",
+          "تولید توکن"
+        ],
+        [
+          "Stop",
+          "EOS یا محدودیت"
+        ]
+      ],
+      "body": "TTFT با سرعت تولید توکن یکسان نیست."
+    },
+    {
+      "type": "formula",
+      "title": "Temperature",
+      "equation": "p_i = softmax(z_i / T), T > 0",
+      "body": "دمای کم توزیع را متمرکزتر می‌کند؛ صفر قرارداد greedy است."
+    },
+    {
+      "type": "bars",
+      "title": "Top-p = 0.6 پس از نرمال‌سازی",
+      "labels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "values": [
+        0.625,
+        0.375,
+        0
+      ],
+      "body": "توزیع اولیه [0.5,0.3,0.2]؛ دو توکن لازم‌اند."
+    },
+    {
+      "type": "formula",
+      "title": "حافظه خام KV cache",
+      "equation": "2 × layers × kv_heads × head_dim × tokens × batch × bytes",
+      "body": "مثال ۳۲ لایه و ۴۰۹۶ توکن: ۵۱۲ MiB برای مقادیر فرض‌شده."
+    },
+    {
+      "type": "cards",
+      "title": "Quantization و trade-off",
+      "items": [
+        [
+          "Weights",
+          "حافظه وزن"
+        ],
+        [
+          "KV cache",
+          "حافظه زمینه"
+        ],
+        [
+          "Latency",
+          "وابسته به kernel"
+        ],
+        [
+          "Quality",
+          "نیاز به ارزیابی"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "اثر دما و top-p را عددی مقایسه کنید و حافظه نظری KV cache را محاسبه کنید.",
+        "خروجی نوت‌بوک را با محاسبه دستی تطبیق دهید.",
+        "محدودیت نمونه و ارتباط آن با سیستم واقعی را بیان کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مطالعه تکمیلی",
+      "items": [
+        "Learning LangChain، مقدمه؛ ارجاع دقیق در references.md.",
+        "منابع پژوهشی و مستندات رسمی در فایل همراه.",
+        "مثال‌های عددی تألیفی و آموزشی‌اند؛ بازتولید نتایج مقاله نیستند."
+      ]
+    }
+  ]
+}

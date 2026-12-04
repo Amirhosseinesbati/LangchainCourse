@@ -8,7 +8,7 @@ from pptx.oxml.xmlchemy import OxmlElement
 from pptx.util import Inches, Pt
 
 BG='F8FAFC'; INK='17233B'; MUTED='475569'; TEAL='0E7490'; LINE='CBD5E1'; DARK='0F172A'; WHITE='FFFFFF'
-FONT='Noto Sans Arabic'; LATIN='DejaVu Sans'; MONO='DejaVu Sans Mono'
+FONT='Vazirmatn'; LATIN='DejaVu Sans'; MONO='DejaVu Sans Mono'
 
 def color(s): return RGBColor.from_string(s)
 def shape(slide, x,y,w,h, fill, border=None):
@@ -69,6 +69,35 @@ def build(data,out):
                 text(s,body,x+.18,3.52,2.45,1.15,21,INK,True,align=PP_ALIGN.CENTER)
                 if k<len(d['items'])-1: text(s,'→',x+2.80,3.35,.33,.5,20,TEAL,False,True)
             text(s,d['body'],.75,5.45,11.83,.85,23,MUTED,True)
+        elif d['type']=='formula':
+            shape(s,.7,2.1,11.93,2.75,DARK)
+            text(s,d['equation'],.98,2.35,11.33,2.15,27,'E2E8F0',False,font=LATIN,align=PP_ALIGN.CENTER)
+            text(s,d['body'],.75,5.04,11.83,1.25,24,INK,True)
+        elif d['type']=='bars':
+            values=d['values']; labels=d['labels']
+            if not values or len(values)!=len(labels) or min(values)<0 or max(values)<=0:
+                raise ValueError('invalid bar data')
+            scale=max(values)
+            for k,(label,value) in enumerate(zip(labels,values)):
+                y=2.05+k*(3.25/len(values))
+                text(s,label,.8,y,2.0,.48,18,MUTED,False)
+                shape(s,3.0,y+.04,7.5,.35,'E2E8F0')
+                if value>0: shape(s,3.0,y+.04,7.5*value/scale,.35,TEAL)
+                text(s,f'{value:.4g}',10.7,y,1.75,.48,18,INK,False)
+            text(s,d['body'],.75,5.46,11.83,.85,22,INK,True)
+        elif d['type']=='matrix':
+            values=d['values']; n=len(values); cols=len(values[0])
+            cell=min(1.2,3.0/n,6.8/cols)
+            x0=6.65-cols*cell/2; y0=2.12
+            for row_i,row in enumerate(values):
+                for col_i,value in enumerate(row):
+                    tint=round(255-190*value)
+                    fill=f'{tint:02X}{round(255-95*value):02X}{round(255-70*value):02X}'
+                    x=x0+col_i*cell; y=y0+row_i*cell
+                    shape(s,x,y,cell-.04,cell-.04,fill,LINE)
+                    text(s,f'{value:.2f}',x+.02,y+.02,cell-.08,cell-.08,20,INK,False,align=PP_ALIGN.CENTER)
+            text(s,'Rows: queries / Columns: keys',.75,4.76,11.83,.42,16,MUTED,False,align=PP_ALIGN.CENTER)
+            text(s,d['body'],.75,5.46,11.83,.85,22,INK,True)
         else:
             for k,line in enumerate(d['items']):
                 y=2.03+k*1.04

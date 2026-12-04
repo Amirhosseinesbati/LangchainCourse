@@ -1,0 +1,3 @@
+# M02 production checkpoint — 2026-12-04
+
+8 draft units, 63 slide sources, 8 notebooks. Book preface excerpts (ix–xv) examined; six primary paper abstracts and KV cache documentation reviewed, not full papers. Original toy implementations and examples; no claim of model training or research reproduction. NumPy/PyTorch optional cells are explicitly conditional and not part of base CI unless installed. No real AvalAI call. Typography change: Vazirmatn planned as mandatory media font, with editable text/shape charts, heatmap and equations. Rendered assets, CI conclusions, exact fonts embedded in PDFs and page-level visual checks must be verified before claiming media completion. Full instructor guide and comprehensive final revisions pending.

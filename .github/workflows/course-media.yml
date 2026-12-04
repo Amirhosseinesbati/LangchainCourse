@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'modules/M01-python-engineering/**'
+      - 'modules/M02-llm-foundations/**'
       - 'scripts/build_slides.py'
       - 'scripts/build_module_media.py'
       - 'scripts/validate_notebooks.py'
@@ -12,7 +13,11 @@ on:
 permissions:
   contents: read
 jobs:
-  m01-media:
+  module-media:
+    strategy:
+      fail-fast: false
+      matrix:
+        module: [M01, M02]
     runs-on: ubuntu-latest
     env:
       AVALAI_LIVE: '0'
@@ -28,12 +33,20 @@ jobs:
           python -m ipykernel install --user --name course-check
           sudo apt-get update
           sudo apt-get install -y libreoffice-impress fonts-noto-core fonts-dejavu-core
+      - name: Install Persian font from upstream versioned release
+        run: |
+          mkdir -p ~/.local/share/fonts/vazirmatn
+          for weight in Regular Bold; do
+            curl --fail --location --retry 2 "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/fonts/ttf/Vazirmatn-$weight.ttf" -o "$HOME/.local/share/fonts/vazirmatn/Vazirmatn-$weight.ttf"
+          done
+          fc-cache -f
+          fc-match -f '%{family}\n' Vazirmatn | grep -i Vazirmatn
       - name: Execute notebooks in kernel (offline)
-        run: python scripts/validate_notebooks.py --module M01 --kernel course-check
+        run: python scripts/validate_notebooks.py --module ${{ matrix.module }} --kernel course-check
       - name: Build editable slides and PDFs
-        run: python scripts/build_module_media.py --module M01 --out build/slides
+        run: python scripts/build_module_media.py --module ${{ matrix.module }} --out build/slides
       - uses: actions/upload-artifact@v4
         with:
-          name: M01-slide-drafts
+          name: ${{ matrix.module }}-slide-drafts
           path: build/slides/
           if-no-files-found: error

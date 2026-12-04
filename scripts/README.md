@@ -15,3 +15,6 @@ On Windows use PowerShell equivalents or LibreOffice UI for PDF export. Review e
 
 ## Module-wide export and kernel verification
 Use `python scripts/build_module_media.py --module M01 --out build/slides` to render all units and `python scripts/validate_notebooks.py --module M01 --kernel python3` to run actual kernels after installing the separate media/notebook dependencies. The optional GitHub workflow validates and exports artifacts. It does not publish binaries to main or authorize recording. Review artifact files before use.
+
+## Typography and M02
+Install Vazirmatn regular and bold from the official v33.003 release before building. The renderer now uses this font for Persian, DejaVu Sans for formulas/labels and DejaVu Sans Mono for code. M01 old renders used Noto Sans Arabic; regenerate both M01 and M02. `python scripts/build_module_media.py --module M02 --out build/M02` produces drafts. The media workflow now builds both modules. Verify actual installed/embedded fonts, page count and visual rendering; binary fonts are not in the repo.

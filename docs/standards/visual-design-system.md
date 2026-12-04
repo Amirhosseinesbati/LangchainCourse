@@ -10,3 +10,9 @@
 - جزوه: عنوان، ID، اهداف، توضیح مفهومی، مثال، جزئیات، اشتباهات، تمرین، منابع. نسخه کد و تاریخ بررسی مشخص.
 - نوت‌بوک: هدف، setup، سلول‌های مستقل و توضیح فارسی، خروجی مورد انتظار، تست، جمع‌بندی؛ بدون secrets.
 - فایل editable به همراه PDF قابل خواندن؛ بررسی دستی همه صفحات و تطابق اسلاید با کد. قبل از تولید انبوه، یک نمونه هر نوع اسلاید رندر و ارزیابی شود.
+
+## Typography and visual teaching standard — owner refinement 2026-12-04
+Use Vazirmatn (SIL OFL 1.1; reference release v33.003) for Persian text in all printable material and PPTX, regular/bold in current renderer. Optional extra weights or Estedad headings require separate font installation and layout review. DejaVu Sans Mono for code; English labels/formulas in DejaVu Sans. No font files committed. Install from https://github.com/rastikerdar/vazirmatn/releases/tag/v33.003 and check PDF embedded fonts; PPTX may require local font installation. Do not silently substitute another font for final release. Notebook Markdown and GitHub display depend on viewer theme; use a controlled stylesheet for course exports, not a claim that every browser renders Vazirmatn.
+
+## Rich teaching visual standards
+A lesson should start with a problem, include a worked example, connect mathematical and computational views, demonstrate mistakes and trade-offs, end with a measurable exercise. Use charts from reproducible numerical examples, editable matrices, diagrams, formulas and concise captions as appropriate. Do not fabricate experimental results, decorate without purpose, or pack entire notes into slides. Distinguish toy examples from real model measurements. Formula, bar and matrix types added to the renderer; inspect all rendered slides and PDF font inventory before final approval. Rebuild previous modules to apply the shared typography.
