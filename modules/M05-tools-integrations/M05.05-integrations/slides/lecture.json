@@ -1,0 +1,57 @@
+{
+  "id": "M05.05",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Web، API، SQL و Files",
+      "tag": "Adapter\n→ Boundary",
+      "body": "مرز adapterها را طراحی و query پارامتری روی داده مصنوعی اجرا کنید."
+    },
+    {
+      "type": "cards",
+      "title": "چهار adapter",
+      "items": [
+        [
+          "Web",
+          "منبع نامطمئن"
+        ],
+        [
+          "API",
+          "قرارداد و timeout"
+        ],
+        [
+          "SQL",
+          "query پارامتری"
+        ],
+        [
+          "Files",
+          "شناسه سند مجاز"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "SQL پارامتری",
+      "code": "db.execute('SELECT quantity FROM stock WHERE sku=?', (sku,))",
+      "body": "SQL آزاد مدل وارد execute نمی‌شود."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "برای API خواندنی و فایل محلی، مرز اعتماد و محدودیت ورودی و خروجی تعریف کنید.",
+        "نتیجه واقعی ابزار را از پیشنهاد مدل جدا کنید.",
+        "محدودیت آزمایش را گزارش کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain فصل ۶؛ ارجاع در references.md.",
+        "مثال‌ها تألیفی و داده‌ها مصنوعی‌اند.",
+        "هیچ فراخوانی واقعی AvalAI وجود ندارد."
+      ]
+    }
+  ]
+}

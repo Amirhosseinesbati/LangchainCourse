@@ -1,0 +1,57 @@
+{
+  "id": "M05.02",
+  "slides": [
+    {
+      "type": "title",
+      "title": "ساخت ابزار Python و @tool",
+      "tag": "Function\n→ Contract",
+      "body": "ابزار typed خواندنی بسازید و schema و نتیجه اجرای کتابخانه را بررسی کنید."
+    },
+    {
+      "type": "cards",
+      "title": "قرارداد یک ابزار",
+      "items": [
+        [
+          "Name",
+          "نام یکتا"
+        ],
+        [
+          "Description",
+          "شرایط کاربرد"
+        ],
+        [
+          "Schema",
+          "نوع و قید"
+        ],
+        [
+          "Result",
+          "خروجی محدود"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "ابزار typed",
+      "code": "@tool(args_schema=StockArgs)\ndef read_stock(sku: str) -> str:\n    ...",
+      "body": "تابع دامنه مستقل از adapter می‌ماند."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "ابزار read_policy با enum مجاز طراحی کنید؛ چرا path دلخواه مناسب نیست؟",
+        "نتیجه واقعی ابزار را از پیشنهاد مدل جدا کنید.",
+        "محدودیت آزمایش را گزارش کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain فصل ۶؛ ارجاع در references.md.",
+        "مثال‌ها تألیفی و داده‌ها مصنوعی‌اند.",
+        "هیچ فراخوانی واقعی AvalAI وجود ندارد."
+      ]
+    }
+  ]
+}

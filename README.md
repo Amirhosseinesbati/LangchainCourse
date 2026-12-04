@@ -64,3 +64,10 @@ Root uv.lock صرفاً baseline بدون وابستگی را ثبت می‌کن
 - [گزارش تولید](docs/production/M04-production-status.md)
 
 آزمایش‌های M04 از API واقعی LangChain و مدل/HTTP ساختگی استفاده می‌کنند. نسخه‌های مستقیم SDK مشخص شده‌اند، اما قفل کامل وابستگی و تأیید سرویس زنده AvalAI باقی مانده‌اند.
+
+## تولید M05 — ابزارها و کنترل اجرا
+- [شش درس و نوت‌بوک](modules/M05-tools-integrations/README.md)
+- [ToolPilot](modules/M05-tools-integrations/project/README.md)
+- [گزارش تولید](docs/production/M05-production-status.md)
+
+آزمایش‌های محلی و SDK mock؛ بدون درخواست زنده AvalAI. استفاده مجدد از محیط M04.

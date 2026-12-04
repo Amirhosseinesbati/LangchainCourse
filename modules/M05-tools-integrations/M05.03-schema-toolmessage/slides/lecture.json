@@ -1,0 +1,74 @@
+{
+  "id": "M05.03",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Tool Schema و ToolMessage",
+      "tag": "Call ID\n→ Result",
+      "body": "JSON ابزار ارسالی SDK و تطبیق tool_call_id را آزمایش کنید."
+    },
+    {
+      "type": "flow",
+      "title": "Correlation",
+      "items": [
+        [
+          "AI",
+          "call-1"
+        ],
+        [
+          "Tool",
+          "read_stock"
+        ],
+        [
+          "Result",
+          "quantity=3"
+        ],
+        [
+          "Message",
+          "call-1"
+        ]
+      ],
+      "body": "شناسه درخواست با شناسه پیام یکی نیست."
+    },
+    {
+      "type": "cards",
+      "title": "سطوح اعتبارسنجی",
+      "items": [
+        [
+          "JSON",
+          "نحو"
+        ],
+        [
+          "Schema",
+          "شکل"
+        ],
+        [
+          "Policy",
+          "مجوز"
+        ],
+        [
+          "Domain",
+          "قید موجودی"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "دو فراخوانی یک ابزار با شناسه متفاوت بسازید؛ چرا ترتیب پاسخ یا نام کافی نیست؟",
+        "نتیجه واقعی ابزار را از پیشنهاد مدل جدا کنید.",
+        "محدودیت آزمایش را گزارش کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain فصل ۶؛ ارجاع در references.md.",
+        "مثال‌ها تألیفی و داده‌ها مصنوعی‌اند.",
+        "هیچ فراخوانی واقعی AvalAI وجود ندارد."
+      ]
+    }
+  ]
+}
