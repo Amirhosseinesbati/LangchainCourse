@@ -1,4 +1,6 @@
-# Visual design system v0.1 — proposal
+# Visual design system — previous v2 renderer
+
+**Owner review: existing appearance rejected (2026-12-04).** See [v3 editorial design candidate](visual-design-v3.md). The design gate is open. Do not use the previous renderer as the approved final appearance.
 
 این سند مشخصات اولیه است، نه اسلاید رندرشده یا هویت بصری تأییدشده.
 

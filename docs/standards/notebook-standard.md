@@ -1,4 +1,6 @@
-# Notebook production standard v2 — independent educational notebooks
+# Notebook production standard — independent educational notebooks
+
+**v3 superseding clarification:** [Pedagogy v3](pedagogy-v3.md) takes precedence. Actual model and SDK implementation is the primary teaching path where relevant. Mock examples belong to contract testing or explicitly justified demonstrations, not replacement of required live experiments. Start with the simplest real implementation; add engineering complexity when the lesson requires it. The standalone requirement remains.
 
 **Owner correction (2026-12-04):** the notebook is the primary practical teaching artifact, not a thin consumer of shared implementation. Pedagogical clarity outranks DRY. Repetition of relevant definitions across lessons is intentional. A student must be able to copy a notebook into an empty working directory and execute it in its documented Python/SDK environment without importing anything from this repository or running another notebook first.
 
