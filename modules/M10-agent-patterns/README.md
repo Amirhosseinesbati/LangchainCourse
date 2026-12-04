@@ -1,18 +1,14 @@
-# M10 — Agent Architecture & Design Patterns
+# M10 | معماری و الگوهای ایجنت
 
-Status: planned.
+وضعیت: پیش‌نویس اجرایی؛ پیش‌نیاز M05 و M08.
 
-Book: فصل‌های ۵–۸
+- [اختیار و قابلیت اتکا](M10.01-autonomy/README.md)
+- [فراخوانی، زنجیره و مسیریاب](M10.02-call-chain-router/README.md)
+- [زنجیره، پردازش موازی و هماهنگ‌کننده](M10.03-workers/README.md)
+- [حلقهٔ تصمیم و عمل از پایه](M10.04-plan-do/README.md)
+- [ReAct، اول‌ابزار و بازیابی ایجنتی](M10.05-react-tool-first/README.md)
+- [برنامه، اجرا و بازبرنامه‌ریزی](M10.06-replanning/README.md)
+- [بازبینی، Reflexion و اصلاح با معیار](M10.07-reflection/README.md)
+- [جست‌وجوی برنامه و پایان تضمین‌شده](M10.08-bounded-search/README.md)
 
-Prerequisites: M05, M08
-
-- M10.01: Autonomy و Reliability
-- M10.02: LLM Call، Chain و Router
-- M10.03: Chaining، Parallelization و Orchestrator-Workers
-- M10.04: Agent Loop و Plan-Do از پایه
-- M10.05: ReAct، Always-call-tool-first و Agentic RAG
-- M10.06: Plan-and-Execute، Replanning و Decomposition
-- M10.07: Reflection، Reflexion و Evaluator-Optimizer
-- M10.08: Search-based Planning و Termination
-
-Project: AgentBench Lab. Detailed lessons and verified implementations pending.
+[پروژهٔ AgentBench Lab](project/README.md)
