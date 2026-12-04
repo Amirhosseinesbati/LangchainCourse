@@ -1,0 +1,3 @@
+# Coding standard
+
+Python only for programming examples. Baseline 3.12/3.13, pending package compatibility; prefer type hints, explicit dependencies, meaningful names and small modules. Test deterministic logic with unittest or pytest; isolate real API integration tests and secrets. Never commit API keys, private data or commercial books. Use uv lock only once actually generated; do not fabricate versions. Ruff and pytest planned once dependencies are resolved. Validate tool schemas and permissions. Include Windows/Linux instructions where needed.

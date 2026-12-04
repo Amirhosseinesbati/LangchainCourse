@@ -1,0 +1,69 @@
+{
+  "checked_on": "2026-12-03",
+  "sources": [
+    {
+      "id": "B01",
+      "title": "Learning LangChain, Oshin & Campos, 2025",
+      "scope": "TOC reviewed previously; ch1 pp3–4 setup excerpt retrieved; whole book not verified",
+      "status": "partial"
+    },
+    {
+      "id": "D01",
+      "url": "https://docs.langchain.com/oss/python/langchain/overview",
+      "status": "overview reviewed",
+      "modules": [
+        "M04",
+        "M11"
+      ]
+    },
+    {
+      "id": "D02",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "status": "overview reviewed",
+      "modules": [
+        "M08",
+        "M09",
+        "M10"
+      ]
+    },
+    {
+      "id": "D03",
+      "url": "https://docs.langchain.com/oss/python/deepagents/overview",
+      "status": "overview reviewed",
+      "modules": [
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "id": "D04",
+      "url": "https://docs.langchain.com/langsmith/observability",
+      "status": "overview reviewed",
+      "modules": [
+        "M17"
+      ]
+    },
+    {
+      "id": "D05",
+      "url": "https://docs.astral.sh/uv/guides/projects/",
+      "status": "project guide reviewed",
+      "modules": [
+        "M01"
+      ]
+    },
+    {
+      "id": "D06",
+      "url": "https://docs.langchain.com/llms.txt",
+      "status": "index candidate; exhaustive page audit pending"
+    },
+    {
+      "id": "D07",
+      "url": "https://docs.langchain.com/oss/python/migrate/langchain-v1",
+      "status": "recheck before affected lesson",
+      "modules": [
+        "M04",
+        "M11"
+      ]
+    }
+  ]
+}

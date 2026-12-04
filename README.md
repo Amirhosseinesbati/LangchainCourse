@@ -1,1 +1,20 @@
-# LangchainCourse
+# LangChain & Agentic AI Engineering Masterclass
+
+دوره فارسی ویدئویی، Python-only، از مبانی تا مهندسی Production و پژوهش. وضعیت: پیش‌نویس طراحی و پایلوت؛ هنوز انتشار آموزشی نهایی نیست.
+
+## شروع
+- [سند بنیادین](docs/course-design.md)
+- [سرفصل 149 واحدی](docs/curriculum.md)
+- [نقشه دانش](docs/knowledge-map.yaml)
+- [مسیر یادگیری](docs/learning-paths.md)
+- [استاندارد تولید](docs/standards/lesson-standard.md)
+- [جلسه آزمایشی M01.01](modules/M01-python-engineering/M01.01-introduction/README.md)
+
+برای پایلوت Python 3.12 یا 3.13، Git و یک ویرایشگر کافی است. از ریشه ریپو:
+
+```bash
+python -m shared.environment
+python -m unittest discover -s tests -v
+```
+
+هیچ API key یا پرداختی برای این پایلوت لازم نیست. وابستگی‌های LangChain در درس‌های مربوطه پس از تست نسخه‌ها اضافه می‌شوند. فایل کتاب تجاری و کلیدهای API منتشر نمی‌شوند. مجوز نهایی انتشار محتوا و کد در انتظار تصمیم مالک است.

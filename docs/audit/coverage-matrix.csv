@@ -1,0 +1,150 @@
+module,unit,book,status
+M01,M01.01,"تکمیلی",structural_mapping_only
+M01,M01.02,"تکمیلی",structural_mapping_only
+M01,M01.03,"تکمیلی",structural_mapping_only
+M01,M01.04,"تکمیلی",structural_mapping_only
+M01,M01.05,"تکمیلی",structural_mapping_only
+M01,M01.06,"تکمیلی",structural_mapping_only
+M02,M02.01,"مقدمه",structural_mapping_only
+M02,M02.02,"مقدمه",structural_mapping_only
+M02,M02.03,"مقدمه",structural_mapping_only
+M02,M02.04,"مقدمه",structural_mapping_only
+M02,M02.05,"مقدمه",structural_mapping_only
+M02,M02.06,"مقدمه",structural_mapping_only
+M02,M02.07,"مقدمه",structural_mapping_only
+M02,M02.08,"مقدمه",structural_mapping_only
+M03,M03.01,"مقدمه؛ فصل ۱، ص ۷–۱۵",structural_mapping_only
+M03,M03.02,"مقدمه؛ فصل ۱، ص ۷–۱۵",structural_mapping_only
+M03,M03.03,"مقدمه؛ فصل ۱، ص ۷–۱۵",structural_mapping_only
+M03,M03.04,"مقدمه؛ فصل ۱، ص ۷–۱۵",structural_mapping_only
+M03,M03.05,"مقدمه؛ فصل ۱، ص ۷–۱۵",structural_mapping_only
+M03,M03.06,"مقدمه؛ فصل ۱، ص ۷–۱۵",structural_mapping_only
+M03,M03.07,"مقدمه؛ فصل ۱، ص ۷–۱۵",structural_mapping_only
+M04,M04.01,"فصل ۱، ص ۱–۲۲",structural_mapping_only
+M04,M04.02,"فصل ۱، ص ۱–۲۲",structural_mapping_only
+M04,M04.03,"فصل ۱، ص ۱–۲۲",structural_mapping_only
+M04,M04.04,"فصل ۱، ص ۱–۲۲",structural_mapping_only
+M04,M04.05,"فصل ۱، ص ۱–۲۲",structural_mapping_only
+M04,M04.06,"فصل ۱، ص ۱–۲۲",structural_mapping_only
+M04,M04.07,"فصل ۱، ص ۱–۲۲",structural_mapping_only
+M05,M05.01,"فصل ۶، ص ۱۳۵–۱۵۳",structural_mapping_only
+M05,M05.02,"فصل ۶، ص ۱۳۵–۱۵۳",structural_mapping_only
+M05,M05.03,"فصل ۶، ص ۱۳۵–۱۵۳",structural_mapping_only
+M05,M05.04,"فصل ۶، ص ۱۳۵–۱۵۳",structural_mapping_only
+M05,M05.05,"فصل ۶، ص ۱۳۵–۱۵۳",structural_mapping_only
+M05,M05.06,"فصل ۶، ص ۱۳۵–۱۵۳",structural_mapping_only
+M06,M06.01,"فصل ۲، ص ۲۳–۵۶",structural_mapping_only
+M06,M06.02,"فصل ۲، ص ۲۳–۵۶",structural_mapping_only
+M06,M06.03,"فصل ۲، ص ۲۳–۵۶",structural_mapping_only
+M06,M06.04,"فصل ۲، ص ۲۳–۵۶",structural_mapping_only
+M06,M06.05,"فصل ۲، ص ۲۳–۵۶",structural_mapping_only
+M06,M06.06,"فصل ۲، ص ۲۳–۵۶",structural_mapping_only
+M06,M06.07,"فصل ۲، ص ۲۳–۵۶",structural_mapping_only
+M06,M06.08,"فصل ۲، ص ۲۳–۵۶",structural_mapping_only
+M07,M07.01,"فصل ۳؛ فصل ۱۰، Self-Corrective RAG",structural_mapping_only
+M07,M07.02,"فصل ۳؛ فصل ۱۰، Self-Corrective RAG",structural_mapping_only
+M07,M07.03,"فصل ۳؛ فصل ۱۰، Self-Corrective RAG",structural_mapping_only
+M07,M07.04,"فصل ۳؛ فصل ۱۰، Self-Corrective RAG",structural_mapping_only
+M07,M07.05,"فصل ۳؛ فصل ۱۰، Self-Corrective RAG",structural_mapping_only
+M07,M07.06,"فصل ۳؛ فصل ۱۰، Self-Corrective RAG",structural_mapping_only
+M07,M07.07,"فصل ۳؛ فصل ۱۰، Self-Corrective RAG",structural_mapping_only
+M07,M07.08,"فصل ۳؛ فصل ۱۰، Self-Corrective RAG",structural_mapping_only
+M07,M07.09,"فصل ۳؛ فصل ۱۰، Self-Corrective RAG",structural_mapping_only
+M08,M08.01,"فصل‌های ۴، ۵ و ۸",structural_mapping_only
+M08,M08.02,"فصل‌های ۴، ۵ و ۸",structural_mapping_only
+M08,M08.03,"فصل‌های ۴، ۵ و ۸",structural_mapping_only
+M08,M08.04,"فصل‌های ۴، ۵ و ۸",structural_mapping_only
+M08,M08.05,"فصل‌های ۴، ۵ و ۸",structural_mapping_only
+M08,M08.06,"فصل‌های ۴، ۵ و ۸",structural_mapping_only
+M08,M08.07,"فصل‌های ۴، ۵ و ۸",structural_mapping_only
+M08,M08.08,"فصل‌های ۴، ۵ و ۸",structural_mapping_only
+M09,M09.01,"فصل‌های ۴ و ۱۱",structural_mapping_only
+M09,M09.02,"فصل‌های ۴ و ۱۱",structural_mapping_only
+M09,M09.03,"فصل‌های ۴ و ۱۱",structural_mapping_only
+M09,M09.04,"فصل‌های ۴ و ۱۱",structural_mapping_only
+M09,M09.05,"فصل‌های ۴ و ۱۱",structural_mapping_only
+M09,M09.06,"فصل‌های ۴ و ۱۱",structural_mapping_only
+M09,M09.07,"فصل‌های ۴ و ۱۱",structural_mapping_only
+M10,M10.01,"فصل‌های ۵–۸",structural_mapping_only
+M10,M10.02,"فصل‌های ۵–۸",structural_mapping_only
+M10,M10.03,"فصل‌های ۵–۸",structural_mapping_only
+M10,M10.04,"فصل‌های ۵–۸",structural_mapping_only
+M10,M10.05,"فصل‌های ۵–۸",structural_mapping_only
+M10,M10.06,"فصل‌های ۵–۸",structural_mapping_only
+M10,M10.07,"فصل‌های ۵–۸",structural_mapping_only
+M10,M10.08,"فصل‌های ۵–۸",structural_mapping_only
+M11,M11.01,"تکمیل فصل‌های ۶–۸",structural_mapping_only
+M11,M11.02,"تکمیل فصل‌های ۶–۸",structural_mapping_only
+M11,M11.03,"تکمیل فصل‌های ۶–۸",structural_mapping_only
+M11,M11.04,"تکمیل فصل‌های ۶–۸",structural_mapping_only
+M11,M11.05,"تکمیل فصل‌های ۶–۸",structural_mapping_only
+M11,M11.06,"تکمیل فصل‌های ۶–۸",structural_mapping_only
+M11,M11.07,"تکمیل فصل‌های ۶–۸",structural_mapping_only
+M11,M11.08,"تکمیل فصل‌های ۶–۸",structural_mapping_only
+M12,M12.01,"فصل ۷، ص ۱۵۵–۱۷۰",structural_mapping_only
+M12,M12.02,"فصل ۷، ص ۱۵۵–۱۷۰",structural_mapping_only
+M12,M12.03,"فصل ۷، ص ۱۵۵–۱۷۰",structural_mapping_only
+M12,M12.04,"فصل ۷، ص ۱۵۵–۱۷۰",structural_mapping_only
+M12,M12.05,"فصل ۷، ص ۱۵۵–۱۷۰",structural_mapping_only
+M12,M12.06,"فصل ۷، ص ۱۵۵–۱۷۰",structural_mapping_only
+M12,M12.07,"فصل ۷، ص ۱۵۵–۱۷۰",structural_mapping_only
+M13,M13.01,"تکمیلی",structural_mapping_only
+M13,M13.02,"تکمیلی",structural_mapping_only
+M13,M13.03,"تکمیلی",structural_mapping_only
+M13,M13.04,"تکمیلی",structural_mapping_only
+M13,M13.05,"تکمیلی",structural_mapping_only
+M13,M13.06,"تکمیلی",structural_mapping_only
+M13,M13.07,"تکمیلی",structural_mapping_only
+M13,M13.08,"تکمیلی",structural_mapping_only
+M14,M14.01,"تکمیلی",structural_mapping_only
+M14,M14.02,"تکمیلی",structural_mapping_only
+M14,M14.03,"تکمیلی",structural_mapping_only
+M14,M14.04,"تکمیلی",structural_mapping_only
+M14,M14.05,"تکمیلی",structural_mapping_only
+M15,M15.01,"فصل‌های ۸ و ۱۱",structural_mapping_only
+M15,M15.02,"فصل‌های ۸ و ۱۱",structural_mapping_only
+M15,M15.03,"فصل‌های ۸ و ۱۱",structural_mapping_only
+M15,M15.04,"فصل‌های ۸ و ۱۱",structural_mapping_only
+M15,M15.05,"فصل‌های ۸ و ۱۱",structural_mapping_only
+M15,M15.06,"فصل‌های ۸ و ۱۱",structural_mapping_only
+M16,M16.01,"فصل ۱۰، ص ۲۱۵–۲۵۰",structural_mapping_only
+M16,M16.02,"فصل ۱۰، ص ۲۱۵–۲۵۰",structural_mapping_only
+M16,M16.03,"فصل ۱۰، ص ۲۱۵–۲۵۰",structural_mapping_only
+M16,M16.04,"فصل ۱۰، ص ۲۱۵–۲۵۰",structural_mapping_only
+M16,M16.05,"فصل ۱۰، ص ۲۱۵–۲۵۰",structural_mapping_only
+M16,M16.06,"فصل ۱۰، ص ۲۱۵–۲۵۰",structural_mapping_only
+M16,M16.07,"فصل ۱۰، ص ۲۱۵–۲۵۰",structural_mapping_only
+M16,M16.08,"فصل ۱۰، ص ۲۱۵–۲۵۰",structural_mapping_only
+M17,M17.01,"فصل ۱۰، ص ۲۴۷–۲۵۰",structural_mapping_only
+M17,M17.02,"فصل ۱۰، ص ۲۴۷–۲۵۰",structural_mapping_only
+M17,M17.03,"فصل ۱۰، ص ۲۴۷–۲۵۰",structural_mapping_only
+M17,M17.04,"فصل ۱۰، ص ۲۴۷–۲۵۰",structural_mapping_only
+M17,M17.05,"فصل ۱۰، ص ۲۴۷–۲۵۰",structural_mapping_only
+M17,M17.06,"فصل ۱۰، ص ۲۴۷–۲۵۰",structural_mapping_only
+M18,M18.01,"فصل ۹، ص ۲۱۳–۲۱۴؛ تکمیلی",structural_mapping_only
+M18,M18.02,"فصل ۹، ص ۲۱۳–۲۱۴؛ تکمیلی",structural_mapping_only
+M18,M18.03,"فصل ۹، ص ۲۱۳–۲۱۴؛ تکمیلی",structural_mapping_only
+M18,M18.04,"فصل ۹، ص ۲۱۳–۲۱۴؛ تکمیلی",structural_mapping_only
+M18,M18.05,"فصل ۹، ص ۲۱۳–۲۱۴؛ تکمیلی",structural_mapping_only
+M18,M18.06,"فصل ۹، ص ۲۱۳–۲۱۴؛ تکمیلی",structural_mapping_only
+M18,M18.07,"فصل ۹، ص ۲۱۳–۲۱۴؛ تکمیلی",structural_mapping_only
+M19,M19.01,"فصل ۹، ص ۱۹۱–۲۱۴",structural_mapping_only
+M19,M19.02,"فصل ۹، ص ۱۹۱–۲۱۴",structural_mapping_only
+M19,M19.03,"فصل ۹، ص ۱۹۱–۲۱۴",structural_mapping_only
+M19,M19.04,"فصل ۹، ص ۱۹۱–۲۱۴",structural_mapping_only
+M19,M19.05,"فصل ۹، ص ۱۹۱–۲۱۴",structural_mapping_only
+M19,M19.06,"فصل ۹، ص ۱۹۱–۲۱۴",structural_mapping_only
+M19,M19.07,"فصل ۹، ص ۱۹۱–۲۱۴",structural_mapping_only
+M19,M19.08,"فصل ۹، ص ۱۹۱–۲۱۴",structural_mapping_only
+M20,M20.01,"تکمیلی",structural_mapping_only
+M20,M20.02,"تکمیلی",structural_mapping_only
+M20,M20.03,"تکمیلی",structural_mapping_only
+M20,M20.04,"تکمیلی",structural_mapping_only
+M20,M20.05,"تکمیلی",structural_mapping_only
+M20,M20.06,"تکمیلی",structural_mapping_only
+M21,M21.01,"ترکیبی",structural_mapping_only
+M21,M21.02,"ترکیبی",structural_mapping_only
+M21,M21.03,"ترکیبی",structural_mapping_only
+M21,M21.04,"ترکیبی",structural_mapping_only
+M21,M21.05,"ترکیبی",structural_mapping_only
+M21,M21.06,"ترکیبی",structural_mapping_only

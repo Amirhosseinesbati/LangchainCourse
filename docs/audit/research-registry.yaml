@@ -1,0 +1,71 @@
+{
+  "status": "candidate bibliography; full-text review and reproduction pending",
+  "papers": [
+    {
+      "title": "Transformer",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "module": "M02",
+      "status": "candidate"
+    },
+    {
+      "title": "RAG",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "module": "M07",
+      "status": "candidate"
+    },
+    {
+      "title": "DPR",
+      "url": "https://arxiv.org/abs/2004.04906",
+      "module": "M06",
+      "status": "candidate"
+    },
+    {
+      "title": "ReAct",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "module": "M10",
+      "status": "candidate"
+    },
+    {
+      "title": "HyDE",
+      "url": "https://arxiv.org/abs/2212.10496",
+      "module": "M07",
+      "status": "candidate"
+    },
+    {
+      "title": "Reflexion",
+      "url": "https://arxiv.org/abs/2303.11366",
+      "module": "M10",
+      "status": "candidate"
+    },
+    {
+      "title": "CoALA",
+      "url": "https://arxiv.org/abs/2309.02427",
+      "module": "M09",
+      "status": "candidate"
+    },
+    {
+      "title": "RAPTOR",
+      "url": "https://arxiv.org/abs/2401.18059",
+      "module": "M06",
+      "status": "candidate"
+    },
+    {
+      "title": "GraphRAG",
+      "url": "https://arxiv.org/abs/2404.16130",
+      "module": "M20",
+      "status": "candidate"
+    },
+    {
+      "title": "SWE-bench",
+      "url": "https://arxiv.org/abs/2310.06770",
+      "module": "M20",
+      "status": "candidate"
+    },
+    {
+      "title": "GAIA",
+      "url": "https://arxiv.org/abs/2311.12983",
+      "module": "M20",
+      "status": "candidate"
+    }
+  ]
+}

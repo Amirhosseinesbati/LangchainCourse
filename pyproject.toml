@@ -1,0 +1,9 @@
+[project]
+name = "langchain-course"
+version = "0.1.0"
+description = "Python-only educational course scaffold"
+requires-python = ">=3.12,<3.14"
+dependencies = []
+
+[tool.uv]
+package = false
