@@ -59,3 +59,32 @@ class RAGTests(unittest.TestCase):
         answer=RAGEngine(Store(),generate).ask("مهلت چیست؟","shop")
         self.assertFalse(answer.abstained)
         self.assertEqual(answer.claims,[Claim(text="هفت روز",source_id="policy",quote="هفت روز")])
+
+    def test_trace_resolves_citation_to_original_location(self):
+        class Store:
+            def search(self,*args): return [row("a","return in seven days",2)]
+        def generate(q,rows):
+            return Answer(claims=[Claim(text="seven days",source_id="a",quote="seven days")])
+        result=RAGEngine(Store(),generate).ask_with_evidence("return","a")
+        self.assertEqual(result.answer.claims[0].source_id,"a")
+        self.assertEqual(result.citations[0].version,2)
+        self.assertEqual(result.citations[0].locator,"text")
+        self.assertEqual(result.citations[0].quote_start,10)
+        self.assertEqual(result.citations[0].quote_end,20)
+
+    def test_abstention_does_not_expose_unused_evidence(self):
+        class Store:
+            def search(self,*args): return [row("a","return in seven days")]
+        def generate(q,rows): return Answer(abstained=True)
+        result=RAGEngine(Store(),generate).ask_with_evidence("return","a")
+        self.assertTrue(result.answer.abstained)
+        self.assertEqual(result.citations,[])
+
+    def test_project_notebook_offline_contract(self):
+        nb=json.loads((ROOT/"modules/M07-rag-engineering/project/notebooks/lab.ipynb").read_text(encoding="utf-8"))
+        ns={}
+        with contextlib.redirect_stdout(io.StringIO()):
+            for c in nb["cells"]:
+                if c["cell_type"]=="code" and "skip-execution" not in c.get("metadata",{}).get("tags",[]):
+                    exec(compile("".join(c["source"]),c["id"],"exec"),ns)
+        self.assertTrue(ns["offline_checks_passed"])
