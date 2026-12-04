@@ -40,3 +40,10 @@
 | M05.06 — Dynamic Tools و Permissions | [PDF](../../modules/M05-tools-integrations/M05.06-dynamic-permissions/notes.fa.pdf) | [PPTX](../../modules/M05-tools-integrations/M05.06-dynamic-permissions/slides/lecture.pptx) | [PDF](../../modules/M05-tools-integrations/M05.06-dynamic-permissions/slides/lecture.pdf) | [Notebook](../../modules/M05-tools-integrations/M05.06-dynamic-permissions/notebooks/lab.ipynb) |
 
 [manifest فایل‌های تولیدشده](media-manifest.json) (پس از انتشار واقعی).
+
+
+## M06 — در حال تولید
+
+[M06.01 — بسته آموزشی](../../modules/M06-indexing/M06.01-ir-knowledge-pipeline/README.md) · [نوت‌بوک مستقل](../../modules/M06-indexing/M06.01-ir-knowledge-pipeline/notebooks/lab.ipynb) · [سورس جزوه](../../modules/M06-indexing/M06.01-ir-knowledge-pipeline/notes.fa.md) · [سورس اسلاید](../../modules/M06-indexing/M06.01-ir-knowledge-pipeline/slides/lecture.json)
+
+فایل‌های PDF/PPTX جدید پس از موفقیت publisher در پوشه همان درس قرار می‌گیرند. manifest را برای نسخه دقیق بررسی کنید.

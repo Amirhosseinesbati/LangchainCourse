@@ -7,6 +7,7 @@ on:
       - 'modules/M03-prompt-engineering/**'
       - 'modules/M04-langchain-core/**'
       - 'modules/M05-tools-integrations/**'
+      - 'modules/M06-indexing/**'
       - 'environments/**'
       - 'scripts/build_slides.py'
       - 'scripts/build_module_media.py'
@@ -22,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        module: [M01, M02, M03, M04, M05]
+        module: [M01, M02, M03, M04, M05, M06]
     runs-on: ubuntu-latest
     env:
       AVALAI_LIVE: '0'

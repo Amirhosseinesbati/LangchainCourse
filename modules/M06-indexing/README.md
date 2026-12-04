@@ -1,18 +1,16 @@
-# M06 — Document Ingestion & Indexing
+# M06 — Document Ingestion & Indexing Engineering
 
-Status: planned.
+وضعیت: تولید آغاز شده؛ ۱ از ۸ درس دارای سورس کامل پیش‌نویس. پذیرش و رندر مستقل جدا ثبت می‌شود. فصل ۲ کتاب Learning LangChain، صفحات چاپی ۲۳–۵۶ مبنا؛ مستندات و پژوهش‌های جدید مکمل.
 
-Book: فصل ۲، ص ۲۳–۵۶
+| درس | دامنه و تمرین اصلی |
+|---|---|
+| [M06.01](M06.01-ir-knowledge-pipeline/README.md) | IR، Document، inverted index، ارزیابی واقعی محلی |
+| M06.02 | Parsing واقعی متن/PDF/جدول و OCR، حفظ provenance |
+| M06.03 | Chunking و metadata؛ مقایسه اندازه و overlap |
+| M06.04 | Sparse/Dense Embeddings، contrastive learning و فراخوانی embedding واقعی |
+| M06.05 | cosine/dot/L2، رتبه‌بندی برداری از پایه و InMemoryVectorStore |
+| M06.06 | FAISS/pgvector/Qdrant، HNSW/IVF و tradeoff با اندازه‌گیری |
+| M06.07 | Incremental Indexing، deduplication، update/delete و version |
+| M06.08 | Multi-vector، Parent-child، RAPTOR و ColBERT؛ اجرای واقعی قابل تفکیک از مرور مقاله |
 
-Prerequisites: M02, M04
-
-- M06.01: Information Retrieval و Knowledge Pipeline
-- M06.02: Parsing، OCR، PDF و جداول
-- M06.03: Chunking و Metadata
-- M06.04: Sparse/Dense Embeddings و Contrastive Learning
-- M06.05: Similarity و Vector Search از پایه
-- M06.06: Vector Stores، HNSW و IVF
-- M06.07: Incremental Indexing و Deduplication
-- M06.08: Multi-vector، Parent-child، RAPTOR و ColBERT
-
-Project: Bilingual semantic search. Detailed lessons and verified implementations pending.
+پروژه ماژول: هسته موتور جست‌وجوی دوزبانه دانش سازمانی، مرحله اول Persian Knowledge Engine. تکمیل پروژه پس از درس‌های مربوط. Python only. هر نوت‌بوک مستقل، هر فراخوانی خارجی مستقیم و مشخص، بدون پیش‌شرط پنهان، کلید خصوصی و بدون fallback. قبل از ضبط همه ۱۴۹ درس باید آماده و توسط مدرس بازبینی شوند.
