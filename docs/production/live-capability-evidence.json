@@ -20,8 +20,8 @@
   ],
   "initial_budget_usd": 1,
   "initial_request_limit": 7,
-  "paid_model_requests": 1,
-  "blocked_reason": "Further checks require the owner's private local run and remaining approved credit. The reported Chat Completions probe did not execute notebook or project experiments.",
+  "paid_model_requests": null,
+  "blocked_reason": "The initial request ceiling is fully allocated. Tools and vision received HTTP 429; notebook/project experiments were not exercised. Confirm provider usage and a fresh request ceiling before any retry.",
   "expected_capabilities": [
     {
       "test": "chat completions",
@@ -31,19 +31,27 @@
     },
     {
       "test": "responses",
-      "status": "BLOCKED"
+      "status": "VERIFIED",
+      "evidence": "probe_results[1]",
+      "scope": "Response completed and expected text matched."
     },
     {
       "test": "strict structured output",
-      "status": "BLOCKED"
+      "status": "VERIFIED",
+      "evidence": "probe_results[2]",
+      "scope": "Strict JSON schema and expected count matched."
     },
     {
       "test": "streaming",
-      "status": "BLOCKED"
+      "status": "VERIFIED",
+      "evidence": "probe_results[3]",
+      "scope": "Stream completed with the expected text."
     },
     {
       "test": "vision",
-      "status": "BLOCKED"
+      "status": "ATTEMPTED_FAILED",
+      "evidence": "probe_results[5]",
+      "scope": "HTTP 429 on the image probe. Image interpretation remains unverified."
     },
     {
       "test": "async/batch",
@@ -51,7 +59,9 @@
     },
     {
       "test": "tool execution",
-      "status": "BLOCKED"
+      "status": "ATTEMPTED_FAILED",
+      "evidence": "probe_results[4]",
+      "scope": "HTTP 429. The log does not show whether the first call or the tool-result follow-up was rejected."
     },
     {
       "test": "autonomous tool selection",
@@ -485,7 +495,7 @@
     }
   ],
   "candidate_source_sha": "abf2c50b50623e1017c0e50879b05ec8d1c57de4",
-  "candidate_model_hint": "gpt-4.1-mini verified for the basic Chat Completions probe on the reported account and endpoint. Other capabilities remain unverified.",
+  "candidate_model_hint": "gpt-4.1-mini verified for basic Chat Completions, Responses, strict structured output, and streaming on the reported endpoint. Tools and vision remained unverified after HTTP 429.",
   "candidate_base_url": "https://api.avalai.ir/v1",
   "credential_status": "Entered privately by the owner at the interactive probe. No credential was shared with the agent or written to course evidence.",
   "sdk_from_tested_lock": {
@@ -506,6 +516,80 @@
       "seconds": 11.584,
       "output_token_limit": 120,
       "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks chat"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "responses",
+      "route": "/responses",
+      "date": "2026-12-04T16:38:23.349453+00:00",
+      "seconds": 3.01,
+      "status": "verified"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "schema",
+      "route": "/chat/completions",
+      "date": "2026-12-04T16:38:26.358576+00:00",
+      "seconds": 1.152,
+      "status": "verified"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "stream",
+      "route": "/chat/completions",
+      "date": "2026-12-04T16:38:27.516741+00:00",
+      "seconds": 1.029,
+      "status": "verified"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "tools",
+      "route": "/chat/completions",
+      "date": "2026-12-04T16:38:28.544721+00:00",
+      "seconds": 0.191,
+      "status": "attempted_failed",
+      "error_type": "RateLimitError",
+      "http_status": 429
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "vision",
+      "route": "/chat/completions",
+      "date": "2026-12-04T16:38:28.731884+00:00",
+      "seconds": 1.952,
+      "status": "attempted_failed",
+      "error_type": "RateLimitError",
+      "http_status": 429
     }
-  ]
+  ],
+  "request_accounting": {
+    "authorized_initial_request_ceiling": 7,
+    "verified_probe_checks": 4,
+    "failed_probe_checks": 2,
+    "total_http_attempts_min": 6,
+    "total_http_attempts_max": 7,
+    "billed_requests": null,
+    "cost_usd": null,
+    "notes": "The tool probe can send a second request but reports only one outcome. The 429 response does not establish quota cause or billing. Check provider usage and confirm a fresh request ceiling before retrying."
+  }
 }
