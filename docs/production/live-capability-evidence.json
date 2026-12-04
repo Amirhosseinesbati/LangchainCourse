@@ -21,7 +21,7 @@
   "initial_budget_usd": 1,
   "initial_request_limit": 7,
   "paid_model_requests": null,
-  "blocked_reason": "The owner authorized up to three requests for separate vision and tools retries. No output from that local rerun has been received. Notebook/project experiments require a separate request budget.",
+  "blocked_reason": "All six initial instructor probes now have a successful result. Independent notebook/project experiments require a separate request budget and private local execution.",
   "expected_capabilities": [
     {
       "test": "chat completions",
@@ -49,9 +49,9 @@
     },
     {
       "test": "vision",
-      "status": "ATTEMPTED_FAILED",
-      "evidence": "probe_results[5]",
-      "scope": "HTTP 429 on the image probe. Image interpretation remains unverified."
+      "status": "VERIFIED",
+      "evidence": "probe_results[6]",
+      "scope": "Identified the taller bar in the actual PNG sent in this basic image probe."
     },
     {
       "test": "async/batch",
@@ -59,9 +59,9 @@
     },
     {
       "test": "tool execution",
-      "status": "ATTEMPTED_FAILED",
-      "evidence": "probe_results[4]",
-      "scope": "HTTP 429. The log does not show whether the first call or the tool-result follow-up was rejected."
+      "status": "VERIFIED",
+      "evidence": "probe_results[7]",
+      "scope": "Forced tool choice returned the expected read_stock call. The local read was executed, and the model returned the correct quantity after receiving its result."
     },
     {
       "test": "autonomous tool selection",
@@ -69,7 +69,9 @@
     },
     {
       "test": "multi-turn tool loop",
-      "status": "BLOCKED"
+      "status": "BLOCKED",
+      "evidence": "probe_results[7]",
+      "scope": "One forced request/result round trip passed. Independent autonomous multi-round lesson execution is still required."
     },
     {
       "test": "comparative experiments",
@@ -495,7 +497,7 @@
     }
   ],
   "candidate_source_sha": "abf2c50b50623e1017c0e50879b05ec8d1c57de4",
-  "candidate_model_hint": "gpt-4.1-mini verified for basic Chat Completions, Responses, strict structured output, and streaming on the reported endpoint. Tools and vision remained unverified after HTTP 429.",
+  "candidate_model_hint": "gpt-4.1-mini passed all six instructor probes on the reported endpoint. The tool probe uses forced selection.",
   "candidate_base_url": "https://api.avalai.ir/v1",
   "credential_status": "Entered privately by the owner at the interactive probe. No credential was shared with the agent or written to course evidence.",
   "sdk_from_tested_lock": {
@@ -580,17 +582,46 @@
       "status": "attempted_failed",
       "error_type": "RateLimitError",
       "http_status": 429
+    },
+    {
+      "check": "vision",
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "route": "/chat/completions",
+      "sdk": "3.63.0",
+      "date": "2026-12-04T17:31:42.967762+00:00",
+      "status": "verified",
+      "seconds": 0.992,
+      "http_attempts": 1,
+      "request_gap_seconds": 65,
+      "output_token_limit": 120,
+      "evidence_origin": "Owner-provided sanitized output from Windows PowerShell using scripts.live_probe --checks vision tools --request-gap-seconds 65 at commit e1f6bae."
+    },
+    {
+      "check": "tools",
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "route": "/chat/completions",
+      "sdk": "3.63.0",
+      "date": "2026-12-04T17:31:43.965214+00:00",
+      "status": "verified",
+      "seconds": 130.009,
+      "http_attempts": 2,
+      "request_gap_seconds": 65,
+      "output_token_limit": 120,
+      "evidence_origin": "Owner-provided sanitized output from Windows PowerShell using scripts.live_probe --checks vision tools --request-gap-seconds 65 at commit e1f6bae."
     }
   ],
   "request_accounting": {
     "authorized_initial_request_ceiling": 7,
-    "verified_probe_checks": 4,
+    "verified_probe_checks": 6,
     "failed_probe_checks": 2,
-    "total_http_attempts_min": 6,
-    "total_http_attempts_max": 7,
+    "total_http_attempts_min": 9,
+    "total_http_attempts_max": 10,
     "billed_requests": null,
     "cost_usd": null,
-    "notes": "The tool probe can send a second request but reports only one outcome. The 429 response does not establish quota cause or billing. Check provider usage and confirm a fresh request ceiling before retrying."
+    "notes": "The initial tool probe reported one failed outcome for one or two requests. The verified retry made three requests. Tool elapsed time includes the pacing delays. The earlier HTTP 429 responses do not establish cause or billing.",
+    "authorized_followup_request_ceiling": 3
   },
   "authorized_retry": {
     "request_ceiling": 3,
@@ -598,7 +629,13 @@
       "vision": 1,
       "tools": 2
     },
-    "result": "AWAITING_OWNER_LOCAL_OUTPUT",
-    "stop_on_429": true
+    "result": "BOTH_VERIFIED",
+    "stop_on_429": true,
+    "http_attempts": 3,
+    "request_gap_seconds": 65,
+    "results": [
+      "probe_results[6]",
+      "probe_results[7]"
+    ]
   }
 }
