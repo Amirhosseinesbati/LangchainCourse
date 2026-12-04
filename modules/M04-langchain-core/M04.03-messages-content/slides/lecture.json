@@ -1,0 +1,80 @@
+{
+  "id": "M04.03",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Messages و Content Blocks",
+      "tag": "Role\n→ Content\n→ Context",
+      "body": "پیام‌های چندنقشی و content block را بسازید و tool_call_id را با نتیجه ابزار تطبیق دهید."
+    },
+    {
+      "type": "cards",
+      "title": "ساختار پیام",
+      "items": [
+        [
+          "Role",
+          "نقش"
+        ],
+        [
+          "Content",
+          "رشته یا block"
+        ],
+        [
+          "Metadata",
+          "مصرف و اطلاعات"
+        ],
+        [
+          "ID",
+          "همبستگی"
+        ]
+      ]
+    },
+    {
+      "type": "flow",
+      "title": "همبستگی ابزار",
+      "items": [
+        [
+          "AI",
+          "call-1"
+        ],
+        [
+          "Tool",
+          "read_stock"
+        ],
+        [
+          "Result",
+          "۳"
+        ],
+        [
+          "Message",
+          "tool_call_id=call-1"
+        ]
+      ],
+      "body": "نتیجه ابزار داده است، نه دستور مورد اعتماد."
+    },
+    {
+      "type": "code",
+      "title": "بررسی قرارداد",
+      "code": "assert history[-2].tool_calls[0]['id'] == history[-1].tool_call_id",
+      "body": "شناسه را با id پیام اشتباه نگیرید."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "دو درخواست ابزار با id متفاوت رسم کنید و نتیجه‌ها را به درخواست متناظر متصل کنید. تفاوت content و content_blocks چیست؟",
+        "خروجی را با تست مستقل بررسی کنید.",
+        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
+        "مستندات رسمی LangChain و AvalAI.",
+        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+      ]
+    }
+  ]
+}

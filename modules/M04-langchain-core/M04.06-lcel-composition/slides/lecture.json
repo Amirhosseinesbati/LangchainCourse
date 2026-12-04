@@ -1,0 +1,86 @@
+{
+  "id": "M04.06",
+  "slides": [
+    {
+      "type": "title",
+      "title": "LCEL، Composition و Branching",
+      "tag": "Compose\n→ Route\n→ Execute",
+      "body": "sequence، parallel و branch را برای جریان قطعی انتخاب و مسیر اجرا را تست کنید."
+    },
+    {
+      "type": "flow",
+      "title": "Sequence",
+      "items": [
+        [
+          "Input",
+          "x"
+        ],
+        [
+          "A",
+          "f(x)"
+        ],
+        [
+          "B",
+          "g(f(x))"
+        ],
+        [
+          "Output",
+          "result"
+        ]
+      ],
+      "body": "قرارداد نوع در هر اتصال."
+    },
+    {
+      "type": "cards",
+      "title": "سه الگوی ترکیب",
+      "items": [
+        [
+          "Sequence",
+          "وابستگی ترتیبی"
+        ],
+        [
+          "Parallel",
+          "شاخه مستقل"
+        ],
+        [
+          "Branch",
+          "اولین شرط"
+        ],
+        [
+          "Default",
+          "مسیر پیش‌فرض"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "یک parallel و router",
+      "code": "parallel_summary().invoke('abc')\nroute_ticket().invoke('پرداخت و ورود')",
+      "body": "خروجی اول dict و مسیر دوم billing است."
+    },
+    {
+      "type": "formula",
+      "title": "تخمین زمان در parallel",
+      "equation": "T_parallel ≈ max(T_A, T_B) + overhead",
+      "body": "تقریب آموزشی؛ هزینه و محدودیت واقعی باید اندازه‌گیری شوند."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "اگر شاخه technical قبل از billing قرار گیرد، نتیجه تیکت ترکیبی چه می‌شود؟ یک parallel نامعتبر با وابستگی بین شاخه‌ها مثال بزنید.",
+        "خروجی را با تست مستقل بررسی کنید.",
+        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
+        "مستندات رسمی LangChain و AvalAI.",
+        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Structura AI — project draft (M01–M04)
+
+هدف: استخراج اطلاعات تیکت یا فاکتور ساختگی با قرارداد typed، قالب، model adapter، parser، ارزیابی و baseline. در این checkpoint مثال تیکت اجرایی با مدل scripted و Pydantic موجود است؛ استخراج کامل فاکتور هنوز پیاده نشده است. دانشجو schema فاکتور (invoice_id، currency، total_minor_units) و 30 نمونه ساختگی را تعریف کند، split جدا، baseline regex، fixture model و validation. معیار: همه خروجی‌های پذیرفته‌شده schema-valid؛ field precision/recall/F1، rejected cases و هزینه را گزارش کند. مسیر زنده فقط AvalAI و بعد از قابلیت‌سنجی؛ بدون داده واقعی مشتری. کد پایه shared/m04_core.py، تست tests/test_m04_langchain.py. پروژه کامل، benchmark واقعی و راهنمای مدرس باقی مانده‌اند.

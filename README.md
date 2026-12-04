@@ -57,3 +57,10 @@ Root uv.lock صرفاً baseline بدون وابستگی را ثبت می‌کن
 - [راهنمای تست زنده محلی و محدود AvalAI](docs/standards/live-api-testing.md)
 
 هیچ کلید واقعی در پروژه قرار ندهید. اجرای CI و Run All آفلاین است. دسترسی مدل/route و نسخه SDK هنوز با API واقعی تأیید نشده.
+
+## تولید M04 — هسته LangChain
+- [هفت درس، جزوه و نوت‌بوک](modules/M04-langchain-core/README.md)
+- [محیط مستقل SDK](environments/m04/README.md)
+- [گزارش تولید](docs/production/M04-production-status.md)
+
+آزمایش‌های M04 از API واقعی LangChain و مدل/HTTP ساختگی استفاده می‌کنند. نسخه‌های مستقیم SDK مشخص شده‌اند، اما قفل کامل وابستگی و تأیید سرویس زنده AvalAI باقی مانده‌اند.

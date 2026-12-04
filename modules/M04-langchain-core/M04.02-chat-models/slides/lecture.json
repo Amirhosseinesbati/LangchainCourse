@@ -1,0 +1,102 @@
+{
+  "id": "M04.02",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Chat Models و init_chat_model",
+      "tag": "Model\n→ Adapter\n→ HTTP",
+      "body": "مدل را با رابط مشترک بسازید و یک درخواست SDK به مسیر AvalAI را با mock HTTP اعتبارسنجی کنید."
+    },
+    {
+      "type": "flow",
+      "title": "چهار لایه اتصال",
+      "items": [
+        [
+          "Application",
+          "پیام‌ها"
+        ],
+        [
+          "ChatOpenAI",
+          "adapter"
+        ],
+        [
+          "HTTP",
+          "base_url"
+        ],
+        [
+          "AvalAI",
+          "مسیر واقعی"
+        ]
+      ],
+      "body": "در آزمایش HTTP به پاسخ ساختگی منحرف می‌شود."
+    },
+    {
+      "type": "cards",
+      "title": "پارامترهای مهم",
+      "items": [
+        [
+          "model",
+          "شناسه مدل"
+        ],
+        [
+          "base_url",
+          "مقصد صریح"
+        ],
+        [
+          "timeout",
+          "حد انتظار"
+        ],
+        [
+          "max_retries",
+          "صفر در تست زنده"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "Factory با مدل سازگار",
+      "code": "model = init_chat_model(\n    cfg.model, model_provider='openai',\n    **client_kwargs(cfg), max_tokens=120)",
+      "body": "در آزمایش، http_client ساختگی و route صریح اضافه می‌شود."
+    },
+    {
+      "type": "cards",
+      "title": "چه چیزی تأیید می‌شود؟",
+      "items": [
+        [
+          "Serialization",
+          "شکل درخواست"
+        ],
+        [
+          "Parsing",
+          "شکل پاسخ"
+        ],
+        [
+          "Not tested",
+          "دسترسی حساب"
+        ],
+        [
+          "Not tested",
+          "کیفیت مدل"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "تفاوت provider adapter و مقصد HTTP را توضیح دهید؛ چرا mock موفق به معنی دسترسی واقعی نیست؟",
+        "خروجی را با تست مستقل بررسی کنید.",
+        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
+        "مستندات رسمی LangChain و AvalAI.",
+        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+      ]
+    }
+  ]
+}

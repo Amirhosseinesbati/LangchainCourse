@@ -1,0 +1,3 @@
+# M04 checkpoint — 2026-12-04
+
+Seven draft lesson packages, 46 slide sources, seven notebooks, seven SDK behavior tests. Actual LangChain API exercises (create_agent, fake chat models, tool execution, init_chat_model, HTTP mock, messages, templates, parsers, runnables and callbacks). Real inference not performed; mock does not verify AvalAI account/server. Direct SDK package candidates pinned in separate requirements.in; transitive lock not yet established. Dedicated CI must install and run SDK tests and kernels without secrets; base CI skips SDK tests when packages absent. Book pp18–20 excerpt and current docs reviewed, not exhaustive. All outputs draft, new slide renders require visual review; project P01 still partial. No recording authorized.

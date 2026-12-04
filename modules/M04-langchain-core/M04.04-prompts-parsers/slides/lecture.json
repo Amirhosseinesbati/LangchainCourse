@@ -1,0 +1,80 @@
+{
+  "id": "M04.04",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Prompts، Parsers و Structured Output",
+      "tag": "Prompt\n→ Model\n→ Parse",
+      "body": "یک pipeline قالب پیام تا JSON معتبر بسازید و parser محلی را از constrained decoding جدا کنید."
+    },
+    {
+      "type": "flow",
+      "title": "نوع داده در pipeline",
+      "items": [
+        [
+          "dict",
+          "ticket"
+        ],
+        [
+          "PromptValue",
+          "پیام‌ها"
+        ],
+        [
+          "AIMessage",
+          "پاسخ"
+        ],
+        [
+          "dict",
+          "داده معتبر"
+        ]
+      ],
+      "body": "قالب و parser دو مرز مستقل هستند."
+    },
+    {
+      "type": "cards",
+      "title": "خروجی ساختاریافته",
+      "items": [
+        [
+          "Template",
+          "ساخت ورودی"
+        ],
+        [
+          "Parser",
+          "تفسیر خروجی"
+        ],
+        [
+          "Schema",
+          "قید ساختار"
+        ],
+        [
+          "Domain",
+          "قواعد واقعی"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "ترکیب قالب و parser",
+      "code": "chain = ticket_chain()\nresult = chain.invoke({'ticket':'خطای ورود'})",
+      "body": "مدل از پیش نوشته شده و parser واقعی است."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "یک خروجی با urgent رشته و یک category نامعتبر بسازید. فرق schema-valid و semantically correct را توضیح دهید.",
+        "خروجی را با تست مستقل بررسی کنید.",
+        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
+        "مستندات رسمی LangChain و AvalAI.",
+        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+      ]
+    }
+  ]
+}

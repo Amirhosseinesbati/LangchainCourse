@@ -1,0 +1,103 @@
+{
+  "id": "M04.01",
+  "slides": [
+    {
+      "type": "title",
+      "title": "معماری اکوسیستم و اولین ایجنت",
+      "tag": "Model\n+ Harness",
+      "body": "تفاوت مدل، Runnable و هارنس را توضیح دهید و اجرای یک ابزار محلی را در ایجنت مشاهده کنید."
+    },
+    {
+      "type": "flow",
+      "title": "از مدل تا ایجنت",
+      "items": [
+        [
+          "Model",
+          "تصمیم پیشنهادی"
+        ],
+        [
+          "Harness",
+          "ابزار و کنترل"
+        ],
+        [
+          "Runtime",
+          "اجرای گراف"
+        ],
+        [
+          "Result",
+          "پاسخ مستند"
+        ]
+      ],
+      "body": "مدل تنها بخش تصمیم‌گیری است."
+    },
+    {
+      "type": "cards",
+      "title": "نقش بسته‌ها",
+      "items": [
+        [
+          "langchain-core",
+          "قراردادهای پایه"
+        ],
+        [
+          "langchain",
+          "هارنس"
+        ],
+        [
+          "langchain-openai",
+          "adapter"
+        ],
+        [
+          "LangGraph",
+          "runtime"
+        ]
+      ]
+    },
+    {
+      "type": "flow",
+      "title": "مسیر اجرای ابزار محلی",
+      "items": [
+        [
+          "Human",
+          "سؤال"
+        ],
+        [
+          "AI",
+          "tool_call"
+        ],
+        [
+          "Tool",
+          "موجودی ۳"
+        ],
+        [
+          "AI",
+          "پاسخ نهایی"
+        ]
+      ],
+      "body": "مدل ساختگی؛ ابزار و runtime واقعی."
+    },
+    {
+      "type": "code",
+      "title": "اجرای اولین ایجنت",
+      "code": "result = preview_agent()\nassert result['messages'][-1].content == 'Stock: 3'",
+      "body": "این تست کیفیت تصمیم مدل واقعی نیست."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "ردیابی ترتیب HumanMessage، AIMessage دارای فراخوانی، ToolMessage و پاسخ نهایی؛ تفاوت fixture و مدل واقعی را بیان کنید.",
+        "خروجی را با تست مستقل بررسی کنید.",
+        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
+        "مستندات رسمی LangChain و AvalAI.",
+        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+      ]
+    }
+  ]
+}

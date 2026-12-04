@@ -1,0 +1,63 @@
+{
+  "id": "M04.05",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Runnable Interface",
+      "tag": "Input\n→ Runnable\n→ Output",
+      "body": "invoke، batch و ainvoke را با یک تابع قطعی مقایسه و قرارداد ورودی و خروجی را تشریح کنید."
+    },
+    {
+      "type": "formula",
+      "title": "ترکیب توابع",
+      "equation": "g(f(x)) = 2(x+1)",
+      "body": "ترتیب مهم است؛ f(g(3))=7 ولی g(f(3))=8."
+    },
+    {
+      "type": "cards",
+      "title": "چهار رابط اصلی",
+      "items": [
+        [
+          "invoke",
+          "یک ورودی"
+        ],
+        [
+          "batch",
+          "چند ورودی"
+        ],
+        [
+          "ainvoke",
+          "awaitable"
+        ],
+        [
+          "stream",
+          "قطعه‌های خروجی"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "RunnableLambda",
+      "code": "chain = arithmetic_chain()\nchain.invoke(3)  # 8\nchain.batch([1,2,3])  # [4,6,8]",
+      "body": "batch الزاماً batching در سطح شبکه نیست."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "ترتیب دو تابع را جابه‌جا کنید و خروجی ۳ را مقایسه کنید. چرا batch الزاماً یک درخواست HTTP نیست؟",
+        "خروجی را با تست مستقل بررسی کنید.",
+        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
+        "مستندات رسمی LangChain و AvalAI.",
+        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+      ]
+    }
+  ]
+}
