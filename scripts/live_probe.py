@@ -12,7 +12,7 @@ import json
 import logging
 import os
 import sys
-from time import perf_counter
+from time import perf_counter, sleep
 
 
 def check_chat(response, expected="OK"):
@@ -107,11 +107,30 @@ def probe(client, model, name):
     raise ValueError("Unknown capability")
 
 
+def pace_requests(gap_seconds):
+    last_start = None
+
+    def before_request(_request):
+        nonlocal last_start
+        now = perf_counter()
+        if last_start is not None:
+            delay = gap_seconds - (now - last_start)
+            if delay > 0:
+                sleep(delay)
+        last_start = perf_counter()
+
+    return before_request
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checks", nargs="+", choices=list(BUDGET), default=["chat"])
     parser.add_argument("--model", default=os.environ.get("AVALAI_MODEL", "gpt-4.1-mini"))
+    parser.add_argument("--request-gap-seconds", type=int, default=0,
+                        help="Minimum gap between request starts, including tool follow-ups")
     args = parser.parse_args()
+    if args.request_gap_seconds < 0:
+        parser.error("--request-gap-seconds must be nonnegative")
     selected = list(dict.fromkeys(args.checks))
     if not sys.stdin.isatty():
         print("Use an interactive private local terminal.")
@@ -130,11 +149,13 @@ def main():
     cfg = settings({"AVALAI_LIVE":"1","AVALAI_API_KEY":key,"AVALAI_BASE_URL":endpoint,"AVALAI_MODEL":args.model})
     logging.disable(logging.CRITICAL)
     failed = False
-    with httpx.Client(trust_env=False, follow_redirects=False, timeout=30.0) as transport:
+    hooks = {"request": [pace_requests(args.request_gap_seconds)]}
+    with httpx.Client(trust_env=False, follow_redirects=False, timeout=30.0, event_hooks=hooks) as transport:
         with OpenAI(**client_kwargs(cfg), http_client=transport) as client:
             for name in selected:
                 start = perf_counter()
                 evidence = {"check":name,"model":cfg.model,"endpoint":cfg.base_url,"sdk":version("openai"),"date":datetime.now(timezone.utc).isoformat()}
+                rate_limited = False
                 try:
                     passed = probe(client, cfg.model, name)
                     evidence["status"] = "verified" if passed else "response_check_failed"
@@ -142,9 +163,16 @@ def main():
                     passed = False
                     status = getattr(exc,"status_code",None)
                     evidence.update(status="attempted_failed",error_type=type(exc).__name__,http_status=status if isinstance(status,int) else None)
+                    rate_limited = status == 429
+                    if rate_limited:
+                        retry_after = exc.response.headers.get("retry-after", "")
+                        if retry_after.isascii() and retry_after.isdecimal() and len(retry_after) <= 9:
+                            evidence["retry_after_seconds"] = int(retry_after)
                 failed |= not passed
                 evidence["seconds"] = round(perf_counter()-start,3)
                 print(json.dumps(evidence,ensure_ascii=False))
+                if rate_limited:
+                    break
     return int(failed)
 
 

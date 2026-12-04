@@ -1,6 +1,7 @@
 import unittest
+from unittest.mock import patch
 from types import SimpleNamespace as N
-from scripts.live_probe import check_chat, check_responses, check_schema, check_stream, check_tools
+from scripts.live_probe import check_chat, check_responses, check_schema, check_stream, check_tools, pace_requests
 
 class ProbeTests(unittest.TestCase):
     def test_chat_rejects_truncation(self):
@@ -32,3 +33,14 @@ class ProbeTests(unittest.TestCase):
         self.assertIsNone(check_tools(response([call,call])))
         call.function.arguments='{"sku":"OTHER"}'
         self.assertIsNone(check_tools(response([call])))
+
+    def test_request_pacing_includes_follow_up_without_delaying_first_request(self):
+        before_request = pace_requests(65)
+        with patch("scripts.live_probe.perf_counter", side_effect=[10, 10, 13, 75, 141, 141]):
+            with patch("scripts.live_probe.sleep") as wait:
+                before_request(None)
+                wait.assert_not_called()
+                before_request(None)
+                wait.assert_called_once_with(62)
+                before_request(None)
+                wait.assert_called_once_with(62)
