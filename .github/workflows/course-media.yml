@@ -8,6 +8,7 @@ on:
       - 'modules/M04-langchain-core/**'
       - 'modules/M05-tools-integrations/**'
       - 'modules/M06-indexing/**'
+      - 'modules/M07-rag-engineering/**'
       - 'environments/**'
       - 'scripts/build_slides.py'
       - 'scripts/build_module_media.py'
@@ -23,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        module: [M01, M02, M03, M04, M05, M06]
+        module: [M01, M02, M03, M04, M05, M06, M07]
     runs-on: ubuntu-latest
     env:
       AVALAI_LIVE: '0'

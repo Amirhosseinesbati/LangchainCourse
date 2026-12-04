@@ -1,0 +1,130 @@
+{
+  "id": "M07.04",
+  "slides": [
+    {
+      "type": "title",
+      "title": "HyDE، RAG-Fusion و RRF",
+      "tag": "M07.04 · RAG",
+      "body": "Hypothetical Document Embedding و rank fusion واقعی را از شواهد قابل استناد جدا کنید."
+    },
+    {
+      "type": "flow",
+      "title": "معماری درس",
+      "items": [
+        [
+          "Question",
+          "پرسش اصلی"
+        ],
+        [
+          "Hypothesis",
+          "متن فرضی"
+        ],
+        [
+          "Embedding",
+          "فقط کلید جست‌وجو"
+        ],
+        [
+          "Real docs",
+          "تنها شاهد"
+        ]
+      ],
+      "body": "مرحله retrieval و شواهد را از generation و صحت جدا کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "RAG-Fusion",
+      "items": [
+        "در multi-query ساده union ترتیب نامزدها را ممکن است دلخواه کند.",
+        "RRF برای هر رتبه i وزن 1/(c+i) می‌دهد و مجموع را محاسبه می‌کند.",
+        "c معمولاً ۶۰ است اما باید با qrels توسعه تنظیم شود.",
+        "رتبه‌های تکراری یک لیست نباید چند بار رأی دهند."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "HyDE",
+      "items": [
+        "مقاله Gao و همکاران یک سند فرضی تولید و آن را در فضای embedding برای پیدا کردن سند واقعی استفاده می‌کند.",
+        "سند فرضی ممکن است حقایق ساختگی داشته باشد؛ هرگز citation یا evidence نهایی نیست.",
+        "اجرای ما با embedding provider موجود الهام از روش است، بازتولید Contriever و benchmark مقاله نیست."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تفاوت query/document encoder",
+      "items": [
+        "در HyDE از نمایش document برای متن فرضی استفاده می‌کنیم؛ در dense عادی embed_query برای پرسش.",
+        "مدل‌های asymmetric نیاز به بررسی سازگاری دارند.",
+        "fusion query اصلی با HyDE می‌تواند ریسک drift را کاهش دهد."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Trade-off",
+      "items": [
+        "HyDE یک فراخوانی مولد و embedding اضافه دارد.",
+        "با baseline و multi-query روی qrels ثابت و هزینه/latency مقایسه کنید.",
+        "پاسخ فرضی می‌تواند به‌خصوص اعداد و سیاست‌های دقیق را منحرف کند."
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "قرارداد ارزیابی",
+      "items": [
+        [
+          "Input",
+          "پرسش واقعی"
+        ],
+        [
+          "Corpus",
+          "داده تألیفی"
+        ],
+        [
+          "Evidence",
+          "شناسه و متن"
+        ],
+        [
+          "Failure",
+          "ثبت خطا"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش عملی",
+      "items": [
+        "۱. داده و RRF",
+        "۲. محاسبه قابل بررسی",
+        "۳. قرارداد شواهد",
+        "۴. HyDE و RAG-Fusion واقعی؛ هزینه مدل و embedding"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "RRF دو لیست را دستی با c=60 حساب کنید.",
+        "متن فرضی با عدد غلط بسازید و نشان دهید اجازه citation ندارد.",
+        "HyDE و RAG-Fusion را با dense baseline مقایسه کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "راهنمای پاسخ",
+      "items": [
+        "سند مشترک دو سهم وزن دارد؛ duplicate در یک لیست فقط یک رأی.",
+        "شناسه‌های evidence فقط از corpus واقعی و مجاز انتخاب شوند.",
+        "تعداد تماس، Recall و MRR را ثبت کنید؛ برتری از پیش معلوم نیست."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۳ و بخش مرتبط فصل ۱۰.",
+        "پژوهش‌ها و مستندات در references.md.",
+        "تست‌های مدل واقعی و بازبینی رسانه جدا هستند."
+      ]
+    }
+  ]
+}

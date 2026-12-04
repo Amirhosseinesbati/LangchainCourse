@@ -1,0 +1,129 @@
+{
+  "id": "M07.03",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Query Rewriting، Multi-query و Decomposition",
+      "tag": "M07.03 · RAG",
+      "body": "تبدیل پرسش را با حفظ قصد کاربر، محدودیت تعداد جست‌وجو و dedup پیاده کنید."
+    },
+    {
+      "type": "flow",
+      "title": "معماری درس",
+      "items": [
+        [
+          "Question",
+          "اصل پرسش"
+        ],
+        [
+          "Transform",
+          "rewrite / subqueries"
+        ],
+        [
+          "Retrieve",
+          "جست‌وجوهای محدود"
+        ],
+        [
+          "Union",
+          "حفظ شناسه"
+        ]
+      ],
+      "body": "مرحله retrieval و شواهد را از generation و صحت جدا کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "Rewrite-Retrieve-Read",
+      "items": [
+        "بازنویسی عبارت مبهم به query قابل جست‌وجو، بدون تغییر قصد، نفی، تاریخ یا شناسه.",
+        "پرسش اولیه را برای generation و baseline نگه دارید.",
+        "rewrite می‌تواند drift ایجاد کند؛ اصل پرسش از زنجیره حذف نشود."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Multi-query",
+      "items": [
+        "چند بیان متفاوت از یک نیاز اطلاعاتی تولید کنید، retrieval مستقل و سپس dedup روی شناسه.",
+        "parallelism latency را کاهش می‌دهد اما مصرف درخواست و محدودیت rate را تغییر می‌دهد.",
+        "تعداد شاخه‌ها را محدود کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Decomposition",
+      "items": [
+        "سؤال چندبخشی به subquestionهایی شکسته می‌شود که هر کدام نیاز اطلاعاتی جدا دارد.",
+        "وابستگی بین subquestionها در multi-hop مهم است.",
+        "union ساده تضمین پوشش همه اجزا نیست؛ گزارش per-subquestion لازم است."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "کنترل کیفیت",
+      "items": [
+        "پرسش‌های بازنویسی‌شده داده نامطمئن هستند و نباید ACL را تغییر دهند.",
+        "output schema، سقف تعداد، طول و dedup را enforce کنید.",
+        "مقایسه baseline، rewrite و multi-query بر qrels ثابت؛ خروجی مدل را شاهد ندانید."
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "قرارداد ارزیابی",
+      "items": [
+        [
+          "Input",
+          "پرسش واقعی"
+        ],
+        [
+          "Corpus",
+          "داده تألیفی"
+        ],
+        [
+          "Evidence",
+          "شناسه و متن"
+        ],
+        [
+          "Failure",
+          "ثبت خطا"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش عملی",
+      "items": [
+        "۱. corpus مستقل و retrieval",
+        "۲. قرارداد برنامه‌ریزی query",
+        "۳. decomposition دستی برای تست کنترل، نه خروجی LLM",
+        "۴. مدل واقعی و Runnable.batch؛ سقف درخواست"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "یک پرسش دارای کد دقیق یا نفی طراحی کنید و rewrite را بررسی کنید.",
+        "سؤال ضمانت و مرجوعی را به دو نیاز تفکیک و پوشش هر بخش را گزارش کنید.",
+        "تعداد query را محدود و duplicate را حذف کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "راهنمای پاسخ",
+      "items": [
+        "کد و نفی باید حفظ شوند؛ drift را خطا برچسب بزنید.",
+        "qrels هر زیرسؤال جدا و سپس مجموع پوشش گزارش شود.",
+        "اصل پرسش اول، سپس queryهای معتبر یکتا تا سقف ثابت."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۳ و بخش مرتبط فصل ۱۰.",
+        "پژوهش‌ها و مستندات در references.md.",
+        "تست‌های مدل واقعی و بازبینی رسانه جدا هستند."
+      ]
+    }
+  ]
+}

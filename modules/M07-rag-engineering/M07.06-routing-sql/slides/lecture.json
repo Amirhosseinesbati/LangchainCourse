@@ -1,0 +1,131 @@
+{
+  "id": "M07.06",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Routing، Metadata Filtering و Text-to-SQL",
+      "tag": "M07.06 · RAG",
+      "body": "مسیر lexical/dense و structured query را انتخاب و اجرای SQL را به قرارداد امن و محدود بسپارید."
+    },
+    {
+      "type": "flow",
+      "title": "معماری درس",
+      "items": [
+        [
+          "Query",
+          "نیاز"
+        ],
+        [
+          "Router",
+          "document / SQL"
+        ],
+        [
+          "Scope",
+          "مجوز ثابت"
+        ],
+        [
+          "Evidence",
+          "متن یا ردیف"
+        ]
+      ],
+      "body": "مرحله retrieval و شواهد را از generation و صحت جدا کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "Routing منطقی و معنایی",
+      "items": [
+        "Router نیاز پرسش را به مجموعه ابزارهای مجاز نگاشت می‌کند.",
+        "logical routing بر schema/قواعد و semantic routing بر شباهت embedding متکی است.",
+        "router ممکن است اشتباه کند؛ route و دلیل خطا را ثبت کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Query construction",
+      "items": [
+        "در کتاب ساخت query برای داده ساختاریافته و فیلتر metadata مطرح است.",
+        "فیلتر باید محدودیت business را با ACL مستقل ترکیب کند؛ مدل حق انتخاب tenant یا مجوز ندارد.",
+        "ارزیابی با نمونه پرسش‌های تاریخ، دسته و مقدار."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Text-to-SQL محدود",
+      "items": [
+        "به جای اجرای SQL آزاد تولیدشده، از خروجی ساختاریافته مدل برای intent و پارامتر استفاده می‌کنیم.",
+        "کامپایلر allowlist SQL پارامتری تولید می‌کند.",
+        "مدل نمی‌تواند table، SQL keyword یا tenant را کنترل کند.",
+        "این تمرین روش محدود text-to-SQL است، نه اجرای arbitrary SQL."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "دفاع چندلایه",
+      "items": [
+        "role فقط‌خواندنی، limit، timeout، schema محدود، RLS و کنترل هزینه در production لازم‌اند.",
+        "parser یا regex به تنهایی مرز امنیتی نیست.",
+        "SQLite آزمایشگاهی از query_only و پارامترها استفاده می‌کند؛ جایگزین authorization سرور نیست."
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "قرارداد ارزیابی",
+      "items": [
+        [
+          "Input",
+          "پرسش واقعی"
+        ],
+        [
+          "Corpus",
+          "داده تألیفی"
+        ],
+        [
+          "Evidence",
+          "شناسه و متن"
+        ],
+        [
+          "Failure",
+          "ثبت خطا"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش عملی",
+      "items": [
+        "۱. داده و فیلتر metadata",
+        "۲. SQL واقعی با SQLite و برنامه ساختاریافته",
+        "۳. قرارداد مسیر",
+        "۴. Logical router مدل واقعی؛ SQL ثابت و پارامتری",
+        "۵. Semantic routing واقعی با embedding و prototype"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "پرسش شمارش سفارش و پرسش سیاست مرجوعی را route کنید.",
+        "ورودی دارای quote و SQL-like text را به پارامتر بدهید.",
+        "مدل را وادار به route اشتباه کنید و خطای قابل ردیابی ثبت کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "راهنمای پاسخ",
+      "items": [
+        "اولی structured و دومی document است؛ ambiguity ممکن است نیاز clarification داشته باشد.",
+        "از placeholder استفاده کنید؛ جدول و دستور ثابت است.",
+        "مدل فقط schema مجاز تولید می‌کند و tenant از caller می‌آید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۳ و بخش مرتبط فصل ۱۰.",
+        "پژوهش‌ها و مستندات در references.md.",
+        "تست‌های مدل واقعی و بازبینی رسانه جدا هستند."
+      ]
+    }
+  ]
+}

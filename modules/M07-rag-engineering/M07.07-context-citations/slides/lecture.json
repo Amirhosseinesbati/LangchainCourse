@@ -1,0 +1,129 @@
+{
+  "id": "M07.07",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Context Compression، Citations و Abstention",
+      "tag": "M07.07 · RAG",
+      "body": "شواهد را در budget مشخص انتخاب و compression قابل استناد، citation validation و abstention طراحی کنید."
+    },
+    {
+      "type": "flow",
+      "title": "معماری درس",
+      "items": [
+        [
+          "Ranked docs",
+          "شواهد"
+        ],
+        [
+          "Budget",
+          "انتخاب محدود"
+        ],
+        [
+          "Compress",
+          "span اصلی"
+        ],
+        [
+          "Validate",
+          "quote و امتناع"
+        ]
+      ],
+      "body": "مرحله retrieval و شواهد را از generation و صحت جدا کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "Context budget",
+      "items": [
+        "محدودیت context شامل system، تاریخچه، پرسش، evidence و خروجی است.",
+        "بودجه نویسه در نمونه محلی proxy است؛ tokenizer واقعی مدل برای token budget لازم است.",
+        "قطعه‌ای که نصف می‌شود ممکن است معنا یا negation از دست بدهد."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Compression",
+      "items": [
+        "extractive compression جمله یا span اصلی را نگه می‌دارد و قابل بازبینی است.",
+        "abstractive compression خلاصه تولید می‌کند و ممکن است اطلاعات را تغییر دهد.",
+        "summary نباید جای شاهد خام را بگیرد؛ source و offset حفظ شوند."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Citations",
+      "items": [
+        "شناسه سند، نسخه، locator و quote دقیق به بازبینی کمک می‌کنند.",
+        "پس از generation، schema و membership و substring بررسی می‌شوند.",
+        "این آزمون‌ها entailment را ثابت نمی‌کنند؛ claim-level annotation جدا لازم است."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Abstention",
+      "items": [
+        "در absence، conflict، یا ناکافی بودن evidence مدل باید امکان abstain داشته باشد.",
+        "coverage/accuracy و نرخ امتناع را روی answerable/unanswerable جدا اندازه بگیرید.",
+        "threshold similarity جهانی نیست و بر اساس dev تنظیم می‌شود."
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "قرارداد ارزیابی",
+      "items": [
+        [
+          "Input",
+          "پرسش واقعی"
+        ],
+        [
+          "Corpus",
+          "داده تألیفی"
+        ],
+        [
+          "Evidence",
+          "شناسه و متن"
+        ],
+        [
+          "Failure",
+          "ثبت خطا"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش عملی",
+      "items": [
+        "۱. شواهد و بودجه نویسه",
+        "۲. compression استخراجی با span",
+        "۳. Quote membership و حد اعتبار",
+        "۴. generation واقعی با evidence محدود"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "بودجه را آنقدر کم کنید که شاهد کامل جا نشود.",
+        "یک نقل صحیح با claim نادرست بسازید و محدودیت validator را توضیح دهید.",
+        "دو نسخه متعارض را با metadata معتبر تفکیک کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "راهنمای پاسخ",
+      "items": [
+        "از حذف بی‌صدا یا بریده‌شدن شاهد اجتناب کنید؛ نتیجه خالی abstain است.",
+        "validator substring فقط نقل را کنترل می‌کند، نه صحت claim.",
+        "نسخه در retrieval scope تعیین و با source ثبت شود؛ تعارض را پنهان نکنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۳ و بخش مرتبط فصل ۱۰.",
+        "پژوهش‌ها و مستندات در references.md.",
+        "تست‌های مدل واقعی و بازبینی رسانه جدا هستند."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "M07.05",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Reranking و Late Interaction",
+      "tag": "M07.05 · RAG",
+      "body": "First-stage retrieval را از cross-encoder، LLM rerank و late interaction تفکیک و اثر هر مرحله را بسنجید."
+    },
+    {
+      "type": "flow",
+      "title": "معماری درس",
+      "items": [
+        [
+          "Retrieve",
+          "نامزد top-N"
+        ],
+        [
+          "Rerank",
+          "query × candidate"
+        ],
+        [
+          "Top-k",
+          "رتبه جدید"
+        ],
+        [
+          "Evaluate",
+          "کیفیت و هزینه"
+        ]
+      ],
+      "body": "مرحله retrieval و شواهد را از generation و صحت جدا کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "Bi-encoder و Cross-encoder",
+      "items": [
+        "Bi-encoder بردار سند را پیش‌محاسبه می‌کند و برای first stage مقیاس‌پذیر است.",
+        "Cross-encoder query و سند را مشترک پردازش می‌کند و برای candidate محدود امتیاز می‌دهد.",
+        "نمی‌تواند سند حذف‌شده در first stage را بازگرداند."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "LLM reranking",
+      "items": [
+        "مدل می‌تواند relevance را برای نامزدها درجه‌بندی کند، اما در برابر order bias، injection و تغییر مدل حساس است.",
+        "schema و اعتبارسنجی IDها لازم است.",
+        "رتبه‌بندی LLM با قضاوت انسانی یا qrels مستقل مقایسه شود."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Late interaction",
+      "items": [
+        "ColBERTv2 برای هر توکن بردار contextual می‌سازد و MaxSim را روی توکن‌ها محاسبه می‌کند؛ برخلاف cross-encoder تعامل مشترک کامل در هر جفت ندارد.",
+        "فشرده‌سازی index بخش پژوهشی مدل است.",
+        "مثال MaxSim دستی فقط هندسه است."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "اندازه‌گیری",
+      "items": [
+        "Recall نامزد سقف بهبود rerank را تعیین می‌کند.",
+        "MRR و nDCG به ترتیب حساس‌اند.",
+        "هزینه candidate count، زمان مدل و latency کل را گزارش کنید.",
+        "مدل multilingual برای فارسی باید ارزیابی شود."
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "قرارداد ارزیابی",
+      "items": [
+        [
+          "Input",
+          "پرسش واقعی"
+        ],
+        [
+          "Corpus",
+          "داده تألیفی"
+        ],
+        [
+          "Evidence",
+          "شناسه و متن"
+        ],
+        [
+          "Failure",
+          "ثبت خطا"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش عملی",
+      "items": [
+        "۱. نامزدهای واقعی و معیار",
+        "۲. MaxSim هندسی و permutation validation",
+        "۳. سقف recall",
+        "۴. Cross-encoder واقعی؛ دانلود وزن و محیط جدا",
+        "۵. LLM reranking واقعی با سقف نامزد"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "سند مرتبط را عمداً از نامزدها حذف و حد reranking را بررسی کنید.",
+        "MaxSim را با دو بردار دستی حساب کنید.",
+        "cross-encoder و LLM را با نامزد یکسان مقایسه کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "راهنمای پاسخ",
+      "items": [
+        "rerank فقط روی IDهای نامزد مجاز است و recall خارج از آن صفر می‌ماند.",
+        "برای هر توکن پرسش max dot و سپس جمع؛ بردارها باید ابعاد برابر داشته باشند.",
+        "MRR/latency و تعداد نامزد را روی qrels ثابت ثبت کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۳ و بخش مرتبط فصل ۱۰.",
+        "پژوهش‌ها و مستندات در references.md.",
+        "تست‌های مدل واقعی و بازبینی رسانه جدا هستند."
+      ]
+    }
+  ]
+}

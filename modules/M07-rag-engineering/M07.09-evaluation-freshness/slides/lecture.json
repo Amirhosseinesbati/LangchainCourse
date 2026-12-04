@@ -1,0 +1,139 @@
+{
+  "id": "M07.09",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Evaluation، Benchmarking و Freshness",
+      "tag": "M07.09 · RAG",
+      "body": "retrieval و generation را جدا ارزیابی کنید و regression، version freshness، latency و abstention را در یک گزارش قابل تکرار ثبت کنید."
+    },
+    {
+      "type": "flow",
+      "title": "معماری درس",
+      "items": [
+        [
+          "Qrels",
+          "dev / test"
+        ],
+        [
+          "Run",
+          "روش ثابت"
+        ],
+        [
+          "Metrics",
+          "کیفیت و latency"
+        ],
+        [
+          "Gate",
+          "regression / freshness"
+        ]
+      ],
+      "body": "مرحله retrieval و شواهد را از generation و صحت جدا کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "داده و split",
+      "items": [
+        "qrels بر اساس پرسش و مجموعه اسناد مرتبط از پیش تعیین می‌شود.",
+        "dev برای تنظیم و test برای گزارش نهایی.",
+        "یک corpus کوچک تألیفی فقط smoke test است.",
+        "پرسش‌های فارسی، انگلیسی، چندگامی، ناموجود و متعارض را جدا گزارش کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "سنجه retrieval",
+      "items": [
+        "Precision@k جایگاه مرتبط بر k؛ Recall@k نسبت شواهد مرتبط بازیابی‌شده به کل relevant؛ MRR معکوس رتبه اولین hit؛ nDCG ارزش رتبه و relevance درجه‌بندی‌شده را می‌سنجد.",
+        "پرسش بدون relevant در recall تعریف جدا می‌خواهد."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "سنجه generation",
+      "items": [
+        "Answer correctness با حقیقت مرجع؛ faithfulness با evidence؛ citation precision با صحت ارجاع؛ abstention accuracy برای سؤال ناموجود.",
+        "judge را با برچسب انسانی کالیبره کنید.",
+        "exact match برای پاسخ آزاد محدود است."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Freshness و latency",
+      "items": [
+        "سند قدیمی ممکن است شباهت بالا داشته باشد ولی نامعتبر باشد.",
+        "version و as-of time و tombstone را در قرارداد ثبت کنید.",
+        "P50/P95 با نمونه کافی و warmup گزارش شود؛ latency کوچک آزمایشگاهی ادعای SLA نیست."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Regression و ablation",
+      "items": [
+        "یک تغییر در هر آزمایش، corpus/model/config ثابت، گزارش per-query و macro average.",
+        "هزینه embedding، reranking و generation جدا.",
+        "trace بدون اطلاعات حساس.",
+        "LangSmith evaluation در M16 عمیق‌تر بررسی می‌شود."
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "قرارداد ارزیابی",
+      "items": [
+        [
+          "Input",
+          "پرسش واقعی"
+        ],
+        [
+          "Corpus",
+          "داده تألیفی"
+        ],
+        [
+          "Evidence",
+          "شناسه و متن"
+        ],
+        [
+          "Failure",
+          "ثبت خطا"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش عملی",
+      "items": [
+        "۱. qrels و baseline",
+        "۲. nDCG و freshness",
+        "۳. گزارش واقعی آفلاین و unanswerable جدا",
+        "۴. اجرای واقعی روش‌های retrieval و generation"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "nDCG رتبه معکوس را دستی محاسبه کنید.",
+        "سند قدیمی با متن مشابه را اضافه و freshness را بررسی کنید.",
+        "مقایسه sparse/dense/hybrid را با dev/test و گزارش خطا اجرا کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "راهنمای پاسخ",
+      "items": [
+        "در relevance درجه‌ای رتبه سند مهم‌تر به DCG وزن بالاتر می‌دهد.",
+        "سند آخرین نسخه معتبر برای as-of انتخاب می‌شود؛ حذف باید مانع بازگشت شود.",
+        "سنجه‌ها، per-query failure و هزینه را ثبت کنید؛ test برای تنظیم استفاده نشود."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۳ و بخش مرتبط فصل ۱۰.",
+        "پژوهش‌ها و مستندات در references.md.",
+        "تست‌های مدل واقعی و بازبینی رسانه جدا هستند."
+      ]
+    }
+  ]
+}
