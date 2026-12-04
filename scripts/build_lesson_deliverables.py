@@ -269,6 +269,7 @@ def study_figure(doc, slide):
         for label,value in zip(slide["labels"],slide["values"]):
             p=doc.add_paragraph()
             style_paragraph(p,rtl=False)
+            p.paragraph_format.keep_with_next = True
             p.paragraph_format.tab_stops.add_tab_stop(Mm(47))
             add_text(p, f"{label}: {value:.4g}\t", size=10, bold=True)
             add_text(p,"█"*round(25*value/scale),size=10,color=TEAL)
