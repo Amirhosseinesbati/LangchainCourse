@@ -21,3 +21,8 @@ python -m unittest discover -s tests -v
 
 ## سیاست تولید
 همه مطالب قبل از ضبط آماده می‌شوند. [چرخه تولید سراسری](docs/course-production-plan.md) · [معیار اتمام کل دوره](docs/standards/course-definition-of-done.md) · [هویت بصری پیشنهادی](docs/standards/visual-design-system.md)
+
+## برنامه تفصیلی
+- [طرح ۱۴۹ واحد](docs/detailed-plans/README.md)
+- [بانک پروژه‌ها](projects/project-briefs.md)
+- [محدودیت‌های ممیزی](docs/audit/planning-verification.md)
