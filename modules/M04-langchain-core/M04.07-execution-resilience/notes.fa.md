@@ -21,3 +21,17 @@ callback رخدادهای اجرا را مشاهده می‌کند و برای l
 - https://reference.langchain.com/python/langchain-core/runnables/base/Runnable
 - https://reference.langchain.com/python/langchain-core/runnables/retry
 - https://reference.langchain.com/python/langchain-core/runnables/fallbacks
+
+## streaming واقعی مدل
+
+در نوت‌بوک علاوه بر generator محلی، یک درخواست stream به مدل واقعی ارسال می‌شود. chunk.content را به صورت تدریجی نمایش دهید؛ همه chunkها الزاماً یک توکن یا متن ساده نیستند. خروجی نهایی را پس از پایان بررسی کنید. سپس ainvoke و batch روی دو سؤال کوتاه اجرا می‌شوند؛ مجموع چهار درخواست در یک اجرای کامل. از latency این چهار نمونه benchmark نتیجه نگیرید.
+
+```python
+for chunk in model.stream("Explain RAG briefly."):
+    print(chunk.content, end="", flush=True)
+```
+
+در تست retry عمداً یک TimeoutError محلی ایجاد می‌کنیم؛ این شکست مصنوعی هدف آموزشی دارد: سیاست تکرار بدون مصرف هزینه سرویس. برای fallback نیز تابع محلی صریح است. در اجرای واقعی retry پیش‌فرض صفر و fallback خودکار به سرویس دیگر غیرفعال است.
+
+## مرور
+Streaming شکل تحویل را تغییر می‌دهد؛ async شکل انتظار؛ batch مجموعه ورودی‌ها؛ retry سیاست تکرار؛ fallback مسیر جایگزین. هرکدام مسئله متفاوتی دارند. هزینه و نرخ سرویس را مستقل بررسی کنید.

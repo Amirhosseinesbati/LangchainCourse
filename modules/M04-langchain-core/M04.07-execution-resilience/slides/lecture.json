@@ -55,8 +55,8 @@
     {
       "type": "code",
       "title": "Fallback و callback",
-      "code": "r = resilience_demo()\nassert r['retry_calls'] == 2\nassert r['fallback'] == 'local fallback'",
-      "body": "بدون درخواست شبکه یا provider جایگزین."
+      "code": "attempts = []\ndef flaky(_):\n    attempts.append(1)\n    if len(attempts) == 1:\n        raise TimeoutError('test')\n    return 'recovered'\nretrying = RunnableLambda(flaky).with_retry(\n    retry_if_exception_type=(TimeoutError,),\n    stop_after_attempt=2, wait_exponential_jitter=False)",
+      "body": "خطای عمدی محلی برای آموزش retry؛ اجرای stream واقعی جداست."
     },
     {
       "type": "cards",
@@ -79,6 +79,12 @@
           "trace بدون داده محرمانه"
         ]
       ]
+    },
+    {
+      "type": "code",
+      "title": "Streaming واقعی",
+      "code": "for chunk in model.stream('Explain RAG briefly.'):\n    print(chunk.content, end='', flush=True)",
+      "body": "اجرای واقعی فقط پس از فعال‌سازی آگاهانه؛ نتیجه هنوز تأیید نشده."
     },
     {
       "type": "bullets",

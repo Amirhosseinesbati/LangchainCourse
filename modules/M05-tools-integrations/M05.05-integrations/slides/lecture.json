@@ -32,8 +32,31 @@
     {
       "type": "code",
       "title": "SQL پارامتری",
-      "code": "db.execute('SELECT quantity FROM stock WHERE sku=?', (sku,))",
+      "code": "row = db.execute(\n    'SELECT quantity FROM stock WHERE sku=?',\n    (sku,),\n).fetchone()\n# Parameter value is separate from SQL.",
       "body": "SQL آزاد مدل وارد execute نمی‌شود."
+    },
+    {
+      "type": "flow",
+      "title": "درخواست HTTP محلی واقعی",
+      "items": [
+        [
+          "Client",
+          "GET"
+        ],
+        [
+          "Server",
+          "loopback"
+        ],
+        [
+          "JSON",
+          "پاسخ"
+        ],
+        [
+          "Check",
+          "schema"
+        ]
+      ],
+      "body": "سرور موقت واقعی؛ فقط خطاهای عمدی در تست با fixture تولید می‌شوند."
     },
     {
       "type": "bullets",
@@ -48,9 +71,9 @@
       "type": "bullets",
       "title": "منابع و جمع‌بندی",
       "items": [
-        "Learning LangChain فصل ۶؛ ارجاع در references.md.",
-        "مثال‌ها تألیفی و داده‌ها مصنوعی‌اند.",
-        "هیچ فراخوانی واقعی AvalAI وجود ندارد."
+        "خروجی واقعی و پاسخ مدل را از هم جدا کنید.",
+        "داده مصنوعی با اجرای ساختگی یکی نیست.",
+        "منابع و تمرین‌ها در جزوه و نوت‌بوک."
       ]
     }
   ]

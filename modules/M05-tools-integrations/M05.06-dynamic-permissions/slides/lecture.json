@@ -45,6 +45,12 @@
       "body": "فراخوانی تکراری همان نتیجه را می‌دهد؛ موجودی دوباره کم نمی‌شود."
     },
     {
+      "type": "code",
+      "title": "نمونه اجرای مستقیم",
+      "code": "visible = select_tools('viewer', 'reserve')\nprint(visible)  # ['read_stock']\n# Selection is not authorization.\n# Dispatch still checks role and approval.",
+      "body": "کد قابل مشاهده در نوت‌بوک مستقل؛ جزئیات و setup در جزوه."
+    },
+    {
       "type": "bullets",
       "title": "تمرین و معیار تسلط",
       "items": [
@@ -57,9 +63,9 @@
       "type": "bullets",
       "title": "منابع و جمع‌بندی",
       "items": [
-        "Learning LangChain فصل ۶؛ ارجاع در references.md.",
-        "مثال‌ها تألیفی و داده‌ها مصنوعی‌اند.",
-        "هیچ فراخوانی واقعی AvalAI وجود ندارد."
+        "خروجی واقعی و پاسخ مدل را از هم جدا کنید.",
+        "داده مصنوعی با اجرای ساختگی یکی نیست.",
+        "منابع و تمرین‌ها در جزوه و نوت‌بوک."
       ]
     }
   ]

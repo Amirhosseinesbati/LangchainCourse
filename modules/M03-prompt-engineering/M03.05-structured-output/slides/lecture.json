@@ -3,17 +3,17 @@
   "slides": [
     {
       "type": "title",
-      "title": "Structured Output و Constrained Generation",
-      "tag": "JSON\n→ Schema\n→ Domain",
-      "body": "تفاوت JSON معتبر، schema و قید تجاری را با آزمون‌های رد ورودی نشان دهید."
+      "title": "از متن آزاد تا خروجی ساختاریافته",
+      "body": "خروجی آزاد و schema-constrained را با درخواست واقعی مقایسه و قرارداد را محلی اعتبارسنجی کنید.",
+      "tag": "M03.05"
     },
     {
       "type": "flow",
-      "title": "چهار سطح بررسی",
+      "title": "نقشه یادگیری",
       "items": [
         [
           "Text",
-          "پاسخ خام"
+          "پاسخ مدل"
         ],
         [
           "JSON",
@@ -21,59 +21,59 @@
         ],
         [
           "Schema",
-          "نوع و شکل"
+          "نوع و قید"
         ],
         [
           "Domain",
-          "معنا و مجوز"
+          "صحت معنا"
         ]
       ],
-      "body": "قبولی در یک سطح، تضمین قبولی سطح بعدی نیست."
-    },
-    {
-      "type": "code",
-      "title": "نمونه قرارداد",
-      "code": "{'category': 'billing', 'urgent': False}",
-      "body": "رشته 'false' و فیلد اضافی رد می‌شوند."
+      "body": "خروجی آزاد و schema-constrained را با درخواست واقعی مقایسه و قرارداد را محلی اعتبارسنجی کنید."
     },
     {
       "type": "cards",
-      "title": "مسیرهای خروجی ساختاریافته",
+      "title": "چهار نکته کلیدی",
       "items": [
-        [
-          "Responses",
-          "text.format"
-        ],
-        [
-          "Chat",
-          "response_format"
-        ],
         [
           "JSON mode",
           "شکل JSON"
         ],
         [
-          "Strict schema",
-          "قیود سازگار"
+          "Structured",
+          "قرارداد schema"
+        ],
+        [
+          "Validation",
+          "کنترل محلی"
+        ],
+        [
+          "Meaning",
+          "معیار وظیفه"
         ]
       ]
     },
     {
+      "type": "code",
+      "title": "نمونه پیاده‌سازی",
+      "code": "class Ticket(BaseModel):\n    model_config = ConfigDict(strict=True, extra='forbid')\n    category: Literal['billing', 'technical', 'other']\n    urgent: bool\nschema = Ticket.model_json_schema()",
+      "body": "قطعه منتخب از آزمایش؛ setup و اجرای کامل در نوت‌بوک مستقل."
+    },
+    {
       "type": "bullets",
-      "title": "تمرین و معیار تسلط",
+      "title": "آزمایش و مشاهده",
       "items": [
-        "schema با enum، required و additionalProperties=false بنویسید. یک پاسخ schema-valid اما معنایی غلط بسازید.",
-        "نتیجه را با محاسبه یا تست مستقل بررسی کنید.",
-        "محدودیت fixture را توضیح دهید."
+        "حداکثر 2 درخواست واقعی در اجرای کامل نوت‌بوک.",
+        "نتیجه و خطا را ثبت کنید؛ عدد یا پاسخ ساختگی جایگزین نکنید.",
+        "یک تیکت پرداخت فوری را جایگزین سؤال کنید و معیار معنایی آن را پیش از اجرا تعیین کنید."
       ]
     },
     {
       "type": "bullets",
-      "title": "منابع و جمع‌بندی",
+      "title": "مرور سریع",
       "items": [
-        "مستندات رسمی AvalAI و منابع علمی در references.md.",
-        "مثال‌های ساختگی با نتایج واقعی اشتباه نشوند.",
-        "اجرای زنده اختیاری و نیازمند مجوز مصرف است."
+        "billing و urgent=True در قرارداد آموزشی؛ پاسخ باید هم parse شود و هم با برچسب مرجع سازگار باشد.",
+        "قبل از نتیجه‌گیری، قابلیت مدل و شرایط آزمایش را بررسی کنید.",
+        "منابع و جزئیات در جزوه درس."
       ]
     }
   ]

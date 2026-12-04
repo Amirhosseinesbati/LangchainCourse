@@ -1,19 +1,134 @@
-# M03.03 — Zero-shot، Few-shot و Dynamic Prompting
+# یادگیری در زمینه؛ از Zero-shot تا Few-shot
 
-هدف: ساخت baseline و مثال‌های نماینده و ارزیابی انتخاب مثال بدون نشت داده.
+سه روش پرامپت را روی یک holdout ثابت با مدل واقعی مقایسه کنید.
 
-## تعریف و طراحی
-Zero-shot دستور و ورودی بدون demonstration دارد. Few-shot نمونه ورودی و خروجی را در context قرار می‌دهد؛ وزن‌های مدل تغییر نمی‌کنند. مثال‌های خوب دسته‌های متفاوت و مرز تصمیم را پوشش می‌دهند. مثال‌های زیاد ممکن است هزینه و bias را افزایش دهند. ترتیب و قالب مثال‌ها می‌تواند روی نتیجه اثر بگذارد.
+## سه شیوه در یک نگاه
+Zero-shot از دستور بدون demonstration استفاده می‌کند. Few-shot نمونه ورودی و خروجی را در context قرار می‌دهد؛ وزن‌های مدل تغییر نمی‌کنند. Dynamic few-shot مثال‌ها را بر اساس پرسش از بانک نمونه انتخاب می‌کند. این انتخاب می‌تواند قواعد ساده یا بازیابی معنایی داشته باشد؛ روش معنایی در M06–M07 بررسی می‌شود.
 
-## مثال‌های آموزشی
-«پرداخت انجام نشد» billing، «رمز ورود کار نمی‌کند» technical و «ساعت کار فروشگاه چیست؟» other. برای مورد دوپهلو باید سیاست طبقه‌بندی مشخص شود، مثلاً مشکل پرداخت بر خطای فنی در این قرارداد آموزشی اولویت دارد. در کاربرد واقعی این قاعده را با صاحب مسئله تعیین کنید.
+| روش | نمونه در پرامپت | نکته |
+|---|---|---|
+| Zero-shot | صفر | ساده و کم‌هزینه‌تر از نظر ورودی |
+| Few-shot | سه مثال ثابت | نشان دادن قرارداد دسته‌بندی |
+| Dynamic | دو مثال مرتبط | انتخاب و پوشش مثال اهمیت دارد |
 
-## Dynamic few-shot
-نمونه‌ها می‌توانند با قواعد، شباهت معنایی یا retrieval از مجموعه train/demo انتخاب شوند. داده held-out نباید وارد نمونه‌ها شود؛ در غیر این صورت نشت اطلاعات، ارزیابی را خوش‌بینانه می‌کند. نزدیک‌ترین مثال الزاماً مفیدترین نیست؛ تنوع و پوشش edge cases را نیز بسنجید.
+## طراحی آزمایش
+سه نمونه demo و چهار نمونه holdout نوت‌بوک را ببینید. متن یکسان، مدل یکسان، سقف خروجی یکسان؛ تنها نحوه انتخاب demonstration تغییر می‌کند. معیار accuracy تعداد پاسخ درست تقسیم بر کل است؛ پاسخ نامعتبر یا ناقص هم در مخرج می‌ماند. اگر روش B سه پاسخ صحیح و روش A دو پاسخ صحیح داشته باشد، اختلاف ۲۵ واحد درصد است، ولی فقط یک نمونه تفاوت دارد؛ از آن نتیجه کلی نگیرید. این عدد صرفاً مثال حسابی است، نه نتیجه مدل.
 
-## آزمایش کنترل‌شده
-یک dataset ثابت، مدل و route ثابت، تعداد تکرار و بودجه ثابت؛ فقط نمونه‌ها را تغییر دهید. accuracy، schema validity، latency و usage را ثبت کنید. در این درس classifier کلیدواژه‌ای baseline است؛ نتیجه آن به هیچ مدل واقعی نسبت داده نمی‌شود.
+## نمونه کنترل‌شده
+baseline کلیدواژه‌ای واقعی روی چهار رکورد، سه مورد درست می‌دهد؛ تراکنش برگشت خورد را اشتباه می‌گیرد. مدل ممکن است بهتر یا بدتر باشد. در آزمایش واقعی، متن ورودی، برچسب مرجع، پاسخ، correctness و usage هر مورد ثبت می‌شود. نمودارهای مدل را فقط بعد از اجرای واقعی رسم کنید.
 
-## منابع
-- https://docs.avalai.org/en/guides/prompt-engineering
-- https://arxiv.org/abs/2005.14165
+## خطر نشت و سوگیری
+اگر holdout در demonstration قرار بگیرد، ارزیابی به شدت خوش‌بینانه می‌شود. برای طراحی از demo/train، برای تنظیم از dev و برای ارزیابی نهایی از test جدا استفاده کنید. مثال بیشتر همیشه بهتر نیست؛ ترتیب، تنوع، طول context و هزینه را بسنجید.
+
+## خودآزمایی
+اگر نمونه‌های train و test مشابه اما یکسان نباشند، هنوز احتمال leakage معنایی وجود دارد. اگر مدل روی چهار نمونه ۱۰۰٪ شد، آیا برای انتشار آماده است؟ خیر؛ نیاز به مجموعه نماینده و سنجش دسته‌های نادر داریم.
+
+## راه‌اندازی آزمایش مستقل
+
+در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی و RUN_LIVE=True فقط برای اجرای آگاهانه. حداکثر 12 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
+
+```python
+import os
+RUN_LIVE = False  # Enable only for a paid lab
+MODEL = "gpt-4.1-mini"  # Check availability in your account.
+if RUN_LIVE:
+    from dotenv import load_dotenv
+    from openai import OpenAI
+    load_dotenv(".env", override=False)
+    MODEL = os.getenv("AVALAI_MODEL", MODEL)
+    client = OpenAI(
+        api_key=os.environ["AVALAI_API_KEY"],
+        base_url="https://api.avalai.ir/v1",
+        timeout=30, max_retries=0,
+    )
+else:
+    print("LIVE NOT RUN — no model response generated.")
+```
+
+## پیاده‌سازی نمونه
+
+### داده و مثال‌های آموزشی
+
+مثال‌ها برای طراحی پرامپت‌اند، holdout برای مقایسه. این چهار نمونه فقط تمرین آموزشی هستند.
+
+```python
+demo = [("پرداخت ناموفق", "billing"),
+        ("رمز ورود کار نمی‌کند", "technical"),
+        ("ساعت کاری فروشگاه", "other")]
+holdout = [("هزینه ارسال", "billing"),
+           ("خطا هنگام ورود", "technical"),
+           ("آدرس شعبه", "other"),
+           ("تراکنش برگشت خورد", "billing")]
+assert not ({x for x,_ in demo} & {x for x,_ in holdout})
+```
+
+### ساخت سه نوع پرامپت
+
+در zero-shot مثال نداریم؛ در few-shot سه مثال ثابت داریم؛ در dynamic دو نمونه از demo با اشتراک واژه انتخاب می‌کنیم.
+
+```python
+def build_prompt(ticket, examples=()):
+    messages = [{"role": "system", "content": "Classify as billing, technical, or other. Output only the label."}]
+    for text, label in examples:
+        messages += [{"role": "user", "content": text},
+                     {"role": "assistant", "content": label}]
+    return messages + [{"role": "user", "content": ticket}]
+def select_examples(query):
+    words = set(query.split())
+    return sorted(demo, key=lambda row: -len(words & set(row[0].split())))[:2]
+print(build_prompt(holdout[0][0], demo))
+print(select_examples("رمز ورود جدید"))
+```
+
+### مقایسه واقعی و نتیجه قابل مشاهده
+
+سه روش × چهار رکورد = ۱۲ درخواست. اگر بودجه کافی ندارید فقط زیرمجموعه‌ای ثابت از هر سه روش را اجرا کنید. هیچ عدد از قبل ساخته نشده است.
+
+```python
+if RUN_LIVE:
+    try:
+        def ask(messages, limit=120):
+            response = client.chat.completions.create(
+                model=MODEL, messages=messages,
+                max_completion_tokens=limit,
+            )
+            choice = response.choices[0]
+            if choice.finish_reason != "stop" or not choice.message.content:
+                return None, response.usage
+            return choice.message.content.strip(), response.usage
+        results = []
+        for method in ["zero", "few", "dynamic"]:
+            for ticket, truth in holdout:
+                examples = () if method == "zero" else demo if method == "few" else select_examples(ticket)
+                label, usage = ask(build_prompt(ticket, examples), limit=30)
+                results.append({"method": method, "ticket": ticket, "truth": truth,
+                                "answer": label, "correct": label == truth,
+                                "tokens": usage.total_tokens if usage else None})
+        for method in ["zero", "few", "dynamic"]:
+            rows = [r for r in results if r["method"] == method]
+            print(method, sum(r["correct"] for r in rows) / len(rows), rows)
+    except Exception as exc:
+        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
+else:
+    print("LIVE NOT RUN — no measured result.")
+```
+
+### مقایسه با baseline واقعی غیرمدلی
+
+این محاسبه قطعی روی همان چهار رکورد است و هزینه API ندارد.
+
+```python
+def keyword_baseline(text):
+    if any(w in text for w in ["پرداخت", "فاکتور", "هزینه"]): return "billing"
+    if any(w in text for w in ["رمز", "خطا", "ورود"]): return "technical"
+    return "other"
+baseline = sum(keyword_baseline(x) == y for x,y in holdout) / len(holdout)
+print("Keyword baseline:", baseline)
+assert baseline == .75
+```
+
+## خودآزمایی
+
+یک مثال مرزی جدید فقط به demo اضافه کنید. آزمایش را با همان چهار holdout و بودجه قبلی تکرار کنید؛ نتیجه واقعی را جدا گزارش کنید.
+
+**معیار پاسخ:** داده holdout نباید به بانک مثال افزوده شود. مقایسه باید paired و با مدل ثابت انجام شود.

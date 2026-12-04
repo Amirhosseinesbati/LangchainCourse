@@ -21,8 +21,52 @@ Iterator با next مقدار بعدی می‌دهد و در پایان StopIter
 OrderService(reader) دو مسئولیت جدا را ترکیب می‌کند: reader دریافت داده و summarize_orders پردازش. یک lambda حاوی داده ساختگی می‌تواند تست را بدون اتصال شبکه اجرا کند. در Production این reader ممکن است خطا، pagination یا مجوز داشته باشد؛ fixture تضمین عملکرد adapter واقعی نیست.
 
 ## آزمایش عملی
-نوت‌بوک همراه و فایل shared/m01_labs.py (در درس‌های مرتبط). داده‌ها ساختگی‌اند و به مدل یا شبکه ارسال نمی‌شوند.
+نوت‌بوک مستقل همراه؛ داده‌های نمونه محلی و تمام پیاده‌سازی آموزشی داخل خود فایل‌اند.
 
 ## وضعیت منابع
 تکمیلی؛ رابطه مفهومی با composition فصل ۱ کتاب، نه پوشش مستقیم تمام OOP.
 [جزئیات منابع](references.md). محتوای پیش‌نویس؛ بررسی مدرس و بازبینی نهایی باقی است.
+
+
+## مثال: ابتدا تابع، سپس abstraction در صورت نیاز
+
+```python
+def summarize_orders(rows):
+    totals = {}
+    for row in rows:
+        item = row["item"]
+        totals[item] = totals.get(item, 0) + row["quantity"]
+    return totals
+```
+
+اگر فقط یک فایل داریم، یک تابع خواندن و یک تابع پردازش کافی است. وقتی منبع داده تغییرپذیر است، می‌توان reader را به سرویس داد. کلاس OrderService در نوت‌بوک دقیقاً برای نمایش این نیاز است، نه الگوی اجباری هر پروژه.
+
+```python
+class OrderService:
+    def __init__(self, reader):
+        self.reader = reader
+    def summary(self):
+        return summarize_orders(self.reader())
+
+reader = lambda: [{"item": "book", "quantity": 2}]
+print(OrderService(reader).summary())
+```
+
+خروجی book=2 است. اگر reader از فایل JSON بخواند، تابع summary تغییر نمی‌کند. اگر reader خطا بدهد، خطا را پنهان نکنید. این مثال composition است؛ inheritance لازم نیست.
+
+## Generator و decorator در عمل
+
+```python
+def numbers():
+    yield 1
+    yield 2
+g = numbers()
+print(next(g))
+print(list(g))
+```
+
+خروجی ۱ و [۲] است؛ generator بعد از مصرف تمام می‌شود. برای پردازش جریان اسناد مفید است. decorator برای افزودن رفتار مشترک استفاده می‌شود؛ در درس ابزارها @tool قرارداد تابع را در SDK ثبت می‌کند. استفاده از decorator جای توضیح منطق تابع نیست.
+
+## مرور و تمرین
+
+اگر یک تابع کوچک فقط یک کار می‌کند، class اضافه لازم نیست. اگر چند منبع داده با قرارداد مشترک دارید، composition می‌تواند تغییر را محدود کند. یک reader خطادار را با FileNotFoundError امتحان کنید؛ چرا بازگرداندن نتیجه موفق غلط است؟ چون خطا باید در مرز I/O قابل تشخیص باشد.

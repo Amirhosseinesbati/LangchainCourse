@@ -32,8 +32,14 @@
     {
       "type": "code",
       "title": "ابزار typed",
-      "code": "@tool(args_schema=StockArgs)\ndef read_stock(sku: str) -> str:\n    ...",
+      "code": "@tool\ndef read_stock(sku: str) -> str:\n    \"\"\"Read the inventory of one SKU.\"\"\"\n    return str(inventory.get(sku, 'not found'))\nprint(read_stock.name, read_stock.args)\nprint(read_stock.invoke({'sku': 'BOOK'}))",
       "body": "تابع دامنه مستقل از adapter می‌ماند."
+    },
+    {
+      "type": "code",
+      "title": "مدل و انتخاب ابزار",
+      "code": "bound = model.bind_tools([get_stock, read_policy])\nanswer = bound.invoke('Read the returns policy.')\nprint(answer.tool_calls)",
+      "body": "یک درخواست واقعی با انتخاب ابزار؛ هیچ پاسخ مدل از پیش نوشته نشده."
     },
     {
       "type": "bullets",
@@ -48,9 +54,9 @@
       "type": "bullets",
       "title": "منابع و جمع‌بندی",
       "items": [
-        "Learning LangChain فصل ۶؛ ارجاع در references.md.",
-        "مثال‌ها تألیفی و داده‌ها مصنوعی‌اند.",
-        "هیچ فراخوانی واقعی AvalAI وجود ندارد."
+        "خروجی واقعی و پاسخ مدل را از هم جدا کنید.",
+        "داده مصنوعی با اجرای ساختگی یکی نیست.",
+        "منابع و تمرین‌ها در جزوه و نوت‌بوک."
       ]
     }
   ]

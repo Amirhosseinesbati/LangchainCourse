@@ -98,8 +98,8 @@
     {
       "type": "code",
       "title": "بررسی محیط توسعه",
-      "code": "python --version\ngit --version\npython -m shared.environment\npython -m unittest discover -s tests -v",
-      "body": "این مرحله بدون کلید API و بدون ارسال درخواست به مدل اجرا می‌شود."
+      "code": "import sys\nimport platform\nprint(sys.version.split()[0])\nprint(platform.system())",
+      "body": "در نوت‌بوک مستقل، نسخه Python و سیستم را بررسی کنید."
     },
     {
       "type": "cards",
@@ -141,6 +141,15 @@
         "مستندات رسمی Python 3.12 و LangChain",
         "راهنمای API و مدل‌های AvalAI",
         "پیوندهای دقیق و وضعیت بررسی در references.md"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "مرور قبل از تمرین",
+      "items": [
+        "پاسخ مدل با شاهد انجام عمل فرق دارد.",
+        "مثال حل‌شده و پاسخ خودآزمایی را در جزوه مرور کنید.",
+        "نوت‌بوک مستقل را از ابتدا اجرا کنید."
       ]
     }
   ]

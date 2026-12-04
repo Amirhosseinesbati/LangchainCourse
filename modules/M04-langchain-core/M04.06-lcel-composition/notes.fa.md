@@ -17,3 +17,18 @@ RunnableBranch شرط‌ها را به‌ترتیب بررسی و اولین م�
 ## منابع
 - https://reference.langchain.com/python/langchain-core/runnables
 - https://reference.langchain.com/python/langchain-core/runnables/base/Runnable
+
+## مثال واقعی: زنجیره مدل در کنار جریان قطعی
+
+سه الگوی local در نوت‌بوک واقعاً روی Runnableهای کتابخانه اجرا می‌شوند. در بخش زنده، همان عملگر | قالب پیام، مدل و parser را ترکیب می‌کند. این آزمایش یک درخواست کوتاه دارد؛ تنها در صورت فعال بودن RUN_LIVE. در جریان قطعی، مدل لازم نیست. در برنامه‌ای که طبقه‌بندی زبان طبیعی می‌خواهد، مدل را اضافه می‌کنیم.
+
+```python
+from langchain_core.prompts import ChatPromptTemplate
+from langchain_core.output_parsers import StrOutputParser
+prompt = ChatPromptTemplate.from_template("Explain {topic} in one sentence.")
+chain = prompt | model | StrOutputParser()
+print(chain.invoke({"topic":"LCEL"}))
+```
+
+## مرور
+Sequence وابستگی ترتیبی، Parallel شاخه مستقل با ورودی مشترک، Branch مسیر شرطی با default است. Parallel لزوماً سرعت بیشتری ندارد؛ شبکه و rate limit مهم‌اند. این درس جای LangGraph ماندگار را نمی‌گیرد.

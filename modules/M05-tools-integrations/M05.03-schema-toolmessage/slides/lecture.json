@@ -3,71 +3,77 @@
   "slides": [
     {
       "type": "title",
-      "title": "Tool Schema و ToolMessage",
-      "tag": "Call ID\n→ Result",
-      "body": "JSON ابزار ارسالی SDK و تطبیق tool_call_id را آزمایش کنید."
+      "title": "قرارداد ابزار و ارتباط نتیجه با درخواست",
+      "body": "schema واقعی ابزار، آرگومان پیشنهادی مدل و ToolMessage متناظر را از ابتدا اجرا کنید.",
+      "tag": "M05.03"
     },
     {
       "type": "flow",
-      "title": "Correlation",
+      "title": "نقشه اجرای مفهوم",
       "items": [
         [
-          "AI",
-          "call-1"
+          "AIMessage",
+          "call id"
+        ],
+        [
+          "Validate",
+          "آرگومان"
         ],
         [
           "Tool",
-          "read_stock"
+          "نتیجه"
         ],
         [
-          "Result",
-          "quantity=3"
-        ],
-        [
-          "Message",
-          "call-1"
+          "ToolMessage",
+          "همان id"
         ]
       ],
-      "body": "شناسه درخواست با شناسه پیام یکی نیست."
+      "body": "schema واقعی ابزار، آرگومان پیشنهادی مدل و ToolMessage متناظر را از ابتدا اجرا کنید."
     },
     {
       "type": "cards",
-      "title": "سطوح اعتبارسنجی",
+      "title": "نکات کلیدی",
       "items": [
         [
-          "JSON",
-          "نحو"
+          "Name",
+          "ابزار مشخص"
         ],
         [
-          "Schema",
-          "شکل"
+          "Arguments",
+          "ورودی معتبر"
         ],
         [
-          "Policy",
-          "مجوز"
+          "Call ID",
+          "ارتباط درخواست"
         ],
         [
-          "Domain",
-          "قید موجودی"
+          "Result",
+          "شاهد اجرا"
         ]
       ]
     },
     {
+      "type": "code",
+      "title": "کد اصلی",
+      "code": "for call in ai.tool_calls:\n    args = StockArgs.model_validate(call['args'])\n    value = read_stock.invoke(args.model_dump())\n    history.append(ToolMessage(\n        content=value, tool_call_id=call['id']))",
+      "body": "قطعه منتخب؛ تنظیم مدل و تعریف ابزارها در نوت‌بوک مستقل."
+    },
+    {
       "type": "bullets",
-      "title": "تمرین و معیار تسلط",
+      "title": "آزمایش",
       "items": [
-        "دو فراخوانی یک ابزار با شناسه متفاوت بسازید؛ چرا ترتیب پاسخ یا نام کافی نیست؟",
-        "نتیجه واقعی ابزار را از پیشنهاد مدل جدا کنید.",
-        "محدودیت آزمایش را گزارش کنید."
+        "فراخوانی دو SKU را مشاهده کنید. اگر فقط یکی خوانده شد، ادعای تکمیل هر دو را نپذیرید؛ test-a و test-b را جابه‌جا و correlation را بررسی کنید.",
+        "حداکثر 2 درخواست واقعی؛ در صورت شکست، خطا را ثبت کنید.",
+        "نتیجه ابزار و پاسخ نهایی را جدا بررسی کنید."
       ]
     },
     {
       "type": "bullets",
-      "title": "منابع و جمع‌بندی",
+      "title": "مرور",
       "items": [
-        "Learning LangChain فصل ۶؛ ارجاع در references.md.",
-        "مثال‌ها تألیفی و داده‌ها مصنوعی‌اند.",
-        "هیچ فراخوانی واقعی AvalAI وجود ندارد."
+        "شناسه هر درخواست مستقل است؛ نام یکسان ابزار کافی نیست.",
+        "فراخوانی مدل مجوز اجرا نیست.",
+        "منابع و جزئیات در جزوه."
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "slides": [
     {
       "type": "title",
-      "title": "Typing و اعتبارسنجی داده",
+      "title": "قرارداد داده؛ از Typing تا Pydantic",
       "label": "CORE",
       "tag": "Type hints\n≠ Validation",
       "body": "قرارداد داده را قبل از فراخوانی مدل یا ابزار بررسی می‌کنیم."
@@ -43,8 +43,8 @@
     {
       "type": "code",
       "title": "Pydantic v2",
-      "code": "class Order(BaseModel):\n    model_config = ConfigDict(strict=True)\n    quantity: int = Field(gt=0)",
-      "body": "حالت strict و قید مثبت بودن، قرارداد این مثال است."
+      "code": "class Order(BaseModel):\n    model_config = ConfigDict(strict=True, extra='forbid')\n    id: int = Field(gt=0)\n    item: str = Field(min_length=1)\n    quantity: int = Field(gt=0)",
+      "body": "قطعه منتخب؛ تست واقعی و setup در نوت‌بوک."
     },
     {
       "type": "cards",
@@ -75,6 +75,15 @@
         "نوع نادرست و صفر را رد کنید.",
         "schema را استخراج کنید.",
         "قید دامنه را از مجوز جدا کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "مرور قبل از تمرین",
+      "items": [
+        "type hint و validation و منطق دامنه مستقل‌اند.",
+        "مثال حل‌شده و پاسخ خودآزمایی را در جزوه مرور کنید.",
+        "نوت‌بوک مستقل را از ابتدا اجرا کنید."
       ]
     }
   ]

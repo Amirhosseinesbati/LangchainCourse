@@ -55,14 +55,20 @@
     {
       "type": "code",
       "title": "یک parallel و router",
-      "code": "parallel_summary().invoke('abc')\nroute_ticket().invoke('پرداخت و ورود')",
-      "body": "خروجی اول dict و مسیر دوم billing است."
+      "code": "parallel = RunnableParallel(\n    length=RunnableLambda(len),\n    upper=RunnableLambda(str.upper),\n)\nprint(parallel.invoke('abc'))\nprint(router.invoke('پرداخت و ورود'))",
+      "body": "پیاده‌سازی مستقیم SDK؛ router در نوت‌بوک تعریف می‌شود."
     },
     {
       "type": "formula",
       "title": "تخمین زمان در parallel",
       "equation": "T_parallel ≈ max(T_A, T_B) + overhead",
       "body": "تقریب آموزشی؛ هزینه و محدودیت واقعی باید اندازه‌گیری شوند."
+    },
+    {
+      "type": "code",
+      "title": "زنجیره با مدل واقعی",
+      "code": "live_chain = prompt | model | StrOutputParser()\nprint(live_chain.invoke({'topic':'LCEL'}))",
+      "body": "اجرای واقعی فقط پس از فعال‌سازی آگاهانه؛ نتیجه هنوز تأیید نشده."
     },
     {
       "type": "bullets",

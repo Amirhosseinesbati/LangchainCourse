@@ -1,23 +1,123 @@
-# M03.01 — ارتباط مستقیم با API مدل‌ها
+# ارتباط مستقیم با مدل؛ دو مسیر API
 
-هدف: ساخت درخواست محدود و تشخیص تفاوت Chat Completions و Responses بدون افشای کلید.
+درخواست واقعی متن را با SDK مستقیم بسازید و تفاوت قرارداد Chat Completions و Responses را ببینید.
 
-## مسئله: مدل را قبل از Framework بشناسیم
-یک SDK فقط قرارداد HTTP را به اشیای Python تبدیل می‌کند. API مدل از ورودی به خروجی احتمالی می‌رسد؛ وضعیت سفارش یا حقیقت بیرونی را تضمین نمی‌کند. اگر پاسخ HTTP موفق باشد ولی خروجی ناقص یا غیرقابل parse باشد، کاربرد ما هنوز شکست خورده است. سه لایه را جدا نگه دارید: transport، قرارداد پاسخ و منطق محصول.
+## چرا قبل از Framework با API کار می‌کنیم؟
+کتابخانه سطح بالاتر قراردادی را پنهان می‌کند که برای اشکال‌زدایی باید بشناسیم. درخواست از برنامه به SDK، سپس سرویس مقصد و مدل می‌رود. پاسخ می‌تواند متن، tool call یا وضعیت ناقص باشد. موفقیت اتصال تنها یکی از معیارهاست.
 
-## دو مسیر API
-Chat Completions ورودی messages و خروجی choices[0].message.content دارد؛ پایان طبیعی متن، truncation و tool calls را با finish_reason تشخیص دهید. Responses ورودی input و instructions دارد، خروجی typed items و برای متن ساده output_text؛ وضعیت نهایی و incomplete_details را بررسی کنید. AvalAI در مستندات فعلی Responses را برای جریان‌های جدیدِ سازگار توصیه می‌کند؛ Chat Completions برای اتصال‌های موجود و مثال مقدماتی مناسب است. هیچ‌یک به معنی پشتیبانی همه مدل‌ها از همه پارامترها نیست.
+## دو شکل درخواست
+| ویژگی | Chat Completions | Responses |
+|---|---|---|
+| ورودی | messages | input و instructions |
+| خروجی متن | choices[0].message.content | output_text |
+| وضعیت | finish_reason | status و incomplete_details |
+| سقف خروجی | max_completion_tokens | max_output_tokens |
 
-## امنیت و هزینه
-base_url در allowlist رسمی، کلید در محیط خصوصی، timeout=30، max_retries=0، سقف خروجی 120 و prompt کوتاه. از چاپ header و exception خام پرهیز کنید. قطع اتصال لزوماً به معنی عدم مصرف اعتبار نیست. کد تست زنده فقط یک درخواست ثابت و بدون داده خصوصی دارد. در notebook حالت زنده دو opt-in دارد. در اسکریپت مستقل، ورودی مخفی getpass و تأیید YES. این اسکریپت عمداً proxy محیطی و redirect را غیرفعال می‌کند؛ در شبکه نیازمند proxy ممکن است اجرا نشود.
+راهنمای فعلی ارائه‌دهنده، Responses را برای جریان‌های جدیدِ سازگار توصیه می‌کند. مسیر Chat برای فهم نقش پیام‌ها و سازگاری درس‌های بعد حفظ شده است؛ این توصیه به معنی پشتیبانی همه مدل‌ها از هر دو مسیر نیست.
 
-## خطاها
-401: اعتبارسنجی credential؛ 403: دسترسی؛ 429: محدودیت یا اعتبار؛ 5xx: خطای سرویس. این دسته‌بندی عمومی است و باید خطای واقعی AvalAI به‌صورت امن بررسی شود. 200 با finish_reason=length نتیجه کامل نیست. retry را از سیاست هزینه و idempotency جدا نکنید.
+## اجرای واقعی و خطا
+هر دو درخواست در نوت‌بوک وجود دارند. قبل از اجرا کلید خصوصی و شناسه مدل سازگار را تنظیم کنید. 401/403 به دسترسی، 429 به محدودیت یا اعتبار و timeout به شبکه یا زمان انتظار مربوط می‌شود؛ علت دقیق را از وضعیت حساب و پیام امن خطا بررسی کنید. HTTP 200 با پاسخ ناقص معادل نتیجه قابل استفاده نیست. هیچ پاسخ ساختگی را به جای خروجی زنده گزارش نکنید.
 
-## تمرین
-ابتدا fake transport را با همان شکل پاسخ اجرا کنید و یک پاسخ ناقص تزریق کنید. سپس فقط پس از نصب SDK و تعیین قابلیت مدل در حساب، smoke test را محلی اجرا کنید. هیچ خروجی واقعی در این نسخه اندازه‌گیری نشده است.
+## تمرین و مرور
+همان سؤال را در دو مسیر اجرا کنید. در صورت دسترسی، متن، وضعیت پایان و usage را مقایسه کنید. تفاوت شکل داده الزاماً تفاوت کیفیت نیست. اگر یک مسیر رد شد، آن را به عنوان محدودیت سازگاری ثبت کنید. چرا سقف توکن معادل سقف هزینه نیست؟ چون ورودی، تعرفه، عملیات اضافی و تلاش‌های مجدد هم ممکن است هزینه داشته باشند.
 
-## منابع
-- https://docs.avalai.org/en/libraries
-- https://docs.avalai.org/en/api-reference/introduction
-- https://docs.avalai.org/en/guides/deployment-checklist
+## راه‌اندازی آزمایش مستقل
+
+در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی و RUN_LIVE=True فقط برای اجرای آگاهانه. حداکثر 2 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
+
+```python
+import os
+RUN_LIVE = False  # Enable only for a paid lab
+MODEL = "gpt-4.1-mini"  # Check availability in your account.
+if RUN_LIVE:
+    from dotenv import load_dotenv
+    from openai import OpenAI
+    load_dotenv(".env", override=False)
+    MODEL = os.getenv("AVALAI_MODEL", MODEL)
+    client = OpenAI(
+        api_key=os.environ["AVALAI_API_KEY"],
+        base_url="https://api.avalai.ir/v1",
+        timeout=30, max_retries=0,
+    )
+else:
+    print("LIVE NOT RUN — no model response generated.")
+```
+
+## پیاده‌سازی نمونه
+
+### پیام و مقصد
+
+یک سؤال کوتاه و عمومی به مدل می‌دهیم. model شناسه مدل است، messages تاریخچه پیام و کلید فقط برای دسترسی است.
+
+```python
+messages = [
+    {"role": "system", "content": "Answer in one concise sentence."},
+    {"role": "user", "content": "What is retrieval-augmented generation?"},
+]
+print(messages)
+```
+
+### Chat Completions — درخواست واقعی
+
+در صورت فعال‌سازی، دقیقاً یک درخواست به مقصد تنظیم‌شده ارسال می‌شود. finish_reason طول یا tool call را از تکمیل متن جدا می‌کند.
+
+```python
+if RUN_LIVE:
+    try:
+        chat = client.chat.completions.create(
+            model=MODEL, messages=messages, max_completion_tokens=120
+        )
+        choice = chat.choices[0]
+        print("Finish:", choice.finish_reason)
+        if choice.finish_reason == "stop" and choice.message.content:
+            print(choice.message.content)
+            print("Usage:", chat.usage)
+        else:
+            print("No complete text answer")
+    except Exception as exc:
+        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
+else:
+    print("LIVE NOT RUN — no measured result.")
+```
+
+### Responses — همان سؤال، قرارداد متفاوت
+
+این مسیر برای کاربرد جدید در صورت پشتیبانی مدل توصیه شده است؛ سازگاری را جدا بررسی کنید. دستور در instructions و ورودی در input قرار دارد.
+
+```python
+if RUN_LIVE:
+    try:
+        result = client.responses.create(
+            model=MODEL,
+            instructions=messages[0]["content"],
+            input=messages[1]["content"],
+            max_output_tokens=120,
+        )
+        print("Status:", result.status)
+        if result.status == "completed" and result.output_text:
+            print(result.output_text)
+            print("Usage:", result.usage)
+        else:
+            print("No completed text:", result.incomplete_details)
+    except Exception as exc:
+        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
+else:
+    print("LIVE NOT RUN — no measured result.")
+```
+
+### بررسی قرارداد بدون شبکه
+
+نمونه کوچک زیر فقط رفتار برنامه در برابر پایان ناقص را می‌آزماید؛ پاسخ مدل نیست.
+
+```python
+def complete_text(finish_reason, content):
+    return content if finish_reason == "stop" and content else None
+assert complete_text("length", "partial") is None
+assert complete_text("stop", "example") == "example"
+```
+
+## خودآزمایی
+
+تفاوت ساخت شیء client، ارسال درخواست و دریافت پاسخ کامل را توضیح دهید. یکی از دو سؤال را با فارسی جایگزین کنید؛ تعداد درخواست را افزایش ندهید.
+
+**معیار پاسخ:** client صرفاً رابط است؛ create درخواست می‌فرستد؛ وضعیت پایان و محتوا تعیین می‌کنند پاسخ کامل و قابل استفاده است یا خیر.

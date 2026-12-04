@@ -3,77 +3,77 @@
   "slides": [
     {
       "type": "title",
-      "title": "Prompts، Parsers و Structured Output",
-      "tag": "Prompt\n→ Model\n→ Parse",
-      "body": "یک pipeline قالب پیام تا JSON معتبر بسازید و parser محلی را از constrained decoding جدا کنید."
+      "title": "قالب پرامپت و خروجی قابل استفاده",
+      "body": "ChatPromptTemplate، parser و structured output واقعی را روی مدل سازگار مقایسه کنید.",
+      "tag": "M04.04"
     },
     {
       "type": "flow",
-      "title": "نوع داده در pipeline",
+      "title": "جریان مفهوم",
       "items": [
         [
           "dict",
-          "ticket"
+          "داده"
         ],
         [
           "PromptValue",
-          "پیام‌ها"
+          "قالب"
         ],
         [
           "AIMessage",
-          "پاسخ"
+          "مدل"
         ],
         [
-          "dict",
-          "داده معتبر"
+          "Parsed",
+          "خروجی"
         ]
       ],
-      "body": "قالب و parser دو مرز مستقل هستند."
+      "body": "ChatPromptTemplate، parser و structured output واقعی را روی مدل سازگار مقایسه کنید."
     },
     {
       "type": "cards",
-      "title": "خروجی ساختاریافته",
+      "title": "نکات کلیدی",
       "items": [
         [
           "Template",
-          "ساخت ورودی"
+          "پیام‌ها"
         ],
         [
           "Parser",
-          "تفسیر خروجی"
+          "بعد از تولید"
         ],
         [
           "Schema",
           "قید ساختار"
         ],
         [
-          "Domain",
-          "قواعد واقعی"
+          "Meaning",
+          "معیار وظیفه"
         ]
       ]
     },
     {
       "type": "code",
-      "title": "ترکیب قالب و parser",
-      "code": "chain = ticket_chain()\nresult = chain.invoke({'ticket':'خطای ورود'})",
-      "body": "مدل از پیش نوشته شده و parser واقعی است."
+      "title": "پیاده‌سازی اصلی",
+      "code": "structured = model.with_structured_output(\n    Ticket, method='json_schema',\n    strict=True, include_raw=True,\n)\nresult = (structured_prompt | structured).invoke(\n    {'ticket': 'خطای ورود'}\n)",
+      "body": "قطعه منتخب؛ تنظیم مدل و تعریف اجزا در نوت‌بوک مستقل."
     },
     {
       "type": "bullets",
-      "title": "تمرین و معیار تسلط",
+      "title": "آزمایش",
       "items": [
-        "یک خروجی با urgent رشته و یک category نامعتبر بسازید. فرق schema-valid و semantically correct را توضیح دهید.",
-        "خروجی را با تست مستقل بررسی کنید.",
-        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+        "تیکت پرداخت را جایگزین کنید و خروجی parsed و parsing_error و صحت معنایی را جدا بررسی کنید.",
+        "خروجی واقعی و خطا را جدا ثبت کنید.",
+        "هیچ پاسخ از پیش نوشته جای اجرای مدل نیست."
       ]
     },
     {
       "type": "bullets",
-      "title": "منابع و جمع‌بندی",
+      "title": "مرور",
       "items": [
-        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
-        "مستندات رسمی LangChain و AvalAI.",
-        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+        "اگر parsed وجود دارد، تنها ساختار تأیید شده است؛ برچسب و فوریت با مرجع مستقل سنجیده می‌شوند.",
+        "پیچیدگی را فقط در صورت نیاز اضافه کنید.",
+        "منابع و جزئیات در جزوه."
       ]
     }
   ]

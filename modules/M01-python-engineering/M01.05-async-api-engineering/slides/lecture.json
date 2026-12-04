@@ -3,10 +3,10 @@
   "slides": [
     {
       "type": "title",
-      "title": "Asyncio و مهندسی API",
+      "title": "HTTP و همزمانی؛ از درخواست تا پاسخ",
       "label": "CORE",
       "tag": "Request\n→ Await\n→ Response",
-      "body": "کنترل زمان، هزینه و همزمانی در مرز خارجی سیستم."
+      "body": "درخواست واقعی محلی، انتظار همزمان، timeout و retry کنترل‌شده را اجرا کنید."
     },
     {
       "type": "cards",
@@ -43,8 +43,8 @@
     {
       "type": "code",
       "title": "محدودکردن انتظار",
-      "code": "async with asyncio.timeout(1.0):\n    result = await read()\n\n# Retry only with a bounded policy",
-      "body": "timeout به معنی انجام‌نشدن عملیات خارجی نیست."
+      "code": "async def read_item(i):\n    await asyncio.sleep(0.01)\n    return i * 2\nresults = await asyncio.gather(\n    read_item(1), read_item(2))\nprint(results)",
+      "body": "انتظار کنترل‌شده برای فهم concurrency؛ آزمایش HTTP واقعی جداست."
     },
     {
       "type": "cards",
@@ -75,6 +75,15 @@
         "خطای موقت و دائمی شبیه‌سازی کنید.",
         "تعداد تلاش‌ها را اندازه بگیرید.",
         "برای عملیات نوشتنی سیاست جدا تعریف کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "مرور قبل از تمرین",
+      "items": [
+        "همزمانی، timeout و retry مسائل متفاوتی هستند.",
+        "مثال حل‌شده و پاسخ خودآزمایی را در جزوه مرور کنید.",
+        "نوت‌بوک مستقل را از ابتدا اجرا کنید."
       ]
     }
   ]

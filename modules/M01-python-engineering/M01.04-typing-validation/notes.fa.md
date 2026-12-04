@@ -21,8 +21,51 @@ schema قراردادی قابل تبادل برای شکل و محدودیت د
 یک نمونه مبتنی بر کتابخانه استاندارد در normalize_order و نمونه Pydantic v2 در نوت‌بوک وجود دارد. نمونه Pydantic در صورت نصب وابستگی اجرا می‌شود؛ حالت بدون وابستگی صریحاً فقط مثال استاندارد را اجرا می‌کند. برای مسیر نهایی، نسخه و dependency lock باید اعتبارسنجی شوند.
 
 ## آزمایش عملی
-نوت‌بوک همراه و فایل shared/m01_labs.py (در درس‌های مرتبط). داده‌ها ساختگی‌اند و به مدل یا شبکه ارسال نمی‌شوند.
+نوت‌بوک مستقل همراه؛ داده‌های نمونه محلی و تمام پیاده‌سازی آموزشی داخل خود فایل‌اند.
 
 ## وضعیت منابع
 فصل ۱ ص ۱۳–۱۶ و فصل ۸ ص ۱۷۳–۱۷۶ به‌عنوان محل مطالعه بعدی؛ این واحد Python/Pydantic تکمیلی است و متن آن بخش‌ها در این پاس کامل خوانده نشده.
 [جزئیات منابع](references.md). محتوای پیش‌نویس؛ بررسی مدرس و بازبینی نهایی باقی است.
+
+
+## مثال سه سطح اعتبار
+
+```python
+def double(n: int) -> int:
+    return n * 2
+
+print(double(3))
+print(double("3"))
+```
+
+خروجی ۶ و رشته 33 است؛ type hint به تنهایی runtime validator نیست. dataclass نیز بدون قید اضافه ممکن است داده غلط را بپذیرد.
+
+```python
+from pydantic import BaseModel, ConfigDict, Field
+
+class Order(BaseModel):
+    model_config = ConfigDict(strict=True, extra="forbid")
+    id: int = Field(gt=0)
+    item: str = Field(min_length=1)
+    quantity: int = Field(gt=0)
+
+order = Order.model_validate(
+    {"id": 1, "item": "book", "quantity": 3}
+)
+print(order.model_dump())
+print(Order.model_json_schema())
+```
+
+Pydantic نوع و قید را بررسی می‌کند؛ schema برای رابط خارجی مفید است. در محیط این درس Pydantic v2 لازم است.
+
+| داده | نتیجه |
+|---|---|
+| quantity=3 | پذیرفته |
+| quantity="3" | رد در strict |
+| quantity=True | رد |
+| quantity=0 | رد |
+| quantity=5, stock=2 | schema معتبر، منطق دامنه نامعتبر |
+
+## مرور و خودآزمایی
+
+قید موجودی در پایگاه داده باید جداگانه بررسی شود. چرا JSON معتبر کافی نیست؟ زیرا نحو فقط ساختار عمومی را تضمین می‌کند. چرا type hint مهم است؟ برای خوانایی و ابزارهای بررسی نوع؛ نه احراز مجوز. برای مدل با field اضافی admin=True انتظار رد در extra=forbid داریم.

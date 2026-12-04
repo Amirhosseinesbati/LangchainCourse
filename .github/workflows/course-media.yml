@@ -7,7 +7,7 @@ on:
       - 'modules/M03-prompt-engineering/**'
       - 'modules/M04-langchain-core/**'
       - 'modules/M05-tools-integrations/**'
-      - 'environments/m04/**'
+      - 'environments/**'
       - 'scripts/build_slides.py'
       - 'scripts/build_module_media.py'
       - 'scripts/validate_notebooks.py'
@@ -46,12 +46,18 @@ jobs:
           done
           fc-cache -f
           fc-match -f '%{family}\n' Vazirmatn | grep -i Vazirmatn
+      - name: Install foundation environment
+        if: matrix.module == 'M01' || matrix.module == 'M02'
+        run: python -m pip install -r environments/${{ matrix.module == 'M01' && 'm01' || 'm02' }}/requirements.in
       - name: Install M04 SDK environment
-        if: matrix.module == 'M04' || matrix.module == 'M05'
+        if: matrix.module == 'M03' || matrix.module == 'M04' || matrix.module == 'M05'
         run: |
           python -m pip install -r environments/m04/requirements.in
           python -m pip check
-          python -m pip freeze > m04-resolved-versions.txt
+      - name: Capture resolved dependencies
+        run: |
+          python -m pip check
+          python -m pip freeze > resolved-versions.txt
       - name: Execute standalone notebooks in isolated kernel (offline)
         run: python scripts/validate_notebooks.py --module ${{ matrix.module }} --kernel course-check
       - name: Build editable slides and PDFs

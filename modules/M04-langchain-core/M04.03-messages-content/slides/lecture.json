@@ -3,77 +3,77 @@
   "slides": [
     {
       "type": "title",
-      "title": "Messages و Content Blocks",
-      "tag": "Role\n→ Content\n→ Context",
-      "body": "پیام‌های چندنقشی و content block را بسازید و tool_call_id را با نتیجه ابزار تطبیق دهید."
-    },
-    {
-      "type": "cards",
-      "title": "ساختار پیام",
-      "items": [
-        [
-          "Role",
-          "نقش"
-        ],
-        [
-          "Content",
-          "رشته یا block"
-        ],
-        [
-          "Metadata",
-          "مصرف و اطلاعات"
-        ],
-        [
-          "ID",
-          "همبستگی"
-        ]
-      ]
+      "title": "پیام‌ها و ورودی چندوجهی",
+      "body": "نقش‌ها، content blocks، تاریخچه و یک آزمایش واقعی فهم تصویر را اجرا کنید.",
+      "tag": "M04.03"
     },
     {
       "type": "flow",
-      "title": "همبستگی ابزار",
+      "title": "جریان مفهوم",
       "items": [
         [
-          "AI",
-          "call-1"
+          "System",
+          "دستور"
         ],
         [
-          "Tool",
-          "read_stock"
+          "Human",
+          "سؤال و تصویر"
         ],
         [
-          "Result",
-          "۳"
+          "Model",
+          "پاسخ"
         ],
         [
-          "Message",
-          "tool_call_id=call-1"
+          "History",
+          "افزودن پیام"
         ]
       ],
-      "body": "نتیجه ابزار داده است، نه دستور مورد اعتماد."
+      "body": "نقش‌ها، content blocks، تاریخچه و یک آزمایش واقعی فهم تصویر را اجرا کنید."
+    },
+    {
+      "type": "cards",
+      "title": "نکات کلیدی",
+      "items": [
+        [
+          "content",
+          "متن یا block"
+        ],
+        [
+          "usage",
+          "ممکن است ناموجود"
+        ],
+        [
+          "message.id",
+          "شناسه پیام"
+        ],
+        [
+          "tool_call_id",
+          "شناسه فراخوانی"
+        ]
+      ]
     },
     {
       "type": "code",
-      "title": "بررسی قرارداد",
-      "code": "assert history[-2].tool_calls[0]['id'] == history[-1].tool_call_id",
-      "body": "شناسه را با id پیام اشتباه نگیرید."
+      "title": "پیاده‌سازی اصلی",
+      "code": "messages = [system, human]\nanswer = model.invoke(messages)\nmessages += [answer, HumanMessage(\n    content='Give one practical example.'\n)]\nfollowup = model.invoke(messages)",
+      "body": "قطعه منتخب؛ تنظیم مدل و تعریف اجزا در نوت‌بوک مستقل."
     },
     {
       "type": "bullets",
-      "title": "تمرین و معیار تسلط",
+      "title": "آزمایش",
       "items": [
-        "دو درخواست ابزار با id متفاوت رسم کنید و نتیجه‌ها را به درخواست متناظر متصل کنید. تفاوت content و content_blocks چیست؟",
-        "خروجی را با تست مستقل بررسی کنید.",
-        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+        "ارتفاع دو میله را در تصویر عوض کنید و پیش از فراخوانی مرجع را تعیین کنید؛ نتیجه واقعی را بررسی کنید.",
+        "خروجی واقعی و خطا را جدا ثبت کنید.",
+        "هیچ پاسخ از پیش نوشته جای اجرای مدل نیست."
       ]
     },
     {
       "type": "bullets",
-      "title": "منابع و جمع‌بندی",
+      "title": "مرور",
       "items": [
-        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
-        "مستندات رسمی LangChain و AvalAI.",
-        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+        "مرجع مستقل از مدل باید از مختصات رسم به دست آید. پاسخ مدل ممکن است غلط باشد.",
+        "پیچیدگی را فقط در صورت نیاز اضافه کنید.",
+        "منابع و جزئیات در جزوه."
       ]
     }
   ]

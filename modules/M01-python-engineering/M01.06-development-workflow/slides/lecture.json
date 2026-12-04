@@ -3,7 +3,7 @@
   "slides": [
     {
       "type": "title",
-      "title": "گردش‌کار توسعه حرفه‌ای",
+      "title": "تغییر قابل اعتماد؛ Git، تست و محیط",
       "label": "CORE",
       "tag": "Change\n→ Test\n→ Review",
       "body": "کد دوره باید از محیط تمیز قابل بازتولید باشد."
@@ -33,8 +33,8 @@
     {
       "type": "code",
       "title": "بررسی تغییر و تست",
-      "code": "git status\ngit diff\npython -m unittest discover -s tests -v\nuv lock --check",
-      "body": "تغییر و تست را پیش از commit بررسی کنید."
+      "code": "git status\ngit diff\npython -m pytest -q\n# A lockfile records resolved dependencies.",
+      "body": "قطعه منتخب؛ تست واقعی و setup در نوت‌بوک."
     },
     {
       "type": "cards",
@@ -75,6 +75,15 @@
         "تست ورودی نامعتبر اضافه کنید.",
         "تغییر را روی branch مرور کنید.",
         "خروجی تست را ثبت کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "مرور قبل از تمرین",
+      "items": [
+        "ابتدا شکست قابل بازتولید، سپس اصلاح و تست.",
+        "مثال حل‌شده و پاسخ خودآزمایی را در جزوه مرور کنید.",
+        "نوت‌بوک مستقل را از ابتدا اجرا کنید."
       ]
     }
   ]

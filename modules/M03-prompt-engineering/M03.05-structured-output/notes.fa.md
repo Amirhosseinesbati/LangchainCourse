@@ -1,20 +1,130 @@
-# M03.05 — Structured Output و Constrained Generation
+# از متن آزاد تا خروجی ساختاریافته
 
-هدف: تفاوت JSON معتبر، schema و قید تجاری را با آزمون‌های رد ورودی نشان دهید.
+خروجی آزاد و schema-constrained را با درخواست واقعی مقایسه و قرارداد را محلی اعتبارسنجی کنید.
 
 ## چهار سطح اطمینان
-متن آزاد، JSON نحوی، schema و قید دامنه چهار سطح متفاوت‌اند. JSON mode معمولاً شیء JSON معتبر هدف می‌گیرد ولی enum یا required را تضمین نمی‌کند. Structured Outputs با schema در مدل/route سازگار ساختار را محدود می‌کند؛ پاسخ ردشده، ناقص یا محدودیت schema ممکن است همچنان رخ دهد. schema-valid بودن مساوی صحت معنایی نیست.
+متن آزاد ممکن است شامل Markdown باشد. JSON mode شکل JSON را هدف می‌گیرد. Structured Outputs در مدل و مسیر سازگار پاسخ را با schema محدود می‌کند. منطق دامنه و صحت معنایی هنوز بر عهده برنامه است. refusal، پایان ناقص و schema پشتیبانی‌نشده را موفقیت ندانید.
 
-## قرارداد مثال
-category یکی از billing، technical، other و urgent دقیقاً Boolean است. هر دو required و فیلد اضافی ممنوع. parser آموزشی duplicate key را رد می‌کند تا ابهام خواننده ایجاد نشود؛ اندازه ورودی نیز محدود است. رشته "false" نباید با bool("false") تبدیل شود؛ نتیجه آن True است. policy تجاری تعیین فوریت هنوز مستقل است.
+## مثال تیکت
+category یکی از billing، technical، other و urgent دقیقاً Boolean است. هر دو لازم و فیلد اضافی ممنوع است. رشته "false" با مقدار Boolean false یکسان نیست؛ bool("false") در Python True می‌شود. به همین علت strict validation اهمیت دارد.
 
-## مسیر AvalAI
-در Responses از text.format و در Chat Completions از response_format برای مدل سازگار استفاده می‌شود. در strict schema زیرمجموعه پشتیبانی‌شده و refusal/incomplete را بررسی کنید. validation محلی را حتی با constrained decoding حفظ کنید؛ از retry نامحدود پرهیز کنید. Tool calling درخواست عمل است، نه صرفاً قالب پاسخ نهایی.
+| ورودی | نحو JSON | Schema | معنا برای مشکل ورود |
+|---|---|---|---|
+| متن آزاد | خیر | خیر | نامشخص |
+| urgent="false" | بله | خیر | نامعتبر |
+| category=billing | بله | ممکن است بله | نادرست |
+| category=technical, urgent=false | بله | بله | مطابق مرجع مثال |
 
-## سنجش
-نرخ JSON معتبر، schema valid، صحت category و false urgent را جدا اندازه بگیرید. parser قطعی را با malformed، duplicate، extra و نوع اشتباه تست کنید. این درس API واقعی structured output را تأیید نکرده است.
+## اجرای واقعی
+با همان پیام، دو درخواست به مدل ارسال می‌کنیم؛ در درخواست دوم response_format با JSON Schema مشخص می‌شود. در Responses قرارداد متن ساختاریافته text.format است؛ آن را با Chat Completions مخلوط نکنید. هر دو پاسخ با Pydantic محلی بررسی می‌شوند. در این درس strict mode ویژگی route و مدل است؛ موفقیت schema محلی، پشتیبانی سرور را اثبات نمی‌کند.
 
-## منابع
-- https://docs.avalai.org/en/guides/structured-outputs
-- https://docs.avalai.org/en/guides/function-calling
-- https://docs.pydantic.dev/latest/concepts/models/
+## نکته تکمیلی
+parser سخت‌گیر در کاربرد حساس ممکن است duplicate keys، حجم و nesting را جدا محدود کند؛ این موضوع در درس امنیت بررسی می‌شود. JSON Schema جای کنترل مجوز و موجودی واقعی را نمی‌گیرد. Tool Calling قالب درخواست یک عمل است، نه لزوماً خروجی نهایی.
+
+## مرور
+سه معیار جدا ثبت کنید: syntax/schema، correctness دسته، correctness فوریت. هیچ پاسخ ساختگی را برای اثبات constrained generation به کار نبرید.
+
+## راه‌اندازی آزمایش مستقل
+
+در محیط Python 3.12 یا 3.13، SDK openai و python-dotenv را نصب کنید؛ برای M03.05، Pydantic v2 لازم است. نسخه‌های محیط M04 در ریپو ثبت شده‌اند. فایل .env خصوصی و RUN_LIVE=True فقط برای اجرای آگاهانه. حداکثر 2 درخواست در یک اجرای کامل؛ retry خودکار ندارد. وضعیت اجرای واقعی هنوز تأیید نشده.
+
+```python
+import os
+RUN_LIVE = False  # Enable only for a paid lab
+MODEL = "gpt-4.1-mini"  # Check availability in your account.
+if RUN_LIVE:
+    from dotenv import load_dotenv
+    from openai import OpenAI
+    load_dotenv(".env", override=False)
+    MODEL = os.getenv("AVALAI_MODEL", MODEL)
+    client = OpenAI(
+        api_key=os.environ["AVALAI_API_KEY"],
+        base_url="https://api.avalai.ir/v1",
+        timeout=30, max_retries=0,
+    )
+else:
+    print("LIVE NOT RUN — no model response generated.")
+```
+
+## پیاده‌سازی نمونه
+
+### قرارداد Python
+
+Pydantic واقعی نوع، enum و فیلد اضافی را بررسی می‌کند. این بخش بدون مدل اجرا می‌شود.
+
+```python
+from typing import Literal
+from pydantic import BaseModel, ConfigDict, ValidationError
+class Ticket(BaseModel):
+    model_config = ConfigDict(strict=True, extra="forbid")
+    category: Literal["billing", "technical", "other"]
+    urgent: bool
+schema = Ticket.model_json_schema()
+print(schema)
+valid = Ticket.model_validate({"category": "technical", "urgent": False})
+assert valid.urgent is False
+```
+
+### آزمایش خطا
+
+JSON درست الزاماً با schema درست نیست.
+
+```python
+for raw in ['{"category":"other","urgent":"false"}',
+            '{"category":"unknown","urgent":false}',
+            '{"category":"other","urgent":false,"extra":1}']:
+    try:
+        Ticket.model_validate_json(raw)
+    except ValidationError:
+        print("Rejected:", raw)
+    else:
+        raise AssertionError("Invalid data accepted")
+```
+
+### دو درخواست واقعی
+
+مدل و پرسش یکسان هستند؛ فقط response_format تغییر می‌کند. اگر قابلیت schema پشتیبانی نشود، خطای واقعی را ثبت کنید.
+
+```python
+if RUN_LIVE:
+    try:
+        messages = [{"role":"system","content":"Return a JSON object with category (billing, technical, other) and urgent (boolean)."},
+                    {"role":"user","content":"رمز ورود را فراموش کرده‌ام؛ فوری نیست."}]
+        for label, params in [
+            ("unconstrained", {}),
+            ("strict_schema", {"response_format": {"type":"json_schema","json_schema":{
+                "name":"ticket", "strict":True, "schema":schema}}})
+        ]:
+            response = client.chat.completions.create(
+                model=MODEL, messages=messages, max_completion_tokens=120, **params
+            )
+            choice = response.choices[0]
+            if choice.finish_reason != "stop" or not choice.message.content:
+                print(label, "incomplete/refused")
+                continue
+            try:
+                record = Ticket.model_validate_json(choice.message.content)
+                print(label, record.model_dump(), "semantic match:", record.category == "technical" and record.urgent is False)
+            except ValidationError:
+                print(label, "schema validation failed")
+    except Exception as exc:
+        raise RuntimeError(f"Live experiment failed: {type(exc).__name__}") from None
+else:
+    print("LIVE NOT RUN — no measured result.")
+```
+
+### ساختار و معنا
+
+این شیء از نظر schema معتبر اما برای تیکت مشکل ورود غلط است.
+
+```python
+wrong = Ticket.model_validate({"category": "billing", "urgent": False})
+assert wrong.category != "technical"
+print("Valid schema, wrong meaning")
+```
+
+## خودآزمایی
+
+یک تیکت پرداخت فوری را جایگزین سؤال کنید و معیار معنایی آن را پیش از اجرا تعیین کنید.
+
+**معیار پاسخ:** billing و urgent=True در قرارداد آموزشی؛ پاسخ باید هم parse شود و هم با برچسب مرجع سازگار باشد.
