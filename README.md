@@ -33,3 +33,6 @@ python -m unittest discover -s tests -v
 - [فرایند اعتبارسنجی منابع](docs/audit/source-verification-protocol.md) و [وابستگی‌های تکمیلی](docs/audit/dependency-review.md)
 
 این نگاشت نشان‌دهنده مطالعه کامل منابع یا تست سازگاری نیست؛ وضعیت هر منبع در registry ثبت شده است.
+
+## اجرای مدل‌ها با AvalAI
+AvalAI ارائه‌دهنده پیش‌فرض اجرای واقعی مدل‌های دوره است. فایل `.env.example` را به `.env` کپی کنید و کلید اختصاصی خودتان را فقط محلی وارد کنید. حالت پیش‌فرض `AVALAI_LIVE=0` است؛ قالب نوت‌بوک بدون هزینه و بدون کلید اجرا می‌شود. برای اجرای واقعی علاوه بر تنظیم محیط، سلول اختیاری را صریحاً فعال کنید. [راهنمای provider](docs/standards/model-provider.md) · [قالب نوت‌بوک](templates/lesson/notebooks/lab.ipynb) · [استاندارد نوت‌بوک](docs/standards/notebook-standard.md) · [خط تولید محتوا](docs/standards/content-factory.md). نسخه وابستگی‌های SDK هنوز قفل و اعتبارسنجی نشده است.
