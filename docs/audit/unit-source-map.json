@@ -674,6 +674,76 @@
       "title": "Lost in the Middle",
       "status": "candidate",
       "checked_on": null
+    },
+    {
+      "id": "A01",
+      "url": "https://docs.avalai.org/en/api-reference/introduction",
+      "title": "API base URL and authentication",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A02",
+      "url": "https://docs.avalai.org/en/libraries",
+      "title": "Python SDK configuration",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A03",
+      "url": "https://docs.avalai.org/en/guides/deployment-checklist",
+      "title": "Endpoint choice and deployment",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A04",
+      "url": "https://docs.avalai.org/en/news/2025-06-15-expanded-api-access-domains",
+      "title": "Official domains",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A05",
+      "url": "https://docs.avalai.org/en/guides/ai-workflows",
+      "title": "Candidate chat model",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A06",
+      "url": "https://docs.avalai.org/en/api-reference/embeddings",
+      "title": "Embedding models",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A07",
+      "url": "https://docs.avalai.org/en/guides/tools",
+      "title": "Tool availability",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A08",
+      "url": "https://docs.avalai.org/en/guides/function-calling",
+      "title": "Function calling",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A09",
+      "url": "https://docs.avalai.org/en/models/index",
+      "title": "Model capability catalog",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A10",
+      "url": "https://docs.avalai.org/en/rate-limits",
+      "title": "Rate limits",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
     }
   ],
   "units": [
@@ -689,7 +759,10 @@
         "D02",
         "D03",
         "D04",
-        "D30"
+        "D30",
+        "A01",
+        "A02",
+        "A04"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -757,7 +830,8 @@
       },
       "source_ids": [
         "D31",
-        "D56"
+        "D56",
+        "A10"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -930,7 +1004,11 @@
       },
       "source_ids": [
         "D50",
-        "D56"
+        "D56",
+        "A01",
+        "A02",
+        "A03",
+        "A05"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -999,7 +1077,9 @@
       "source_ids": [
         "D19",
         "D32",
-        "D55"
+        "D55",
+        "A08",
+        "A09"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1032,7 +1112,9 @@
       },
       "source_ids": [
         "D08",
-        "D15"
+        "D15",
+        "A09",
+        "A10"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1069,7 +1151,10 @@
       },
       "source_ids": [
         "D08",
-        "D35"
+        "D35",
+        "A01",
+        "A02",
+        "A09"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1156,7 +1241,8 @@
       "source_ids": [
         "D08",
         "D35",
-        "D31"
+        "D31",
+        "A10"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1174,7 +1260,9 @@
       "source_ids": [
         "D09",
         "D17",
-        "P03"
+        "P03",
+        "A07",
+        "A08"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1209,7 +1297,8 @@
       "source_ids": [
         "D09",
         "D18",
-        "D55"
+        "D55",
+        "A08"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1330,7 +1419,8 @@
       },
       "source_ids": [
         "P14",
-        "D39"
+        "D39",
+        "A06"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1366,7 +1456,8 @@
         "D66",
         "D67",
         "D49",
-        "P15"
+        "P15",
+        "A06"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1419,7 +1510,9 @@
       },
       "source_ids": [
         "P02",
-        "D10"
+        "D10",
+        "A06",
+        "A09"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1905,7 +1998,9 @@
       "source_ids": [
         "P03",
         "D10",
-        "D33"
+        "D33",
+        "A07",
+        "A08"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -1973,7 +2068,9 @@
       },
       "source_ids": [
         "D17",
-        "D07"
+        "D07",
+        "A07",
+        "A09"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -2042,7 +2139,8 @@
       "source_ids": [
         "D11",
         "D17",
-        "D09"
+        "D09",
+        "A09"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -2059,7 +2157,9 @@
       },
       "source_ids": [
         "D19",
-        "D07"
+        "D07",
+        "A08",
+        "A09"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -2076,7 +2176,8 @@
       },
       "source_ids": [
         "D11",
-        "D34"
+        "D34",
+        "A10"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -2231,7 +2332,8 @@
       "source_ids": [
         "D03",
         "D17",
-        "D59"
+        "D59",
+        "A09"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -2617,7 +2719,8 @@
       },
       "source_ids": [
         "P23",
-        "D15"
+        "D15",
+        "A09"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -2743,7 +2846,8 @@
       },
       "source_ids": [
         "D04",
-        "D39"
+        "D39",
+        "A10"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -3023,7 +3127,10 @@
       },
       "source_ids": [
         "D16",
-        "D44"
+        "D44",
+        "A03",
+        "A04",
+        "A10"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
@@ -3224,7 +3331,9 @@
       "source_ids": [
         "D13",
         "D17",
-        "D09"
+        "D09",
+        "A07",
+        "A08"
       ],
       "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
       "additional_prerequisites_for_advanced_lab": [],
