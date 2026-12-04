@@ -1,0 +1,1 @@
+- [مستند رسمی پیاده‌سازی](https://docs.langchain.com/oss/python/langchain/multi-agent)؛ مطالعهٔ قرارداد و حد ادعا. بررسی: ۲۰۲۶/۱۲/۰۴.

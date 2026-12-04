@@ -1,0 +1,1 @@
+- [مستند رسمی پیاده‌سازی](https://docs.langchain.com/langsmith/evaluation)؛ مطالعهٔ قرارداد و حد ادعا. بررسی: ۲۰۲۶/۱۲/۰۴.

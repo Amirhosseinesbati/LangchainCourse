@@ -75,15 +75,33 @@ def build():
     return graph.compile()
 
 
+def single_equal_budget(question: str, scopes: list[Scope]) -> Run:
+    """One sequential coordinator with access to the same sources and budget."""
+    state: Run = {"requested": [], "hits": []}
+    for scope in dict.fromkeys(scopes):
+        observed = locate({"question": question, "scope": scope})
+        state["requested"].append(scope)
+        state["hits"] = combine(state["hits"], observed["hits"])
+    return state | summarize(state)
+
+
 def report() -> dict:
     engine = build()
     results = {}
-    for mode in ("single_worker","fan_out"):
+    for mode in ("single_worker","single_equal_budget","fan_out","without_quality","without_cost"):
         rows = []
         for example in CASES:
             scopes = example["scopes"]
-            selected = scopes[:1] if mode == "single_worker" else scopes
-            result = engine.invoke({"question":example["question"],"scopes":selected})
+            if mode == "single_worker":
+                selected = scopes[:1]
+            elif mode.startswith("without_"):
+                selected = [scope for scope in scopes if scope != mode.removeprefix("without_")]
+            else:
+                selected = scopes
+            if mode == "single_equal_budget":
+                result = single_equal_budget(example["question"], selected)
+            else:
+                result = engine.invoke({"question":example["question"],"scopes":selected})
             found = {row["source"] for row in result["hits"]}
             rows.append({"question":example["question"],"exact_sources": found == example["gold"],
                          "sources":sorted(found),"lookups":len(result["requested"]),

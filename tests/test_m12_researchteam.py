@@ -12,6 +12,9 @@ class ResearchTeamTests(unittest.TestCase):
         self.assertEqual([r["exact_sources"] for r in team], [True, True, True])
         self.assertEqual([r["lookups"] for r in single], [1, 1, 1])
         self.assertEqual([r["lookups"] for r in team], [2, 1, 2])
+        self.assertEqual(results["single_equal_budget"], team)
+        self.assertFalse(results["without_quality"][0]["exact_sources"])
+        self.assertFalse(results["without_cost"][1]["exact_sources"])
 
     def test_no_scope_and_repeated_scope(self):
         app = build()

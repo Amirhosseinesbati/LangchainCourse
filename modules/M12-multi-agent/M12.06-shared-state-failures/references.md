@@ -1,0 +1,1 @@
+- [مستند رسمی پیاده‌سازی](https://docs.langchain.com/oss/python/langgraph/graph-api)؛ مطالعهٔ قرارداد و حد ادعا. بررسی: ۲۰۲۶/۱۲/۰۴.
