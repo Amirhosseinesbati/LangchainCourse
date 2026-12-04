@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04",
+  "method": "regex",
+  "data": "30 synthetic authored text invoices; not independent industrial evaluation",
+  "status": "local_execution",
+  "dev": {
+    "records": 6,
+    "rejected": 0,
+    "exact_accuracy": 0.6666666666666666,
+    "tp": 10,
+    "fp": 0,
+    "fn": 6,
+    "field_f1": 0.7692307692307693
+  },
+  "test": {
+    "records": 18,
+    "rejected": 0,
+    "exact_accuracy": 0.6666666666666666,
+    "tp": 31,
+    "fp": 0,
+    "fn": 15,
+    "field_f1": 0.8051948051948052
+  },
+  "model": {
+    "status": "implemented-not-run",
+    "exact_accuracy": null,
+    "field_f1": null,
+    "latency": null,
+    "cost": null
+  }
+}

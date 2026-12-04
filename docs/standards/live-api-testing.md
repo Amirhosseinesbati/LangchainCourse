@@ -1,9 +1,25 @@
-# AvalAI live test procedure — optional, owner-controlled
+# AvalAI live test procedure — instructor only
 
-A temporary credential must be obtained and entered locally, not shared through chat, commits, issues, command-line arguments, or notebook text. Rotate credentials previously disclosed in chat. Use a dedicated test key and set an account-side credit limit if available. No key is required for offline lessons or CI.
+Use a newly issued temporary credential in a private local terminal. Rotate credentials previously disclosed in chat. Do not send keys through chat, Git, issues, command-line arguments, logs or notebooks. Use a dedicated test key and account-side credit limit if available.
 
-For a separate disposable SDK environment, install `openai`, `httpx` and `python-dotenv` from their official distributions; resolve and record exact versions before claiming a verified run. These dependencies are not yet locked for the course. From the repository root run `python scripts/avalai_smoke.py`. The script asks for explicit YES and reads the key via getpass without saving it. It makes one Chat Completions request, with no retry, 30 s timeout and max_completion_tokens=120, to an allowlisted AvalAI HTTPS base URL. A candidate model may be selected using AVALAI_MODEL; check model/route access in the official catalog first. No hosted tools or private data. Environment proxy and redirects are disabled; a network requiring a proxy may block this test. Never bypass TLS verification.
+Install the documented SDK environment: `python -m pip install -r environments/m04/requirements.in`. Record the resolved dependency versions. From the repository root:
 
-The notebook live cell is disabled on Run All; set AVALAI_LIVE=1 in local .env and RUN_LIVE=True only deliberately. Reset the live flag and clear notebook outputs before committing. Do not copy raw error bodies, headers, response content, trace or credential into reports. Report model alias, endpoint, exact SDK version, time and status; usage/cost only if safely captured. A successful smoke test does not verify tool calling, structured outputs, embedding, streaming or other routes.
+```bash
+python -m scripts.live_probe --checks chat
+python -m scripts.live_probe --checks responses schema stream tools vision
+```
 
-At completion: scan tracked files and all reachable Git history for probable secrets, review release artifacts and logs, inspect ignored local files on authorized machines, remove temporary local credentials, and ask owner to revoke the test key. A pattern scan is not proof of absence of all secrets. Do not place an actual key in a search command or scanner pattern. The smoke script has not been run with a real credential in this checkpoint.
+Use a model that supports the chosen capability; set `--model` or AVALAI_MODEL. This tool asks for explicit YES and reads a key via getpass without persistence. It validates the official HTTPS base URL before requesting a key, disables environment proxies/redirects and automatic retries. Do not bypass TLS verification. The six checks together permit up to seven requests, each capped at 120 output tokens (not a monetary limit). Run individually first. The tool prints check, model, endpoint, SDK version, date, elapsed time and status, but never raw responses or exception bodies. The checks test exact OK text, complete Responses status, strict JSON and correct count, completed stream, a forced read-only tool round trip, and the correct answer for a generated bar chart. Forced tool selection is not evidence of autonomous agent quality. A failure can reflect unsupported route, model behavior, access or transport; investigate before changing teaching code. Async/batch, autonomous agents, and every lesson-specific evaluation still require separate live runs.
+
+Student notebooks use direct SDK cells. The learner supplies a private .env locally and reads the cost notice; normal interactive Run All can incur cost. No Python toggle is required. Offline CI omits tagged external-dependent cells, never fabricates model responses. Clear notebook outputs before committing. Do not copy raw error bodies, headers, traces or credentials.
+
+The six probe contracts are implemented and five pure checker tests passed locally. No live API request was made in this checkpoint: DNS resolution failed for api.avalai.ir, api.avalapis.ir and api.avalai.org in the execution environment. This is a local network limitation, not evidence that the provider is down.
+
+Sources reviewed 2026-12-04:
+- https://docs.avalai.org/en/guides/prompt-engineering
+- https://docs.avalai.org/en/guides/structured-outputs
+- https://docs.avalai.org/en/guides/streaming-responses
+- https://docs.avalai.org/en/guides/function-calling
+- https://docs.avalai.org/en/guides/model-selection
+
+At completion: scan tracked files and reachable Git history, review releases/artifacts/logs, inspect ignored local files on authorized machines, remove temporary local credentials and revoke the test key. A pattern scan is not proof of absence of all secrets.
