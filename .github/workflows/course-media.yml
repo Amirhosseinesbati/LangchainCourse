@@ -34,7 +34,7 @@ jobs:
           python-version: '3.13'
       - name: Install media and notebook tools
         run: |
-          python -m pip install python-pptx==1.0.2 nbformat==5.10.4 nbclient==0.10.4 ipykernel==7.2.0 pydantic==2.13.5
+          python -m pip install --require-hashes -r environments/foundation.lock.txt
           python -m ipykernel install --user --name course-check
           sudo apt-get update
           sudo apt-get install -y libreoffice-impress fonts-noto-core fonts-dejavu-core
@@ -46,14 +46,6 @@ jobs:
           done
           fc-cache -f
           fc-match -f '%{family}\n' Vazirmatn | grep -i Vazirmatn
-      - name: Install foundation environment
-        if: matrix.module == 'M01' || matrix.module == 'M02'
-        run: python -m pip install -r environments/${{ matrix.module == 'M01' && 'm01' || 'm02' }}/requirements.in
-      - name: Install M04 SDK environment
-        if: matrix.module == 'M03' || matrix.module == 'M04' || matrix.module == 'M05'
-        run: |
-          python -m pip install -r environments/m04/requirements.in
-          python -m pip check
       - name: Capture resolved dependencies
         run: |
           python -m pip check

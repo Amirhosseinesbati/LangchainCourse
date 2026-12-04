@@ -6,9 +6,28 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+
+@unittest.skipUnless(all(importlib.util.find_spec(m) for m in ("docx", "pptx", "markdown_it")), "Requires the media dependencies")
+class HandoutDirectionTests(unittest.TestCase):
+    def test_reference_urls_keep_their_ltr_paragraph(self):
+        from docx import Document
+        from docx.oxml.ns import qn
+
+        scripts = Path(__file__).resolve().parents[1] / "scripts"
+        with patch.object(sys, "path", [str(scripts), *sys.path]):
+            from build_lesson_deliverables import render_markdown
+
+        doc = Document()
+        render_markdown(doc, "## منابع\n\n- https://docs.python.org/3.12/tutorial/", reference_section=True)
+        heading, url = doc.paragraphs
+        self.assertEqual(heading._p.pPr.find(qn("w:bidi")).get(qn("w:val")), "1")
+        self.assertEqual(url._p.pPr.find(qn("w:bidi")).get(qn("w:val")), "0")
+        self.assertEqual(url.text, "• https://docs.python.org/3.12/tutorial/")
+
 
 @unittest.skipUnless(shutil.which("libreoffice") and shutil.which("pdftotext") and all(importlib.util.find_spec(m) for m in ("docx","pptx","markdown_it")), "Run in the media rendering environment")
 class RightAlignmentTests(unittest.TestCase):

@@ -21,7 +21,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Install teaching environments for code-cell tests
         run: |
-          python -m pip install -r environments/m01/requirements.in -r environments/m02/requirements.in -r environments/m04/requirements.in
+          python -m pip install --require-hashes -r environments/foundation.lock.txt
           python -m pip check
       - run: python -m shared.environment
       - run: python -m unittest discover -s tests -v

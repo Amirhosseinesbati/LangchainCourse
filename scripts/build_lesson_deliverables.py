@@ -45,8 +45,12 @@ def xml(parent, tag, **attrs):
     return node
 
 
+def has_persian(text):
+    return bool(re.search(r"[\u0600-\u06ff]", text))
+
+
 def format_run(run, text, *, size=12, bold=False, italic=False, code=False, color=INK):
-    rtl = bool(re.search(r"[\u0600-\u06ff]", text)) and not code
+    rtl = has_persian(text) and not code
     family = MONO if code else FONT if rtl else LATIN
     run.font.name = family
     run.font.size = Pt(size)
@@ -146,7 +150,7 @@ def render_table(doc, tokens):
         for c, token in enumerate(values):
             cell = table.cell(r, c)
             p = cell.paragraphs[0]
-            style_paragraph(p, rtl=bool(re.search(r"[\u0600-\u06ff]", token.content)))
+            style_paragraph(p, rtl=has_persian(token.content))
             render_inline(p, token, size=10, bold=(r == 0))
             if r == 0:
                 xml(cell._tc.get_or_add_tcPr(), "shd", fill=PALE)
@@ -169,19 +173,23 @@ def render_markdown(doc, source, *, reference_section=False):
             if reference_section:
                 level = max(2, level)
             p = doc.add_paragraph()
-            style_paragraph(p, heading=True)
+            style_paragraph(p, rtl=has_persian(tokens[i+1].content), heading=True)
             render_inline(p, tokens[i+1], size=25 if level == 1 else 17 if level == 2 else 14,
                           bold=True, color=INK if level == 1 else TEAL)
             i += 1
         elif kind == "paragraph_open":
             p = doc.add_paragraph()
-            style_paragraph(p)
+            rtl = has_persian(tokens[i+1].content)
+            style_paragraph(p, rtl=rtl)
             if levels:
                 level = levels[-1]
                 label = str(level["next"]) + ". " if level["ordered"] else "• "
                 level["next"] += 1
                 add_text(p, label, size=12, color=TEAL)
-                p.paragraph_format.right_indent = Mm(4 * len(levels))
+                if rtl:
+                    p.paragraph_format.right_indent = Mm(4 * len(levels))
+                else:
+                    p.paragraph_format.left_indent = Mm(4 * len(levels))
             render_inline(p, tokens[i+1])
             i += 1
         elif kind in ("fence", "code_block"):
