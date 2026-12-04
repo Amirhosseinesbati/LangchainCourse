@@ -1,0 +1,80 @@
+{
+  "id": "M03.05",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Structured Output و Constrained Generation",
+      "tag": "JSON\n→ Schema\n→ Domain",
+      "body": "تفاوت JSON معتبر، schema و قید تجاری را با آزمون‌های رد ورودی نشان دهید."
+    },
+    {
+      "type": "flow",
+      "title": "چهار سطح بررسی",
+      "items": [
+        [
+          "Text",
+          "پاسخ خام"
+        ],
+        [
+          "JSON",
+          "نحو"
+        ],
+        [
+          "Schema",
+          "نوع و شکل"
+        ],
+        [
+          "Domain",
+          "معنا و مجوز"
+        ]
+      ],
+      "body": "قبولی در یک سطح، تضمین قبولی سطح بعدی نیست."
+    },
+    {
+      "type": "code",
+      "title": "نمونه قرارداد",
+      "code": "{'category': 'billing', 'urgent': False}",
+      "body": "رشته 'false' و فیلد اضافی رد می‌شوند."
+    },
+    {
+      "type": "cards",
+      "title": "مسیرهای خروجی ساختاریافته",
+      "items": [
+        [
+          "Responses",
+          "text.format"
+        ],
+        [
+          "Chat",
+          "response_format"
+        ],
+        [
+          "JSON mode",
+          "شکل JSON"
+        ],
+        [
+          "Strict schema",
+          "قیود سازگار"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "schema با enum، required و additionalProperties=false بنویسید. یک پاسخ schema-valid اما معنایی غلط بسازید.",
+        "نتیجه را با محاسبه یا تست مستقل بررسی کنید.",
+        "محدودیت fixture را توضیح دهید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "مستندات رسمی AvalAI و منابع علمی در references.md.",
+        "مثال‌های ساختگی با نتایج واقعی اشتباه نشوند.",
+        "اجرای زنده اختیاری و نیازمند مجوز مصرف است."
+      ]
+    }
+  ]
+}

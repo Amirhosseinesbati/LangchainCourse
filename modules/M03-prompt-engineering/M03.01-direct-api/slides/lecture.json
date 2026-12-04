@@ -1,0 +1,102 @@
+{
+  "id": "M03.01",
+  "slides": [
+    {
+      "type": "title",
+      "title": "ارتباط مستقیم با API مدل‌ها",
+      "tag": "API\n→ Contract\n→ Test",
+      "body": "ساخت درخواست محدود و تشخیص تفاوت Chat Completions و Responses بدون افشای کلید."
+    },
+    {
+      "type": "flow",
+      "title": "از برنامه تا پاسخ",
+      "items": [
+        [
+          "Python",
+          "SDK"
+        ],
+        [
+          "AvalAI",
+          "API gateway"
+        ],
+        [
+          "Model",
+          "Inference"
+        ],
+        [
+          "Validation",
+          "کنترل پاسخ"
+        ]
+      ],
+      "body": "کلید فقط در مرز transport استفاده می‌شود."
+    },
+    {
+      "type": "cards",
+      "title": "دو قرارداد API",
+      "items": [
+        [
+          "Chat",
+          "messages / choices"
+        ],
+        [
+          "Responses",
+          "input / output items"
+        ],
+        [
+          "Usage",
+          "مصرف واقعی"
+        ],
+        [
+          "Finish",
+          "کنترل پایان"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "یک تست آفلاین",
+      "code": "request_text(cfg, 'Reply OK', create=fake_create)",
+      "body": "این خروجی شبیه‌سازی است، نه پاسخ واقعی مدل."
+    },
+    {
+      "type": "cards",
+      "title": "خطا و واکنش",
+      "items": [
+        [
+          "401 / 403",
+          "کلید یا دسترسی"
+        ],
+        [
+          "429",
+          "نرخ یا اعتبار"
+        ],
+        [
+          "5xx",
+          "سرویس"
+        ],
+        [
+          "length",
+          "خروجی ناقص"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "یک پاسخ با finish_reason=length بسازید و نشان دهید چرا موفقیت HTTP کافی نیست. تفاوت input و messages را توضیح دهید.",
+        "نتیجه را با محاسبه یا تست مستقل بررسی کنید.",
+        "محدودیت fixture را توضیح دهید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "مستندات رسمی AvalAI و منابع علمی در references.md.",
+        "مثال‌های ساختگی با نتایج واقعی اشتباه نشوند.",
+        "اجرای زنده اختیاری و نیازمند مجوز مصرف است."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# PromptBench Mini — draft
+
+هدف: یک classifier تیکت فارسی با baseline کلیدواژه، پرامپت zero/few-shot، validation خروجی و آزمایش کنترل‌شده. داده ساختگی؛ جدا کردن demo/dev/holdout. هر رکورد دارای id، text، expected category و rubric فوریت. راه‌اندازی پایه با Python استاندارد؛ shared/m03_prompting.py و tests/test_m03_prompting.py. کار دانشجو: حداقل 12 مثال demo/dev و 12 holdout جدا، ثبت prompt fingerprint، اجرای baseline، گزارش confusion و خطاها. اجرای زنده فقط با مجوز و بودجه مستقل؛ سقف درخواست را پیش از اجرای benchmark تعیین کنید. هیچ benchmark واقعی هنوز اجرا نشده. مدل و route را از AvalAI بررسی کنید. در M16 به ارزیابی دقیق‌تر گسترش می‌یابد.

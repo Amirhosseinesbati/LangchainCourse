@@ -31,3 +31,6 @@ Chat candidate: gpt-4.1-mini (documented text-workflow example). Embedding candi
 - https://docs.avalai.org/en/models/index
 - https://docs.avalai.org/en/rate-limits
 No live requests, billing checks or account-specific capabilities verified in this pass.
+
+## Temporary test credentials
+Use a dedicated local temporary key and limited credit; never commit the credential or save it in notebook outputs, logs, artifacts or PRs. Rotate a key disclosed in chat. See [live API test procedure](live-api-testing.md). Live integration tests are never run in public CI. A final audit must cover reachable Git history, releases/artifacts, local secret files, traces and credential revocation by the owner. No absolute deletion guarantee for external systems.

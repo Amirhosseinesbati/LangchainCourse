@@ -4,6 +4,7 @@ on:
     paths:
       - 'modules/M01-python-engineering/**'
       - 'modules/M02-llm-foundations/**'
+      - 'modules/M03-prompt-engineering/**'
       - 'scripts/build_slides.py'
       - 'scripts/build_module_media.py'
       - 'scripts/validate_notebooks.py'
@@ -17,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        module: [M01, M02]
+        module: [M01, M02, M03]
     runs-on: ubuntu-latest
     env:
       AVALAI_LIVE: '0'
