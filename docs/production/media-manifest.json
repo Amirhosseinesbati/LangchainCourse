@@ -1,0 +1,857 @@
+{
+  "source_commit": "6b519098ddee83c7c0b09bd3772bad3c28b4d002",
+  "status": "draft",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M01.01",
+      "note_pages": 2,
+      "slide_pages": 10,
+      "sources": {
+        "modules/M01-python-engineering/M01.01-introduction/notes.fa.md": "358f7a0ac9cf8567bef6ddf06aa1af28e66808f1680cb13d57347f9222bb5dc2",
+        "modules/M01-python-engineering/M01.01-introduction/references.md": "e7e35c6fad8c11d4baf5fa689ee380e2bf7c0496b15f8f5ca660f8ed5effb3b8",
+        "modules/M01-python-engineering/M01.01-introduction/slides/lecture.json": "a19c56e7fbe454041a391788d2f08d1d95e355cccc6412d09141660d3491c5c3"
+      },
+      "files": {
+        "modules/M01-python-engineering/M01.01-introduction/notes.fa.pdf": {
+          "sha256": "0ec502867b9a4af7fde0d7d65c95015e85a7bb5b829ebe5a6f244c383c0b9499",
+          "bytes": 73776
+        },
+        "modules/M01-python-engineering/M01.01-introduction/slides/lecture.pptx": {
+          "sha256": "9e0cfe1e60d2fced6b0f0cc09a161bcb47ca416fd1a64f465d0a56229fb97f39",
+          "bytes": 46200
+        },
+        "modules/M01-python-engineering/M01.01-introduction/slides/lecture.pdf": {
+          "sha256": "9c101609832356372d04bd1b35e86afd00a8e9c0470d963037312017f533c939",
+          "bytes": 155205
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M01.02",
+      "note_pages": 3,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M01-python-engineering/M01.02-python-fundamentals/notes.fa.md": "7a27b83528b7337961c2118084ebbbaf3bb795ed72840deff551fd5af48ae005",
+        "modules/M01-python-engineering/M01.02-python-fundamentals/references.md": "c52d76a2f4d776ca8e21421d8f2a85fa3b49a8bb42480f98121643be341bc2f6",
+        "modules/M01-python-engineering/M01.02-python-fundamentals/slides/lecture.json": "a87406e86971e1c7605cc15fb705a06ddbdfed46d27de3b5d78cdbc9a6e8680a"
+      },
+      "files": {
+        "modules/M01-python-engineering/M01.02-python-fundamentals/notes.fa.pdf": {
+          "sha256": "e0a4b3dc2f794d1704e864ad495b2d977dd5a7108dd32b901e5f06f62e82297d",
+          "bytes": 80609
+        },
+        "modules/M01-python-engineering/M01.02-python-fundamentals/slides/lecture.pptx": {
+          "sha256": "aab1a6b650ea5c8a285f115a1da743e035a2a7ab323bcce97279d38071950227",
+          "bytes": 37993
+        },
+        "modules/M01-python-engineering/M01.02-python-fundamentals/slides/lecture.pdf": {
+          "sha256": "15a941c4937e44760ef3d9af7813b3ed8f6bc4580a635a7e876f31723ab620dc",
+          "bytes": 114729
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M01.03",
+      "note_pages": 3,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M01-python-engineering/M01.03-advanced-python-design/notes.fa.md": "baa1956d70c9c6ef1a8ed030adbcd61d84c8bcaae0eed6711111c55269e9571a",
+        "modules/M01-python-engineering/M01.03-advanced-python-design/references.md": "8e39a9df05696de601c71de0fa5e7f54cd14232f3704c37cb798b59308c38458",
+        "modules/M01-python-engineering/M01.03-advanced-python-design/slides/lecture.json": "02c6b395aba0644c3d302983be080423dd5b034fcfe23e3683c547b0393e16c6"
+      },
+      "files": {
+        "modules/M01-python-engineering/M01.03-advanced-python-design/notes.fa.pdf": {
+          "sha256": "de1d2cfcd457a69f6eedf67a00004085c4b7cf53fc4add8e913968b2003b34be",
+          "bytes": 83101
+        },
+        "modules/M01-python-engineering/M01.03-advanced-python-design/slides/lecture.pptx": {
+          "sha256": "122845901a804d1bfc255821964aebe26a5bf32be3368410ca2ecf8080edcfe9",
+          "bytes": 38049
+        },
+        "modules/M01-python-engineering/M01.03-advanced-python-design/slides/lecture.pdf": {
+          "sha256": "c2a80d1061e87c43484203bce548b227d32105f618f8fcd01dcf74a6c6e1357b",
+          "bytes": 115543
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M01.04",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M01-python-engineering/M01.04-typing-validation/notes.fa.md": "fac19795ba04fe17afc7c366750ccacd8350289a715576d7b896a37d84055fdc",
+        "modules/M01-python-engineering/M01.04-typing-validation/references.md": "eb6c7f3c015c3595675ed1a846aecb8bc63ce2730ef6440ce8ac00ff67693d54",
+        "modules/M01-python-engineering/M01.04-typing-validation/slides/lecture.json": "58db9fc81ce2217626c8e987197bd74550625fb72c89baf31b8c3a5613ab2ebe"
+      },
+      "files": {
+        "modules/M01-python-engineering/M01.04-typing-validation/notes.fa.pdf": {
+          "sha256": "63f5733cf9120b009fe2dadc72d3795fc0d0e38489473f1b1bbf757c6d7bbefa",
+          "bytes": 83541
+        },
+        "modules/M01-python-engineering/M01.04-typing-validation/slides/lecture.pptx": {
+          "sha256": "da5e0032e740b72f54f8bb853c695e6f9d9743816190e4c89d538dd6971cd9cd",
+          "bytes": 37946
+        },
+        "modules/M01-python-engineering/M01.04-typing-validation/slides/lecture.pdf": {
+          "sha256": "7c9392bf87c8250ab60d5aa2ff9461a74948d39443d7512f76efcbd0982e50c5",
+          "bytes": 115683
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M01.05",
+      "note_pages": 3,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M01-python-engineering/M01.05-async-api-engineering/notes.fa.md": "6db07be4ea3bb8bb327cc6fa6cf10915542d53738cb2a3e876b702187ae16a2d",
+        "modules/M01-python-engineering/M01.05-async-api-engineering/references.md": "10f2e2564d8cca810a8424df9279cfab1853a6e7d1d04be80e6c548722cf1dc9",
+        "modules/M01-python-engineering/M01.05-async-api-engineering/slides/lecture.json": "b9f2ce9661eafd319b44a12ec118a136c9f86c6e2ad39a6dc08f805fe5778777"
+      },
+      "files": {
+        "modules/M01-python-engineering/M01.05-async-api-engineering/notes.fa.pdf": {
+          "sha256": "8a1031999cc016b43c39bd83b1719b3d6cc147e3d14fec41c1a527eaac1155b8",
+          "bytes": 91226
+        },
+        "modules/M01-python-engineering/M01.05-async-api-engineering/slides/lecture.pptx": {
+          "sha256": "2536da0f4eca077ddb07dcdf733471e84f5cf7d9bdaf7feeda0e6263763b64f0",
+          "bytes": 37983
+        },
+        "modules/M01-python-engineering/M01.05-async-api-engineering/slides/lecture.pdf": {
+          "sha256": "b57517f72bd62e95dc43ff64c8b390c24a225bcabe4097ef3015219bc8a7a147",
+          "bytes": 115876
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M01.06",
+      "note_pages": 3,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M01-python-engineering/M01.06-development-workflow/notes.fa.md": "8c3f3bea34e2b7a1b5e419a6abfe22e774bb7fbcc0f7aaec6e8290e17e07e69f",
+        "modules/M01-python-engineering/M01.06-development-workflow/references.md": "5789a495452fedb93128ffd808399b7b9fb06f6730ec700c3727e2cc962991ad",
+        "modules/M01-python-engineering/M01.06-development-workflow/slides/lecture.json": "c8f260899681ff417482f181114cffa0346836976af6a3976de04ed02aa38757"
+      },
+      "files": {
+        "modules/M01-python-engineering/M01.06-development-workflow/notes.fa.pdf": {
+          "sha256": "967ab8bd10548209d08ce7d08d02c6aef9ddff8687bceba3ccb13c6ba4a8facd",
+          "bytes": 87634
+        },
+        "modules/M01-python-engineering/M01.06-development-workflow/slides/lecture.pptx": {
+          "sha256": "3d57fb53bce1a7858ebf5246d78651a34ea1f5f761aa84292d5c09dc0e7529c0",
+          "bytes": 37862
+        },
+        "modules/M01-python-engineering/M01.06-development-workflow/slides/lecture.pdf": {
+          "sha256": "b8923b587b9fd2e31f484f09dc652cbbc3007a8cc595785df2edd0c3df301ce3",
+          "bytes": 113607
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M02.01",
+      "note_pages": 2,
+      "slide_pages": 7,
+      "sources": {
+        "modules/M02-llm-foundations/M02.01-ai-foundations/notes.fa.md": "2c205d45a78723f3b7ffd587194cf1c0422b0c734267aed71c6277444de577b8",
+        "modules/M02-llm-foundations/M02.01-ai-foundations/references.md": "c6025222d6d20786d6ccdc9a7230ace3502cc730cbc952de252d2772ddafc4f4",
+        "modules/M02-llm-foundations/M02.01-ai-foundations/slides/lecture.json": "aeb27565250e50d14dc63c2da0211efc1e8e93fbd1a5419df2c9484351f8d3ac"
+      },
+      "files": {
+        "modules/M02-llm-foundations/M02.01-ai-foundations/notes.fa.pdf": {
+          "sha256": "1ae0fefc9cde0729fe57c96cae012d3a7a2a50434e95e245adc46e7bc2fe69d1",
+          "bytes": 67891
+        },
+        "modules/M02-llm-foundations/M02.01-ai-foundations/slides/lecture.pptx": {
+          "sha256": "e6ba978270034cf874ab1d4036eb2b9021d6353da83656a7ae681db5453a02a5",
+          "bytes": 40363
+        },
+        "modules/M02-llm-foundations/M02.01-ai-foundations/slides/lecture.pdf": {
+          "sha256": "7f1512d7ba96e9fdca0425e1c9636e5479820eba127d92ee4c7100270d512114",
+          "bytes": 119603
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M02.02",
+      "note_pages": 2,
+      "slide_pages": 9,
+      "sources": {
+        "modules/M02-llm-foundations/M02.02-math-foundations/notes.fa.md": "ae037fe35b5427659a4090a03aade8d20d53f8ec655dad0b32dda9f1f9261dae",
+        "modules/M02-llm-foundations/M02.02-math-foundations/references.md": "e5deff122f9edb322ee8c365154cba92d6499585dd64bf464149234ba159443a",
+        "modules/M02-llm-foundations/M02.02-math-foundations/slides/lecture.json": "41db38b5c1dbb962011c043f14e8f2e15b02776a99ad4b191bcbdbf686fdaa20"
+      },
+      "files": {
+        "modules/M02-llm-foundations/M02.02-math-foundations/notes.fa.pdf": {
+          "sha256": "a241bbba5f63cc69cfcbe00dff9b31e3d749581dba5b8774683239371cada1e5",
+          "bytes": 81112
+        },
+        "modules/M02-llm-foundations/M02.02-math-foundations/slides/lecture.pptx": {
+          "sha256": "7382c57b9bf030b6ccff6430a806c935164dfda135f0cc1b593649693636dcd1",
+          "bytes": 43071
+        },
+        "modules/M02-llm-foundations/M02.02-math-foundations/slides/lecture.pdf": {
+          "sha256": "cfaa7d135a659934a018f9da5e1cb358e3996f84a8094e1f67d2b5926ae83a79",
+          "bytes": 144034
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M02.03",
+      "note_pages": 2,
+      "slide_pages": 7,
+      "sources": {
+        "modules/M02-llm-foundations/M02.03-tokenization/notes.fa.md": "76f04e4bda00bde645cf77a629cc03ed911df5e433918242cdf850f3f406621a",
+        "modules/M02-llm-foundations/M02.03-tokenization/references.md": "caf0171c20ebaf310998df214be2253667ba397585efc70f21ba5ca3a2dc7b1a",
+        "modules/M02-llm-foundations/M02.03-tokenization/slides/lecture.json": "4791731de25dc9d6a46ab285f397f51c9cf64ad1e870f27081633e65a993bac7"
+      },
+      "files": {
+        "modules/M02-llm-foundations/M02.03-tokenization/notes.fa.pdf": {
+          "sha256": "3a58e8b5ddfde1b706c67b8b0f26d9cb7d2e3b7f63efed7859fbc52af0ed8836",
+          "bytes": 69892
+        },
+        "modules/M02-llm-foundations/M02.03-tokenization/slides/lecture.pptx": {
+          "sha256": "a46f401c0d852a5cdf59d4eefd538260f0f7f0c58f158c3e847e3e370afb4b80",
+          "bytes": 40139
+        },
+        "modules/M02-llm-foundations/M02.03-tokenization/slides/lecture.pdf": {
+          "sha256": "01c66ff1c197ad78353bbb7676166a9866ec1d9119d750056d479493e2123767",
+          "bytes": 129418
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M02.04",
+      "note_pages": 2,
+      "slide_pages": 7,
+      "sources": {
+        "modules/M02-llm-foundations/M02.04-language-modeling/notes.fa.md": "380b8e0a2f29f17f44d8e4e97130fc0f233089d7059ab5e69b72090571bab859",
+        "modules/M02-llm-foundations/M02.04-language-modeling/references.md": "1fb6b5f95737bb2f78f9009601161d490c2a5179194bb0684c13ec0535767946",
+        "modules/M02-llm-foundations/M02.04-language-modeling/slides/lecture.json": "86c7eb0681fc3d9090ae00252fe92c45192b131b8374159b6a04c55145936a71"
+      },
+      "files": {
+        "modules/M02-llm-foundations/M02.04-language-modeling/notes.fa.pdf": {
+          "sha256": "54997dec88def1bb9931b14e9a1819d93a68d7b4de5fa330e32704e06fca5f25",
+          "bytes": 72211
+        },
+        "modules/M02-llm-foundations/M02.04-language-modeling/slides/lecture.pptx": {
+          "sha256": "60f7c1525e38c2e37f1cf6f638d6b4cb5b6346bbd0cd55d3fa3a441f5d2f5575",
+          "bytes": 39819
+        },
+        "modules/M02-llm-foundations/M02.04-language-modeling/slides/lecture.pdf": {
+          "sha256": "c344058614b0251293a804b1a2aae3905cf5ea97c2eb1217f3b593bfd8c8877a",
+          "bytes": 128132
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M02.05",
+      "note_pages": 2,
+      "slide_pages": 9,
+      "sources": {
+        "modules/M02-llm-foundations/M02.05-transformer-attention/notes.fa.md": "d9f5cf2daafc008dd5dec1b0835e36bb63b748db2e1992c123abef552e03128e",
+        "modules/M02-llm-foundations/M02.05-transformer-attention/references.md": "1d5fbd26d10f412009bed897624896df716054c62b26464e9e9782946e4945ea",
+        "modules/M02-llm-foundations/M02.05-transformer-attention/slides/lecture.json": "b1144490fce158f8f3be0a8bbee9724353ac2dd9179b970ffe26c4d7149ef706"
+      },
+      "files": {
+        "modules/M02-llm-foundations/M02.05-transformer-attention/notes.fa.pdf": {
+          "sha256": "85a0e59ffc6e73cafc71b3b180818c99a8989c28b3e0e2d565c89525c7971cb6",
+          "bytes": 84446
+        },
+        "modules/M02-llm-foundations/M02.05-transformer-attention/slides/lecture.pptx": {
+          "sha256": "1cd7bf9ea5dffbfa0f28d92ff2567c41b030385fdf5027fafba9922fecf3da41",
+          "bytes": 43809
+        },
+        "modules/M02-llm-foundations/M02.05-transformer-attention/slides/lecture.pdf": {
+          "sha256": "80d98195e5fecb615ad5e376914c82ae9e4f085449ccd96f5f05a0398fdef56b",
+          "bytes": 160921
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M02.06",
+      "note_pages": 2,
+      "slide_pages": 8,
+      "sources": {
+        "modules/M02-llm-foundations/M02.06-training-alignment/notes.fa.md": "4bf1d1780c6c22909d676c083596ed8e207bf4a13530f17bb19c747438b8038b",
+        "modules/M02-llm-foundations/M02.06-training-alignment/references.md": "ac42ea69b064c2270f7e63405a8d2bceb7b2929c61fbd512200b5ccbe04bbcfe",
+        "modules/M02-llm-foundations/M02.06-training-alignment/slides/lecture.json": "d3c2823638c2dfbc54487c22828e72fee1c4b71d389e499c0ad8d79b0a11af28"
+      },
+      "files": {
+        "modules/M02-llm-foundations/M02.06-training-alignment/notes.fa.pdf": {
+          "sha256": "713ddba94e4b57911d97fd5ca0a55ae50f1ae9091afd324cc484dc2c6df1c431",
+          "bytes": 78578
+        },
+        "modules/M02-llm-foundations/M02.06-training-alignment/slides/lecture.pptx": {
+          "sha256": "5d17d01ed085d782666d357bed46024eca54d1afc7362bfbb8dbdabc447f85cd",
+          "bytes": 41742
+        },
+        "modules/M02-llm-foundations/M02.06-training-alignment/slides/lecture.pdf": {
+          "sha256": "e15bc0630760a5be6a178bd04a4be6f1d6eb637a362ff755a9b7aee0ebb6e1f1",
+          "bytes": 132001
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M02.07",
+      "note_pages": 2,
+      "slide_pages": 8,
+      "sources": {
+        "modules/M02-llm-foundations/M02.07-inference-sampling/notes.fa.md": "3d63524421d61d96374d81d24fdd473ab25909b7647ad8ae2c85c3571b102833",
+        "modules/M02-llm-foundations/M02.07-inference-sampling/references.md": "4dbe11756faf52c905ad0b0b7564a661c07310a309dcb85b28c8fb6993ba6cec",
+        "modules/M02-llm-foundations/M02.07-inference-sampling/slides/lecture.json": "2da78fe41bce14a19784ca57b1d551f29d3fd44531a2948eae359c8cad945f78"
+      },
+      "files": {
+        "modules/M02-llm-foundations/M02.07-inference-sampling/notes.fa.pdf": {
+          "sha256": "99ecf9eabeba0f4c2eba1db86fb49418330b5cc212651acf3c67296a9b755814",
+          "bytes": 83674
+        },
+        "modules/M02-llm-foundations/M02.07-inference-sampling/slides/lecture.pptx": {
+          "sha256": "0f9bb23381e754e756c4a4f5c018d03cc4985e98cd6440fe37acc3a38371406c",
+          "bytes": 41752
+        },
+        "modules/M02-llm-foundations/M02.07-inference-sampling/slides/lecture.pdf": {
+          "sha256": "2ce250eb69c30b73d3bcdd5aa2d57ccea92105e081b7d24fbe7336c388b2de71",
+          "bytes": 142126
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M02.08",
+      "note_pages": 2,
+      "slide_pages": 8,
+      "sources": {
+        "modules/M02-llm-foundations/M02.08-reasoning-multimodal/notes.fa.md": "f3575ba6ee97de1ab450140aed11942507b76ca78e50011770fb267f39c7b08a",
+        "modules/M02-llm-foundations/M02.08-reasoning-multimodal/references.md": "a9815dcf466cf0ca270810240c3624abfa284aa28669b6c958e153ebed43e174",
+        "modules/M02-llm-foundations/M02.08-reasoning-multimodal/slides/lecture.json": "c74274e73708e06d6a5556cc4bbb848182f467ddec0cb8a7bc1a2854e1708597"
+      },
+      "files": {
+        "modules/M02-llm-foundations/M02.08-reasoning-multimodal/notes.fa.pdf": {
+          "sha256": "43b0a50e97043e7fd850a1ad08a5f54b7620b189b7616706639d66a63f3e7a9d",
+          "bytes": 72848
+        },
+        "modules/M02-llm-foundations/M02.08-reasoning-multimodal/slides/lecture.pptx": {
+          "sha256": "0d39a9b9c3b00d0d43007e4df8da74d8d431d271a3c7f25adb308ec01083e26b",
+          "bytes": 42086
+        },
+        "modules/M02-llm-foundations/M02.08-reasoning-multimodal/slides/lecture.pdf": {
+          "sha256": "afb78ce3e25740e5c58b368e252f072bed29675dc40793ce1e36ff1dba81e0da",
+          "bytes": 138496
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M03.01",
+      "note_pages": 2,
+      "slide_pages": 7,
+      "sources": {
+        "modules/M03-prompt-engineering/M03.01-direct-api/notes.fa.md": "da9cc8661c68f69c369d1d69235036abf73880a8c77d9c1f7f2428a5dbab1f3f",
+        "modules/M03-prompt-engineering/M03.01-direct-api/references.md": "f3e08c942fbbaa2c27d84410250f38367a42a284e1273353fb39c918c63b3127",
+        "modules/M03-prompt-engineering/M03.01-direct-api/slides/lecture.json": "e27e20c6ab3385c80b9994227bedd05147d1f8335359f715482d87d85b04984a"
+      },
+      "files": {
+        "modules/M03-prompt-engineering/M03.01-direct-api/notes.fa.pdf": {
+          "sha256": "b30b45cfd2497b7672ce580b7bbc63eb03e4aed86183c56bf1ca950175406f99",
+          "bytes": 77291
+        },
+        "modules/M03-prompt-engineering/M03.01-direct-api/slides/lecture.pptx": {
+          "sha256": "18a23390d230b0b52db9385ae2bb710a98142ee8702af7b4c2856982f489e778",
+          "bytes": 40028
+        },
+        "modules/M03-prompt-engineering/M03.01-direct-api/slides/lecture.pdf": {
+          "sha256": "dfee58d5bff9a73f34e73ac3ea20621aaadc25bbe79578ffdedb0c3c92d32053",
+          "bytes": 129100
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M03.02",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M03-prompt-engineering/M03.02-messages-trust/notes.fa.md": "a555561c8bc61d387b5a56e036c377c2a6fb41a9ad301ca374d8f744fcde8bda",
+        "modules/M03-prompt-engineering/M03.02-messages-trust/references.md": "df380eaff9453aa8a5e9ac07c352df4d8fca9e151ea0a19e10b1ea67d4688ae6",
+        "modules/M03-prompt-engineering/M03.02-messages-trust/slides/lecture.json": "75521bb95798ce7b160a74529c361683ea50b24fde683d6bd6d4fd6176911e9b"
+      },
+      "files": {
+        "modules/M03-prompt-engineering/M03.02-messages-trust/notes.fa.pdf": {
+          "sha256": "5d6587ad7e8e8bfb2347eaa4ac543d70f59659be15b4bd3550402c089fb20c61",
+          "bytes": 68126
+        },
+        "modules/M03-prompt-engineering/M03.02-messages-trust/slides/lecture.pptx": {
+          "sha256": "3102f922ed54417f1d96877f3e5d32e69d69f8afbd0af76a25bfb812a5192cbe",
+          "bytes": 38275
+        },
+        "modules/M03-prompt-engineering/M03.02-messages-trust/slides/lecture.pdf": {
+          "sha256": "20722b391804177cafffb1011c08c1b8aaaeae6e470aa495d0969247c98d5e92",
+          "bytes": 119443
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M03.03",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M03-prompt-engineering/M03.03-few-shot/notes.fa.md": "4710ef58368fd07897bc3f9d45dabbee6c5b027ca624ace82a00dccd4629c667",
+        "modules/M03-prompt-engineering/M03.03-few-shot/references.md": "2a4aeca105a22ed5a1fd90b341c765f39b11aceaa45a870f14add6606c636b27",
+        "modules/M03-prompt-engineering/M03.03-few-shot/slides/lecture.json": "7d1c70be55f1f05feccab998d1a40b9b6f07413b8e9d720987da5fc5870b096a"
+      },
+      "files": {
+        "modules/M03-prompt-engineering/M03.03-few-shot/notes.fa.pdf": {
+          "sha256": "dc19ddc9c3327fbdbf11410f18e1da37ee55c8c199b3f79ff5b67a2a96a00230",
+          "bytes": 69629
+        },
+        "modules/M03-prompt-engineering/M03.03-few-shot/slides/lecture.pptx": {
+          "sha256": "17a6a310e3c5f4f5931dba777a47c36b894b9044d9ef60b151b1cd234b4e7f30",
+          "bytes": 38362
+        },
+        "modules/M03-prompt-engineering/M03.03-few-shot/slides/lecture.pdf": {
+          "sha256": "331488b9797e23194fdcfe0c753b8f58b8084073522784d858b0d122eeba62c6",
+          "bytes": 122698
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M03.04",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M03-prompt-engineering/M03.04-decomposition/notes.fa.md": "a88c3332b994af8996cfc1afc4b616cffc9a8348d75f72ec40cb5c8aa63ba08e",
+        "modules/M03-prompt-engineering/M03.04-decomposition/references.md": "096981f599548f4c35dc856f7835dcf2e7364cf17df978d08921770534110734",
+        "modules/M03-prompt-engineering/M03.04-decomposition/slides/lecture.json": "7f5330cadbaad2017449c67d2fdef5f094fe4ce4fc6c58027f42046789e079b0"
+      },
+      "files": {
+        "modules/M03-prompt-engineering/M03.04-decomposition/notes.fa.pdf": {
+          "sha256": "b308c2a598c703918176d0f10d66ca5e14226ed8ec4423ff671bcc247c120f14",
+          "bytes": 65993
+        },
+        "modules/M03-prompt-engineering/M03.04-decomposition/slides/lecture.pptx": {
+          "sha256": "4e0544c4060120c3402fd8f6ec15478c7f449f5fc373188589ac0c4f8a9499f2",
+          "bytes": 38389
+        },
+        "modules/M03-prompt-engineering/M03.04-decomposition/slides/lecture.pdf": {
+          "sha256": "6102dbb701f5db558b8d19adc463de3aa5e0131ed3806dd2dd37e8e3f78a67d0",
+          "bytes": 121875
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M03.05",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M03-prompt-engineering/M03.05-structured-output/notes.fa.md": "cbc7ec10751860e4c4e1265f1fafcd9457d23374176f78dca83166ce6786c854",
+        "modules/M03-prompt-engineering/M03.05-structured-output/references.md": "029f7a7c011be3a3a27c3920a4f7e9a5c2f14c3a978f980edc89755af5967c32",
+        "modules/M03-prompt-engineering/M03.05-structured-output/slides/lecture.json": "306a8f29779d9a5a6a558d80078ced090a00c919c805fcee06c9f50b0c55c257"
+      },
+      "files": {
+        "modules/M03-prompt-engineering/M03.05-structured-output/notes.fa.pdf": {
+          "sha256": "e481fdadae7031afdfedf09909f915611ef201d3a65d231cba19f175bcf66863",
+          "bytes": 74786
+        },
+        "modules/M03-prompt-engineering/M03.05-structured-output/slides/lecture.pptx": {
+          "sha256": "fa64874a46d1bf2479b411b3cf952fbfcf497f0972656c44d5969016f9ef4807",
+          "bytes": 38180
+        },
+        "modules/M03-prompt-engineering/M03.05-structured-output/slides/lecture.pdf": {
+          "sha256": "0922a429bd8f6d4d390fd17d29d43dc6c2ad9f1fb3767631657ba3262e90bf4a",
+          "bytes": 120136
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M03.06",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M03-prompt-engineering/M03.06-prompt-evaluation/notes.fa.md": "a2d9783a25b77d1fb9025af85dab70e2ae19d4b88b3455085a92959a1712a1cb",
+        "modules/M03-prompt-engineering/M03.06-prompt-evaluation/references.md": "e2bc94c38304dc8af052b077cb08f41e888953516cc6448b75976611767e314b",
+        "modules/M03-prompt-engineering/M03.06-prompt-evaluation/slides/lecture.json": "852506cf27d084082256389c79ff45bcc9d511064f81221b49c4738dfecfa12e"
+      },
+      "files": {
+        "modules/M03-prompt-engineering/M03.06-prompt-evaluation/notes.fa.pdf": {
+          "sha256": "026624790de95738d853dea730251293d33a461d9ac23916f9868fd53d28568f",
+          "bytes": 68933
+        },
+        "modules/M03-prompt-engineering/M03.06-prompt-evaluation/slides/lecture.pptx": {
+          "sha256": "69acfb597765f65105da643760134e983e6a7ea0bad885587461f15a30e27bb6",
+          "bytes": 38194
+        },
+        "modules/M03-prompt-engineering/M03.06-prompt-evaluation/slides/lecture.pdf": {
+          "sha256": "4f6b97c8bcc824f75e0682c4b62befea5f4f51795714c1e01fe3a1febea2246a",
+          "bytes": 119929
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M03.07",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M03-prompt-engineering/M03.07-model-selection/notes.fa.md": "6cf51dd522750c452fc255faa2339f1ca693f01f9b63e702540009467f1c077e",
+        "modules/M03-prompt-engineering/M03.07-model-selection/references.md": "0e47eaaa197e29a5ec25d5cdd495668938e9d86eaf40fa3aece6174501019fab",
+        "modules/M03-prompt-engineering/M03.07-model-selection/slides/lecture.json": "18c6828c11759572f3c9f10c68a56a6c44359b6cbb9075e8db22e6a0b8014f5a"
+      },
+      "files": {
+        "modules/M03-prompt-engineering/M03.07-model-selection/notes.fa.pdf": {
+          "sha256": "8dda2db02bad8c40504184e62e122f8f1fcfc90fb8cd439285a3d0f45085ac29",
+          "bytes": 71697
+        },
+        "modules/M03-prompt-engineering/M03.07-model-selection/slides/lecture.pptx": {
+          "sha256": "a53103d0d802e5fc967b90ae537c55a47e5f9d7d76993e778b8dec93c91c9c83",
+          "bytes": 38046
+        },
+        "modules/M03-prompt-engineering/M03.07-model-selection/slides/lecture.pdf": {
+          "sha256": "a098c513ac1c68d89d974051619d0cdffaf83c070dd6cc3a947b6be113bcdc8f",
+          "bytes": 122008
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M04.01",
+      "note_pages": 2,
+      "slide_pages": 7,
+      "sources": {
+        "modules/M04-langchain-core/M04.01-ecosystem-agent/notes.fa.md": "6ee24db3075b0f956085e2905d35d3c14c46f21a839a5ce4b004518f397e5afa",
+        "modules/M04-langchain-core/M04.01-ecosystem-agent/references.md": "fa1192bc8bdbd36bbd587e63eb08a0ee7f88a91f770384cff4c1a5f94197e7a3",
+        "modules/M04-langchain-core/M04.01-ecosystem-agent/slides/lecture.json": "402ace64c947b6495d903b84da6bb92fd78340bff8fcc1efa7b34a58d607a093"
+      },
+      "files": {
+        "modules/M04-langchain-core/M04.01-ecosystem-agent/notes.fa.pdf": {
+          "sha256": "9924503d196ddb0022fff9d86f32dc196930fd38598b8e69c08eb6f4ce982a9e",
+          "bytes": 69749
+        },
+        "modules/M04-langchain-core/M04.01-ecosystem-agent/slides/lecture.pptx": {
+          "sha256": "6e7c425466ba400b32d75a82d0939cb77f25a1191defb0832071800bfa22cd25",
+          "bytes": 40228
+        },
+        "modules/M04-langchain-core/M04.01-ecosystem-agent/slides/lecture.pdf": {
+          "sha256": "4e5d1b36d4abf06ab61085090e25e758edda7d84f2fe64fbf505a96c9db6b89b",
+          "bytes": 129044
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M04.02",
+      "note_pages": 2,
+      "slide_pages": 7,
+      "sources": {
+        "modules/M04-langchain-core/M04.02-chat-models/notes.fa.md": "1ce73859ef10e9d9f7d4590c7017a58f2a23bb57bc4c473ceafdeb018cfa1202",
+        "modules/M04-langchain-core/M04.02-chat-models/references.md": "714122aff89e5774afe3f2a681a1e229c5492c961552c035aa8d85c07a6ac4b0",
+        "modules/M04-langchain-core/M04.02-chat-models/slides/lecture.json": "fcb31870240b44749c292bf4f8d36d240c27dcf0eb81e7c68879ee41ea9aeafa"
+      },
+      "files": {
+        "modules/M04-langchain-core/M04.02-chat-models/notes.fa.pdf": {
+          "sha256": "920bfa1fc9a03bc105ae706b9972015b6a03ba6a03ca61068396a096377d6768",
+          "bytes": 74134
+        },
+        "modules/M04-langchain-core/M04.02-chat-models/slides/lecture.pptx": {
+          "sha256": "7cf89b188b5b683f4cfe0641260faaff2bb3c345a7de885d684925320cb90b0f",
+          "bytes": 40134
+        },
+        "modules/M04-langchain-core/M04.02-chat-models/slides/lecture.pdf": {
+          "sha256": "763f98e8d69846d2c6ca3d11320cd2b4902dc38262d09c5fd4883b83ca63cdd2",
+          "bytes": 131786
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M04.03",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M04-langchain-core/M04.03-messages-content/notes.fa.md": "0d2081ea9937dac99a8e87b8ddbaeb6416e92705f3839120c79ec38275f2eafa",
+        "modules/M04-langchain-core/M04.03-messages-content/references.md": "acb4b9c3b76c1a5608da1a660e04d65ef181352fb69e80103b7eb7f0c830a876",
+        "modules/M04-langchain-core/M04.03-messages-content/slides/lecture.json": "2d8efc2d9b51b1573bd10bd6eb5f2626a1e0bcc5a9e110d50b714afec02c82cb"
+      },
+      "files": {
+        "modules/M04-langchain-core/M04.03-messages-content/notes.fa.pdf": {
+          "sha256": "dde130bbbedb008677639ac87da6b7df1f0a64d1f4bd2c620c50a803262e3e25",
+          "bytes": 69149
+        },
+        "modules/M04-langchain-core/M04.03-messages-content/slides/lecture.pptx": {
+          "sha256": "4febcf9ec8e06034590604f156395cc2f8e9995db280021fb5614ea52c901cd1",
+          "bytes": 38160
+        },
+        "modules/M04-langchain-core/M04.03-messages-content/slides/lecture.pdf": {
+          "sha256": "593f588046e15cfb4dbb676a96db5f92bab2472399d6912e4a8456e094c61548",
+          "bytes": 119152
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M04.04",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M04-langchain-core/M04.04-prompts-parsers/notes.fa.md": "fa81f7a92da71f2bfba5f95176f88f39da952486a19c3a6b316f62d4e93d2624",
+        "modules/M04-langchain-core/M04.04-prompts-parsers/references.md": "866d84c3ac0720a2520582bf6fceaeba45b98c6e84e723428b9d6108f9b591a4",
+        "modules/M04-langchain-core/M04.04-prompts-parsers/slides/lecture.json": "6195b38dc95482b767387cbea7f67d00997a49dc6570d3e5217a5d6aec81f192"
+      },
+      "files": {
+        "modules/M04-langchain-core/M04.04-prompts-parsers/notes.fa.pdf": {
+          "sha256": "a0d88dacce08e02cf906e06800c7db22431cf15fcf489048e47577d362f93755",
+          "bytes": 70563
+        },
+        "modules/M04-langchain-core/M04.04-prompts-parsers/slides/lecture.pptx": {
+          "sha256": "b3ccf2d1e7f61ff40d39ae631c46d016acbd5ad90528860559aebf43dcb711e2",
+          "bytes": 38195
+        },
+        "modules/M04-langchain-core/M04.04-prompts-parsers/slides/lecture.pdf": {
+          "sha256": "c20b513fc6ff9dadcd27e496f93374aa3f86accfde9db2a62c71223a1517d490",
+          "bytes": 121019
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M04.05",
+      "note_pages": 2,
+      "slide_pages": 6,
+      "sources": {
+        "modules/M04-langchain-core/M04.05-runnable-interface/notes.fa.md": "c0e0c8ab89819c7ebdb05dc32127e1bb871c22289137b05258c93395264eec55",
+        "modules/M04-langchain-core/M04.05-runnable-interface/references.md": "c0945610460f2d214c7553547f9d767db35082594c356f63ef2290e2b80afffb",
+        "modules/M04-langchain-core/M04.05-runnable-interface/slides/lecture.json": "a1b15247cab714457e5256cc346e881102a03559f66bf93892c0a396db9dbc0c"
+      },
+      "files": {
+        "modules/M04-langchain-core/M04.05-runnable-interface/notes.fa.pdf": {
+          "sha256": "0125b95c87e97dd7e637811f5faa92ccaf3cede556e8b1b8c5ed9cb5e4a0f55e",
+          "bytes": 71910
+        },
+        "modules/M04-langchain-core/M04.05-runnable-interface/slides/lecture.pptx": {
+          "sha256": "c487ff6ff688b207d26681e1df5aca7b3de66453c0599d98b6361180f8214ce1",
+          "bytes": 37804
+        },
+        "modules/M04-langchain-core/M04.05-runnable-interface/slides/lecture.pdf": {
+          "sha256": "ba84fba529497e931ebcf4378be4d3fed511b089838d348d74eab07a3e8f6985",
+          "bytes": 112399
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M04.06",
+      "note_pages": 2,
+      "slide_pages": 7,
+      "sources": {
+        "modules/M04-langchain-core/M04.06-lcel-composition/notes.fa.md": "26b3143f5bef47a2abe507ea6e1e839ed2f6c59f27da8b40d602a302c86c9fd7",
+        "modules/M04-langchain-core/M04.06-lcel-composition/references.md": "836d20143d7edd5bdd8c9135c816c9958d9d0fb876a8f782d2db25264eb22d6c",
+        "modules/M04-langchain-core/M04.06-lcel-composition/slides/lecture.json": "096a19f3f44cdb900db3fbb262439f38d58e7f4a5622f4e0e83fd74c802e18be"
+      },
+      "files": {
+        "modules/M04-langchain-core/M04.06-lcel-composition/notes.fa.pdf": {
+          "sha256": "ac33263dbd456cc10bd69d91f007027a066196c31420733215f0933e8bf6f6d3",
+          "bytes": 65748
+        },
+        "modules/M04-langchain-core/M04.06-lcel-composition/slides/lecture.pptx": {
+          "sha256": "1df61f2fd1b1f9c2d2c7de590c25b0086b14daae66bf90b2e9f93d70a2ce4216",
+          "bytes": 39887
+        },
+        "modules/M04-langchain-core/M04.06-lcel-composition/slides/lecture.pdf": {
+          "sha256": "4f2f262670e5c2daee83c1f0feb5e743d1ac825e1a805f99c8dc23e10ca4bc0f",
+          "bytes": 129072
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M04.07",
+      "note_pages": 2,
+      "slide_pages": 7,
+      "sources": {
+        "modules/M04-langchain-core/M04.07-execution-resilience/notes.fa.md": "c9e83b7f314005f4af4f3c6124af86130ef3a32611fe418d8cfdc8b193d70bc8",
+        "modules/M04-langchain-core/M04.07-execution-resilience/references.md": "13fbd424161f619ad5c660fb59dc22a6d891e49c97e4c2a531f011926b8dc32a",
+        "modules/M04-langchain-core/M04.07-execution-resilience/slides/lecture.json": "4d29d9e38763c9b347fab09f3adc5e1baef93bc319a2c1f8c42d13f08f0ba688"
+      },
+      "files": {
+        "modules/M04-langchain-core/M04.07-execution-resilience/notes.fa.pdf": {
+          "sha256": "b02f18836b5d385a121cd0a8d999e57c5f132f28d3ab471a15aa39a7a2c3f99c",
+          "bytes": 74677
+        },
+        "modules/M04-langchain-core/M04.07-execution-resilience/slides/lecture.pptx": {
+          "sha256": "8cbb1bb8fef064fa05ed39373a3340a48eac46d420ef4cc363a8a94d1a528b37",
+          "bytes": 40071
+        },
+        "modules/M04-langchain-core/M04.07-execution-resilience/slides/lecture.pdf": {
+          "sha256": "c5896445aeecc7c1d627669d1c3aedea2d68b0d411440b04ed7a2ea37e20cf22",
+          "bytes": 129782
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M05.01",
+      "note_pages": 2,
+      "slide_pages": 5,
+      "sources": {
+        "modules/M05-tools-integrations/M05.01-calling-execution/notes.fa.md": "264837b052fb5b93795ce34c1f407e90bfc11dcb1af1c4f18115bed4719c7c6b",
+        "modules/M05-tools-integrations/M05.01-calling-execution/references.md": "5b5c8e0550eb67800659785065b12048fb98b640485064df1fab215e9f016d12",
+        "modules/M05-tools-integrations/M05.01-calling-execution/slides/lecture.json": "547bb048d0b695542e59a2b1ad3e2b3d82ff04f5c9f18fd3596328a26f9d1db4"
+      },
+      "files": {
+        "modules/M05-tools-integrations/M05.01-calling-execution/notes.fa.pdf": {
+          "sha256": "2c4dc27c90009ad61af092010d34cc794aa82fbc08b271678263c7f30e66ea42",
+          "bytes": 62580
+        },
+        "modules/M05-tools-integrations/M05.01-calling-execution/slides/lecture.pptx": {
+          "sha256": "2caa1cbfc4e4e9df5699af6173570e06c4642fa9017a5634c7d521110fb14350",
+          "bytes": 36415
+        },
+        "modules/M05-tools-integrations/M05.01-calling-execution/slides/lecture.pdf": {
+          "sha256": "335de6bbded138241fe96b90203893168a863cd5d6b2cee7142941edafffb0a7",
+          "bytes": 100685
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M05.02",
+      "note_pages": 2,
+      "slide_pages": 5,
+      "sources": {
+        "modules/M05-tools-integrations/M05.02-typed-tool/notes.fa.md": "d53db6b69eb69e2a8838694d6a0105b982008b7699192b5833b0bef5197fbb7b",
+        "modules/M05-tools-integrations/M05.02-typed-tool/references.md": "b1710567cd9b7b0eb66b8b69e036d9f90950ca9615d7ca86b7326fe7b490415c",
+        "modules/M05-tools-integrations/M05.02-typed-tool/slides/lecture.json": "c9fcb8b5961643754e9a8b21dbe536d8ef0de8c79c3ab48ebabc3bd4fff1d569"
+      },
+      "files": {
+        "modules/M05-tools-integrations/M05.02-typed-tool/notes.fa.pdf": {
+          "sha256": "3188881afd0989a2160e73c44c14aef1c62c755f8c353befaad609aacc806b53",
+          "bytes": 66762
+        },
+        "modules/M05-tools-integrations/M05.02-typed-tool/slides/lecture.pptx": {
+          "sha256": "81500389587d6ca839df4ad2b44b7ba2c2ada3590ad6e9f560dfccf09078653c",
+          "bytes": 36138
+        },
+        "modules/M05-tools-integrations/M05.02-typed-tool/slides/lecture.pdf": {
+          "sha256": "58d562b741d6d66dee400e25819c76cacfeb5f1043aa01d7bf2f2fc98d6f2992",
+          "bytes": 105377
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M05.03",
+      "note_pages": 2,
+      "slide_pages": 5,
+      "sources": {
+        "modules/M05-tools-integrations/M05.03-schema-toolmessage/notes.fa.md": "8038d07ea733c0ca67608ca477680214991a7d09bfe85ff168fb8ebadfb7235c",
+        "modules/M05-tools-integrations/M05.03-schema-toolmessage/references.md": "6256a45ef575eba67cbf005d851dd58c4c7a56508b29f9bb1d841f32797e6f8c",
+        "modules/M05-tools-integrations/M05.03-schema-toolmessage/slides/lecture.json": "96fb05e7edce9cbd0e31612347a2c4bdeab097391fa9130571624af37150c2b7"
+      },
+      "files": {
+        "modules/M05-tools-integrations/M05.03-schema-toolmessage/notes.fa.pdf": {
+          "sha256": "1cde6cf91106ceaa882805f81cbd843b8630992a5ad8dbb555e0c641f97df70c",
+          "bytes": 65467
+        },
+        "modules/M05-tools-integrations/M05.03-schema-toolmessage/slides/lecture.pptx": {
+          "sha256": "0055dd6ce496b1042cde296f12ce511282fc2fa1b23782656c421888a5ddd2b7",
+          "bytes": 36391
+        },
+        "modules/M05-tools-integrations/M05.03-schema-toolmessage/slides/lecture.pdf": {
+          "sha256": "9c107e9e1bfb97b7d39c69c2aef042542660846a34c43c5cefc4d6afe9b2ef7f",
+          "bytes": 102890
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M05.04",
+      "note_pages": 2,
+      "slide_pages": 5,
+      "sources": {
+        "modules/M05-tools-integrations/M05.04-manual-loop/notes.fa.md": "36c51be3bbab94cbaff6ad1d367f8b317bddd127daf3d727d93f02d698e02b63",
+        "modules/M05-tools-integrations/M05.04-manual-loop/references.md": "ef290e167e192c2bc01be5fcc656d3ab148e118b8481467f05d552a99ac6b342",
+        "modules/M05-tools-integrations/M05.04-manual-loop/slides/lecture.json": "dc1bdab7cd2db9b6d2d3c3d275bcc45ed2b604a228418fa2069350786f3a683a"
+      },
+      "files": {
+        "modules/M05-tools-integrations/M05.04-manual-loop/notes.fa.pdf": {
+          "sha256": "bfe1959881e63a82319eed0e8f0f1b34e6e520520c440976680536fa2996087f",
+          "bytes": 63990
+        },
+        "modules/M05-tools-integrations/M05.04-manual-loop/slides/lecture.pptx": {
+          "sha256": "5ce7350c4ee3c999a2c0330bbaaecee1a6f503498519e2f085ef3e935f6031d7",
+          "bytes": 36485
+        },
+        "modules/M05-tools-integrations/M05.04-manual-loop/slides/lecture.pdf": {
+          "sha256": "e09d114acefd9f5e6ef9220de71fe5a28a52c8cde6a555f78d90f35d10059f14",
+          "bytes": 100703
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M05.05",
+      "note_pages": 2,
+      "slide_pages": 5,
+      "sources": {
+        "modules/M05-tools-integrations/M05.05-integrations/notes.fa.md": "6cb3ab56a494b20d9eea27d5515a80196bb773fb8e5e165231159aad75eda7d1",
+        "modules/M05-tools-integrations/M05.05-integrations/references.md": "cbce4d0bef2e7323b1e7c9c9a50365cf6540bfbf6f387259dbdfc432271b45e8",
+        "modules/M05-tools-integrations/M05.05-integrations/slides/lecture.json": "826fe01d429e65cbe9b353f8c5d71357b52773a4428a110462a4681b579aebed"
+      },
+      "files": {
+        "modules/M05-tools-integrations/M05.05-integrations/notes.fa.pdf": {
+          "sha256": "ea1e5cad1432c1442818479c542e458aab27580d9b0f4a9547ab971c74159797",
+          "bytes": 69128
+        },
+        "modules/M05-tools-integrations/M05.05-integrations/slides/lecture.pptx": {
+          "sha256": "79c0d859b804a26b5f6cac8d129ca6aad58ff5d96f801c07ad1c543d092d5c57",
+          "bytes": 36120
+        },
+        "modules/M05-tools-integrations/M05.05-integrations/slides/lecture.pdf": {
+          "sha256": "d1e4b24831053a2ff0c0e3ae0373533f1b9b64acba7ca5f4c46b707f5c1c265a",
+          "bytes": 107484
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M05.06",
+      "note_pages": 2,
+      "slide_pages": 5,
+      "sources": {
+        "modules/M05-tools-integrations/M05.06-dynamic-permissions/notes.fa.md": "eed16edc472efed5ccf3e7f13e53cc8a5a0ae5a18da2048868a20160c37e4334",
+        "modules/M05-tools-integrations/M05.06-dynamic-permissions/references.md": "7b17298cd52828867b40f73352a303836e137104c3ce680a86190f7cbc4cdd33",
+        "modules/M05-tools-integrations/M05.06-dynamic-permissions/slides/lecture.json": "5f2c41e70edddcf2e083eca19b06f322f8e7185b34ae9940c8b9c77d5dbc0133"
+      },
+      "files": {
+        "modules/M05-tools-integrations/M05.06-dynamic-permissions/notes.fa.pdf": {
+          "sha256": "8d860a6939017ade6ac497763170a5dba213e16b1f0064f64b7fd35e1ad2ca04",
+          "bytes": 71051
+        },
+        "modules/M05-tools-integrations/M05.06-dynamic-permissions/slides/lecture.pptx": {
+          "sha256": "4fd0ad73d9652d570a369b67e3b7a9d83afcac6c1149d9dc4a07f86dbcf3c289",
+          "bytes": 36327
+        },
+        "modules/M05-tools-integrations/M05.06-dynamic-permissions/slides/lecture.pdf": {
+          "sha256": "6fae2a85d6d41bf486da67898fbda9b5b490e5847500a03b4c6995789811cbd6",
+          "bytes": 109871
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    }
+  ]
+}
