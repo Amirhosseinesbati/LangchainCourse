@@ -112,15 +112,11 @@
           "مرجوعی"
         ],
         [
-          "Posting",
-          "returns"
-        ],
-        [
-          "Posting",
-          "refunds"
+          "Postings",
+          "returns, refunds"
         ]
       ],
-      "body": "واژه به شناسه سند نگاشت می‌شود؛ در آزمایش set واقعی Python."
+      "body": "هر دو شناسه در یک مجموعه postings هستند؛ این شکل زنجیره وابستگی سندها نیست."
     },
     {
       "type": "bars",
@@ -146,7 +142,7 @@
     {
       "type": "formula",
       "title": "دو سنجه بازیابی",
-      "equation": "Precision@k = |Top-k ∩ R| / k\\nRecall@k = |Top-k ∩ R| / |R|",
+      "equation": "Precision@k = |Top-k ∩ R| / k\nRecall@k = |Top-k ∩ R| / |R|",
       "body": "R مجموعه اسناد مرتبط است؛ برای پرسش بدون R سیاست جدا لازم است."
     },
     {
