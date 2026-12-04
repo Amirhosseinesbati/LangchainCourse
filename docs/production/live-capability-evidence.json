@@ -20,12 +20,14 @@
   ],
   "initial_budget_usd": 1,
   "initial_request_limit": 7,
-  "paid_model_requests": 0,
-  "blocked_reason": "No newly issued private limited credential was available. Further batch request budget was not approved.",
+  "paid_model_requests": 1,
+  "blocked_reason": "Further checks require the owner's private local run and remaining approved credit. The reported Chat Completions probe did not execute notebook or project experiments.",
   "expected_capabilities": [
     {
       "test": "chat completions",
-      "status": "BLOCKED"
+      "status": "VERIFIED",
+      "evidence": "probe_results[0]",
+      "scope": "Basic response correctness for the reported model and endpoint"
     },
     {
       "test": "responses",
@@ -483,13 +485,27 @@
     }
   ],
   "candidate_source_sha": "abf2c50b50623e1017c0e50879b05ec8d1c57de4",
-  "candidate_model_hint": "gpt-4.1-mini (documented candidate only; compatibility not confirmed for this account)",
+  "candidate_model_hint": "gpt-4.1-mini verified for the basic Chat Completions probe on the reported account and endpoint. Other capabilities remain unverified.",
   "candidate_base_url": "https://api.avalai.ir/v1",
-  "credential_status": "No new scoped key delivered via private environment or approved secure mechanism",
+  "credential_status": "Entered privately by the owner at the interactive probe. No credential was shared with the agent or written to course evidence.",
   "sdk_from_tested_lock": {
     "openai": "3.63.0",
     "langchain": "1.4.2",
     "langchain-openai": "1.6.6",
     "httpx": "0.28.1"
-  }
+  },
+  "probe_results": [
+    {
+      "check": "chat",
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "route": "/chat/completions",
+      "sdk": "3.63.0",
+      "date": "2026-12-04T16:36:49.996263+00:00",
+      "status": "verified",
+      "seconds": 11.584,
+      "output_token_limit": 120,
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks chat"
+    }
+  ]
 }
