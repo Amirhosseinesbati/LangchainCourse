@@ -1,3 +1,5 @@
-# Tiny Language Model Lab — draft
+# Tiny Language Model Lab
 
-هدف: ساخت tokenizer آموزشی BPE، bigram با Laplace smoothing، sampling و attention تک head با مثال دستی. از shared/m02_foundations.py و tests/test_m02_foundations.py استفاده کنید. پروژه مدل Transformer آموزش‌دیده نیست. وظیفه دانشجو: corpus فارسی/انگلیسی ساختگی تعریف کند، split جدا بسازد، NLL/PPL روی holdout محاسبه کند، top-p و دما را با seed محلی مقایسه کند و محدودیت را گزارش دهد. آزمایش attention جداست؛ آن را به‌عنوان مدل bigram آموزش‌دیده معرفی نکنید. معیار پذیرش: roundtrip BPE، توزیع نرمال، causal mask درست، گزارش loss و هزینه نظری. مسیر PyTorch و آموزش شبکه کوچک در تکمیل بعدی.
+[صورت مسئله، راه‌حل مستقل، فایل شروع، تمرین و ارزیابی](../../../projects/tiny_language_model/README.md)
+
+اجرای محلی و شواهد CI را در گزارش پروژه بررسی کنید. هر بخش مدل وابسته به اجرای زنده جداست.

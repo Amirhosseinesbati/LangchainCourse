@@ -1,3 +1,5 @@
-# ToolPilot — offline MVP draft
+# ToolPilot
 
-Run from repository root: python -m unittest discover -s tests -p 'test_m05_tools.py' -v. SDK adapter tests require environments/m04. Code: shared/m05_tools.py and shared/m05_langchain.py. Synthetic in-memory SQLite, three tools (stock lookup, policy lookup, reserve), explicit role and approval at dispatcher, atomic reservation and receipt, bounded scripted loop. Teaching core, not a deployed service: no user authentication, durable storage, actual human approval UI, external APIs, actual file reader, production concurrency or live model. Approval is a trusted host argument, not accepted from tool input. Student extension: persistent DB with tenant-scoped receipts and approval bound to payload; add test for insufficient stock and duplicate request; design tool-selection precision/recall. No paid calls needed. Full project solution and production acceptance pending.
+[صورت مسئله، راه‌حل مستقل، فایل شروع، تمرین و ارزیابی](../../../projects/toolpilot/README.md)
+
+اجرای محلی و شواهد CI را در گزارش پروژه بررسی کنید. هر بخش مدل وابسته به اجرای زنده جداست.
