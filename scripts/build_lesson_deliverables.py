@@ -146,7 +146,7 @@ def render_table(doc, tokens):
         for c, token in enumerate(values):
             cell = table.cell(r, c)
             p = cell.paragraphs[0]
-            style_paragraph(p, rtl=bool(re.search(r"[\\u0600-\\u06ff]", token.content)))
+            style_paragraph(p, rtl=bool(re.search(r"[\u0600-\u06ff]", token.content)))
             render_inline(p, token, size=10, bold=(r == 0))
             if r == 0:
                 xml(cell._tc.get_or_add_tcPr(), "shd", fill=PALE)

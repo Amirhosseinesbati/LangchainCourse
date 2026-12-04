@@ -27,15 +27,17 @@
 
 ```python
 import os
-MODEL = "gpt-4.1-mini"  # Check availability in your account.
 from dotenv import load_dotenv
 from openai import OpenAI
-load_dotenv(".env", override=False)
-MODEL = os.getenv("AVALAI_MODEL", MODEL)
+
+load_dotenv(".env")
+MODEL = os.getenv("AVALAI_MODEL", "gpt-4.1-mini")
+
 client = OpenAI(
     api_key=os.environ["AVALAI_API_KEY"],
     base_url="https://api.avalai.ir/v1",
-    timeout=30, max_retries=0,
+    max_retries=0,
+    timeout=30,
 )
 ```
 
@@ -59,15 +61,21 @@ print(messages)
 
 ```python
 chat = client.chat.completions.create(
-    model=MODEL, messages=messages, max_completion_tokens=120
+    model=MODEL,
+    messages=messages,
+    max_completion_tokens=120,
 )
-choice = chat.choices[0]
-print("Finish:", choice.finish_reason)
-if choice.finish_reason == "stop" and choice.message.content:
-    print(choice.message.content)
-    print("Usage:", chat.usage)
-else:
-    print("No complete text answer")
+
+print(chat.choices[0].message.content)
+```
+
+### بررسی وضعیت و مصرف
+
+پس از دریافت پاسخ، بدون درخواست جدید وضعیت پایان و مصرف را بررسی کنید. اگر finish_reason برابر stop نباشد، پاسخ را کامل تلقی نکنید.
+
+```python
+print("Finish:", chat.choices[0].finish_reason)
+print("Usage:", chat.usage)
 ```
 
 ### Responses — همان سؤال، قرارداد متفاوت
@@ -81,12 +89,17 @@ result = client.responses.create(
     input=messages[1]["content"],
     max_output_tokens=120,
 )
+
+print(result.output_text)
+```
+
+### بررسی پاسخ Responses
+
+اگر status برابر completed نباشد، پاسخ را کامل تلقی نکنید. اطلاعات مصرف از همان پاسخ خوانده می‌شود.
+
+```python
 print("Status:", result.status)
-if result.status == "completed" and result.output_text:
-    print(result.output_text)
-    print("Usage:", result.usage)
-else:
-    print("No completed text:", result.incomplete_details)
+print("Usage:", result.usage)
 ```
 
 ### بررسی قرارداد بدون شبکه
