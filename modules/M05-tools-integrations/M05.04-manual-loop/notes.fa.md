@@ -77,7 +77,10 @@ def execute(call):
         return registry[call["name"]].invoke(call["args"])
     except (ValueError,TypeError):
         return json.dumps({"error":"invalid_arguments"})
-assert json.loads(execute({"name":"unknown","args":{}}))["error"] == "unknown_tool"
+assert (
+    json.loads(execute({"name": "unknown", "args": {}}))["error"]
+    == "unknown_tool"
+)
 ```
 
 ### حلقه واقعی
@@ -86,7 +89,10 @@ assert json.loads(execute({"name":"unknown","args":{}}))["error"] == "unknown_to
 
 ```python
 bound = model.bind_tools(tools)
-messages = [HumanMessage(content="How many BOOK items are available and what is the return policy? Use the tools.")]
+messages = [HumanMessage(content=(
+    "How many BOOK items are available and what is the return policy? "
+    "Use the tools."
+))]
 seen = set()
 tool_count = 0
 status = "round_limit"
@@ -94,11 +100,19 @@ for _ in range(4):
     ai = bound.invoke(messages)
     messages.append(ai)
     if not ai.tool_calls:
-        status = "completed" if ai.content and not ai.invalid_tool_calls else "invalid_response"
+        status = (
+            "completed" if ai.content and not ai.invalid_tool_calls
+            else "invalid_response"
+        )
         print("Final:", ai.content)
         break
     ids = [call["id"] for call in ai.tool_calls]
-    if ai.invalid_tool_calls or any(not x for x in ids) or len(set(ids)) != len(ids) or set(ids) & seen:
+    if (
+        ai.invalid_tool_calls
+        or any(not x for x in ids)
+        or len(set(ids)) != len(ids)
+        or set(ids) & seen
+    ):
         status = "protocol_error"
         break
     if tool_count + len(ids) > 6:

@@ -64,7 +64,9 @@ assert json.loads(read_stock.invoke({"sku":"BOOK"}))["quantity"] == 3
 
 ```python
 from langchain_core.messages import HumanMessage, ToolMessage
-history = [HumanMessage(content="Read the stock of BOOK and PEN. Use the tool for both.")]
+history = [HumanMessage(
+    content="Read the stock of BOOK and PEN. Use the tool for both."
+)]
 bound = model.bind_tools([read_stock])
 ai = bound.invoke(history)
 print(ai.tool_calls)
@@ -97,8 +99,12 @@ print("Final:", final.content)
 
 ```python
 from langchain_core.messages import ToolMessage
-a = ToolMessage(content=read_stock.invoke({"sku":"BOOK"}), tool_call_id="test-a")
-b = ToolMessage(content=read_stock.invoke({"sku":"PEN"}), tool_call_id="test-b")
+a = ToolMessage(
+    content=read_stock.invoke({"sku": "BOOK"}), tool_call_id="test-a",
+)
+b = ToolMessage(
+    content=read_stock.invoke({"sku": "PEN"}), tool_call_id="test-b",
+)
 by_id = {m.tool_call_id: json.loads(m.content)["quantity"] for m in [b,a]}
 assert by_id == {"test-a":3, "test-b":5}
 print(by_id)

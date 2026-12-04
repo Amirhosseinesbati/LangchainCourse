@@ -48,7 +48,10 @@ client = OpenAI(
 قیمت را در واحد خرد پول می‌گیریم؛ محاسبه قطعی با Python انجام می‌شود.
 
 ```python
-question = "3 books at 800 each, 10% discount on books, then 500 shipping. Return the final total as an integer."
+question = (
+    "3 books at 800 each, 10% discount on books, then 500 shipping. "
+    "Return the final total as an integer."
+)
 subtotal = 3 * 800
 expected = subtotal - subtotal * 10 // 100 + 500
 print("Reference:", expected)
@@ -79,9 +82,16 @@ for _ in range(3):
         answers.append(None)
 valid = Counter(x for x in answers if x is not None)
 winner = valid.most_common(2)
-vote = winner[0][0] if winner and (len(winner)==1 or winner[0][1]>winner[1][1]) else None
+vote = (
+    winner[0][0]
+    if winner and (len(winner) == 1 or winner[0][1] > winner[1][1])
+    else None
+)
 print("Direct:", answers[0], "All:", answers, "Vote:", vote)
-print("Direct correct:", answers[0] == expected, "Vote correct:", vote == expected)
+print(
+    "Direct correct:", answers[0] == expected,
+    "Vote correct:", vote == expected,
+)
 ```
 
 ### تفکیک استخراج از حساب
@@ -90,16 +100,29 @@ print("Direct correct:", answers[0] == expected, "Vote correct:", vote == expect
 
 ```python
 import json
-text, usage = ask([{"role":"user","content":question + " Instead of calculating, extract JSON only: quantity, price, discount_percent, shipping (integers)."}])
+text, usage = ask([{
+    "role": "user",
+    "content": question + (
+        " Instead of calculating, extract JSON only: "
+        "quantity, price, discount_percent, shipping (integers)."
+    ),
+}])
 if text is None:
     print("Extraction incomplete")
 else:
     fields = json.loads(text)
     keys = {"quantity", "price", "discount_percent", "shipping"}
-    if set(fields) != keys or any(type(v) is not int or v < 0 for v in fields.values()) or not 0 <= fields["discount_percent"] <= 100:
+    if (
+        set(fields) != keys
+        or any(type(v) is not int or v < 0 for v in fields.values())
+        or not 0 <= fields["discount_percent"] <= 100
+    ):
         raise ValueError("Invalid fields")
     subtotal = fields["quantity"] * fields["price"]
-    computed = subtotal - subtotal * fields["discount_percent"] // 100 + fields["shipping"]
+    computed = (
+        subtotal - subtotal * fields["discount_percent"] // 100
+        + fields["shipping"]
+    )
     print(fields, computed, "correct:", computed == expected)
 ```
 
@@ -118,7 +141,7 @@ print("Correct arithmetic on wrong data:", wrong)
 
 مسئله را با دو کتاب ۱۰۰۰ واحدی و حمل ۳۰۰ تغییر دهید؛ مرجع را محاسبه و نتیجه استخراج را بررسی کنید.
 
-**معیار پاسخ:** ۱۸۰۰ + ۳۰۰ = ۲۱۰۰. اگر استخراج تعداد یا تخفیف غلط باشد، حساب درست نتیجه غلط می‌دهد.
+**معیار پاسخ:** پس از تخفیف، مبلغ اقلام ۱۸۰۰ است. با هزینهٔ ارسال ۳۰۰، مبلغ نهایی ۲۱۰۰ می‌شود. اگر تعداد یا تخفیف اشتباه استخراج شود، محاسبه هم نتیجهٔ مورد انتظار را نمی‌دهد.
 
 
 ## نکته تکمیلی برای مرور آزمایش

@@ -46,7 +46,9 @@ model = ChatOpenAI(
 اشیای واقعی LangChain، content و role را از هم جدا می‌کنند.
 
 ```python
-from langchain_core.messages import SystemMessage, HumanMessage, AIMessage, ToolMessage
+from langchain_core.messages import (
+    SystemMessage, HumanMessage, AIMessage, ToolMessage,
+)
 system = SystemMessage(content="Answer briefly.")
 human = HumanMessage(content="Explain RAG.")
 print(system.type, human.type)
@@ -81,9 +83,15 @@ draw.rectangle((280, 50, 370, 280), fill="#2949AC")
 display(image)
 buffer = BytesIO()
 image.save(buffer, format="PNG")
-data_url = "data:image/png;base64," + base64.b64encode(buffer.getvalue()).decode()
+data_url = (
+    "data:image/png;base64,"
+    + base64.b64encode(buffer.getvalue()).decode()
+)
 message = HumanMessage(content=[
-    {"type":"text","text":"Which bar is taller, red or blue? Answer one color."},
+    {
+        "type": "text",
+        "text": "Which bar is taller, red or blue? Answer one color.",
+    },
     {"type":"image_url","image_url":{"url":data_url}},
 ])
 vision_answer = model.invoke([message])
