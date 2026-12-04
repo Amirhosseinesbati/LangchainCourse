@@ -19,3 +19,7 @@ python -m projects.persian_knowledge_engine.rag "مهلت مرجوعی کالا 
 - گزارش correctness و faithfulness انسانی، recall/MRR و latency/cost.
 - مقایسه baseline و advanced strategies روی corpus و qrels ثابت؛ در این checkpoint فقط baseline hybrid در پکیج پایدار متصل است؛ سایر روش‌ها در درس‌ها مستقل‌اند.
 - هیچ ادعای سرویس تجاری امن، معیار SOTA یا آماده ضبط وجود ندارد.
+
+## خروجی قابل پیگیری
+
+CLI اکنون answer و citations جدا برمی‌گرداند: source، locator، version و offset شروع/پایان نقل‌قول در متن استخراج‌شده section. هنگام امتناع هیچ citation غیرضروری منتشر نمی‌شود. این offset نسبت به متن استخراج‌شده است نه مختصات PDF. پاسخ پروژه تا پذیرش گیت معنایی به نقل دقیق محدود است. تست boundary روی PostgreSQL واقعی با fixture هندسی و generator test double اجرا می‌شود؛ جایگزین اجرای AvalAI یا بررسی entailment نیست.

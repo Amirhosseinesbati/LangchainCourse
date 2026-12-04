@@ -1,4 +1,4 @@
-name: M06 real local integration checks
+name: M06–M07 real local integration checks
 on:
   push:
     paths:
@@ -6,6 +6,7 @@ on:
       - 'projects/persian_knowledge_engine/**'
       - 'environments/m06/**'
       - 'tests/integration/test_m06_postgres.py'
+      - 'tests/integration/test_m07_postgres_rag.py'
       - 'scripts/validate_m06_integrations.py'
       - '.github/workflows/m06-integrations.yml'
   workflow_dispatch:
@@ -53,6 +54,8 @@ jobs:
         run: python scripts/validate_m06_integrations.py
       - name: Persistent PostgreSQL project checks
         run: python -m unittest discover -s tests/integration -p 'test_m06_postgres.py' -v
+      - name: Grounded RAG boundary on real PostgreSQL (no provider calls)
+        run: python -m unittest discover -s tests/integration -p 'test_m07_postgres_rag.py' -v
       - uses: actions/upload-artifact@v4
         if: always()
         with:
