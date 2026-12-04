@@ -21,7 +21,7 @@
   "initial_budget_usd": 1,
   "initial_request_limit": 7,
   "paid_model_requests": null,
-  "blocked_reason": "The initial request ceiling is fully allocated. Tools and vision received HTTP 429; notebook/project experiments were not exercised. Confirm provider usage and a fresh request ceiling before any retry.",
+  "blocked_reason": "The owner authorized up to three requests for separate vision and tools retries. No output from that local rerun has been received. Notebook/project experiments require a separate request budget.",
   "expected_capabilities": [
     {
       "test": "chat completions",
@@ -591,5 +591,14 @@
     "billed_requests": null,
     "cost_usd": null,
     "notes": "The tool probe can send a second request but reports only one outcome. The 429 response does not establish quota cause or billing. Check provider usage and confirm a fresh request ceiling before retrying."
+  },
+  "authorized_retry": {
+    "request_ceiling": 3,
+    "checks": {
+      "vision": 1,
+      "tools": 2
+    },
+    "result": "AWAITING_OWNER_LOCAL_OUTPUT",
+    "stop_on_429": true
   }
 }
