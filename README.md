@@ -36,3 +36,10 @@ python -m unittest discover -s tests -v
 
 ## اجرای مدل‌ها با AvalAI
 AvalAI ارائه‌دهنده پیش‌فرض اجرای واقعی مدل‌های دوره است. فایل `.env.example` را به `.env` کپی کنید و کلید اختصاصی خودتان را فقط محلی وارد کنید. حالت پیش‌فرض `AVALAI_LIVE=0` است؛ قالب نوت‌بوک بدون هزینه و بدون کلید اجرا می‌شود. برای اجرای واقعی علاوه بر تنظیم محیط، سلول اختیاری را صریحاً فعال کنید. [راهنمای provider](docs/standards/model-provider.md) · [قالب نوت‌بوک](templates/lesson/notebooks/lab.ipynb) · [استاندارد نوت‌بوک](docs/standards/notebook-standard.md) · [خط تولید محتوا](docs/standards/content-factory.md). نسخه وابستگی‌های SDK هنوز قفل و اعتبارسنجی نشده است.
+
+## تولید محتوای M01 — پیش‌نویس
+- [شش بسته درس، نوت‌بوک، جزوه و اسلاید منبع](modules/M01-python-engineering/README.md)
+- [گزارش وضعیت تولید](docs/production/M01-production-status.md)
+- [راهنمای ساخت PPTX و PDF](scripts/README.md)
+
+Root uv.lock صرفاً baseline بدون وابستگی را ثبت می‌کند. هنوز قفل SDKها یا مجوز ضبط وجود ندارد.

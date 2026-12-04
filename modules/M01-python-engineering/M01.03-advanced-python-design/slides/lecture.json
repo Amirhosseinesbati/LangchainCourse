@@ -1,0 +1,81 @@
+{
+  "id": "M01.03",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Python پیشرفته و طراحی نرم‌افزار",
+      "label": "CORE",
+      "tag": "Separate\n→ Compose\n→ Test",
+      "body": "منطق کسب‌وکار را از فایل، شبکه و مدل جدا می‌کنیم."
+    },
+    {
+      "type": "cards",
+      "title": "مرزهای طراحی",
+      "items": [
+        [
+          "Pure function",
+          "پردازش قطعی"
+        ],
+        [
+          "Adapter",
+          "ارتباط با I/O"
+        ],
+        [
+          "Service",
+          "ترکیب وابستگی‌ها"
+        ],
+        [
+          "Test",
+          "بررسی رفتار"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "تزریق وابستگی",
+      "code": "class OrderService:\n    def __init__(self, reader):\n        self.reader = reader\n    def summary(self):\n        return summarize_orders(self.reader())",
+      "body": "خواننده می‌تواند fixture یا adapter واقعی باشد."
+    },
+    {
+      "type": "bullets",
+      "title": "SOLID در عمل",
+      "items": [
+        "یک دلیل اصلی برای تغییر",
+        "قرارداد کوچک و قابل جایگزینی",
+        "وابستگی منطق به قرارداد",
+        "از abstraction بدون نیاز پرهیز کنید"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "ابزارهای Python پیشرفته",
+      "items": [
+        [
+          "Generator",
+          "تولید تدریجی"
+        ],
+        [
+          "Decorator",
+          "افزودن رفتار"
+        ],
+        [
+          "Context manager",
+          "آزادسازی منابع"
+        ],
+        [
+          "Exception",
+          "شکست صریح"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "reader را عوض کنید.",
+        "یک generator یک‌بارمصرف بسازید.",
+        "خطا را بدون پنهان‌کاری گزارش کنید."
+      ]
+    }
+  ]
+}

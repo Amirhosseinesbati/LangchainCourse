@@ -1,0 +1,81 @@
+{
+  "id": "M01.06",
+  "slides": [
+    {
+      "type": "title",
+      "title": "گردش‌کار توسعه حرفه‌ای",
+      "label": "CORE",
+      "tag": "Change\n→ Test\n→ Review",
+      "body": "کد دوره باید از محیط تمیز قابل بازتولید باشد."
+    },
+    {
+      "type": "cards",
+      "title": "مدل Git",
+      "items": [
+        [
+          "Working tree",
+          "تغییرات فایل"
+        ],
+        [
+          "Stage",
+          "انتخاب تغییر"
+        ],
+        [
+          "Commit",
+          "snapshot"
+        ],
+        [
+          "Branch",
+          "اشاره‌گر"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "بررسی تغییر و تست",
+      "code": "git status\ngit diff\npython -m unittest discover -s tests -v\nuv lock --check",
+      "body": "تغییر و تست را پیش از commit بررسی کنید."
+    },
+    {
+      "type": "cards",
+      "title": "تست و ارزیابی",
+      "items": [
+        [
+          "Unit",
+          "رفتار کوچک"
+        ],
+        [
+          "Integration",
+          "مرز اجزا"
+        ],
+        [
+          "E2E",
+          "مسیر کامل"
+        ],
+        [
+          "AI eval",
+          "کیفیت احتمالی"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "محیط قابل بازتولید",
+      "items": [
+        "ثبت نسخه Python و وابستگی‌ها",
+        "lock و sync کنترل‌شده",
+        "ثبت مدل و داده در درس‌های واقعی",
+        "عدم افشای secrets"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "تست ورودی نامعتبر اضافه کنید.",
+        "تغییر را روی branch مرور کنید.",
+        "خروجی تست را ثبت کنید."
+      ]
+    }
+  ]
+}
