@@ -18,3 +18,6 @@ python -m unittest discover -s tests -v
 ```
 
 هیچ API key یا پرداختی برای این پایلوت لازم نیست. وابستگی‌های LangChain در درس‌های مربوطه پس از تست نسخه‌ها اضافه می‌شوند. فایل کتاب تجاری و کلیدهای API منتشر نمی‌شوند. مجوز نهایی انتشار محتوا و کد در انتظار تصمیم مالک است.
+
+## سیاست تولید
+همه مطالب قبل از ضبط آماده می‌شوند. [چرخه تولید سراسری](docs/course-production-plan.md) · [معیار اتمام کل دوره](docs/standards/course-definition-of-done.md) · [هویت بصری پیشنهادی](docs/standards/visual-design-system.md)
