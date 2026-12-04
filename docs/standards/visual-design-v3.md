@@ -1,3 +1,7 @@
+# Superseded visual proposal
+
+Owner accepted direction 01 (Modern Editorial). Follow [v4 design](visual-design-v4.md) instead. Historical proposal follows.
+
 # Editorial technical learning design — v3 candidate
 Status: proposed style, not yet owner approved. The old v2 slides/handouts are not accepted as final. Pilot: M04.02, first real model connection.
 

@@ -36,27 +36,50 @@
       ]
     },
     {
+      "type": "flow",
+      "title": "داده چگونه از زنجیره عبور می‌کند؟",
+      "items": [
+        [
+          "x = 3",
+          "ورودی"
+        ],
+        [
+          "f(x) = 4",
+          "جمع با یک"
+        ],
+        [
+          "g(4) = 8",
+          "ضرب در دو"
+        ],
+        [
+          "8",
+          "خروجی"
+        ]
+      ],
+      "body": "ترتیب محاسبه همان ترتیب ترکیب است؛ f | g."
+    },
+    {
       "type": "code",
       "title": "RunnableLambda",
-      "code": "chain = arithmetic_chain()\nchain.invoke(3)  # 8\nchain.batch([1,2,3])  # [4,6,8]",
-      "body": "batch الزاماً batching در سطح شبکه نیست."
+      "code": "from langchain_core.runnables import RunnableLambda\nf = RunnableLambda(lambda x: x + 1)\ng = RunnableLambda(lambda x: x * 2)\nchain = f | g\nchain.invoke(3)  # 8\nchain.batch([1, 2, 3])  # [4, 6, 8]",
+      "body": "دو تابع قابل مشاهده را ترکیب می‌کنیم؛ batch لزوماً یک درخواست شبکه نیست."
     },
     {
       "type": "bullets",
       "title": "تمرین و معیار تسلط",
       "items": [
-        "ترتیب دو تابع را جابه‌جا کنید و خروجی ۳ را مقایسه کنید. چرا batch الزاماً یک درخواست HTTP نیست؟",
-        "خروجی را با تست مستقل بررسی کنید.",
-        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+        "ترتیب f و g را عوض کنید؛ چرا پاسخ ۷ می‌شود؟",
+        "یک تابع مربع و سپس جمع با ۳ بسازید.",
+        "invoke، batch و ainvoke را با محاسبه دستی بررسی کنید."
       ]
     },
     {
       "type": "bullets",
       "title": "منابع و جمع‌بندی",
       "items": [
-        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
-        "مستندات رسمی LangChain و AvalAI.",
-        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+        "Runnable قرارداد مشترک برای اجرای اجزاست.",
+        "ترکیب توابع تابع ترتیب و نوع داده است.",
+        "در درس بعد الگوهای Sequence، Parallel و Branch را تمرین می‌کنیم."
       ]
     }
   ]

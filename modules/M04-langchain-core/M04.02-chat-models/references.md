@@ -1,9 +1,8 @@
-# منابع M04.02
+# منابع
 
-فصل ۱ ص ۴–۷، رابط مدل‌ها؛ راه‌اندازی واقعی با AvalAI تکمیلی.
+- Learning LangChain، فصل ۱، صفحات چاپی ۴–۷، و بخش composition ص ۱۸–۲۱. بخش composition در بررسی 2026-12-04 بازیابی شده؛ نه مطالعه کامل فصل.
+- https://docs.langchain.com/oss/python/integrations/chat/openai — بررسی 2026-12-04، قرارداد API، base_url، تنظیمات و محدودیت فیلدهای اختصاصی.
+- https://docs.langchain.com/oss/python/langchain/models — بررسی 2026-12-04، factory و رابط مدل.
+- https://docs.avalai.org/en/libraries — راهنمای provider؛ در بازیابی جدید متن کامل در دسترس نبود. قابلیت حساب و اجرای زنده تأیید نشده.
 
-- https://docs.langchain.com/oss/python/langchain/models
-- https://docs.langchain.com/oss/python/integrations/chat/openai
-- https://docs.avalai.org/en/libraries
-
-در 2026-12-04 صفحات رسمی مدل، پیام، agent، مهاجرت v1، ChatOpenAI، Runnable و AvalAI بررسی شدند؛ متن نمونه imperative/stream کتاب نیز بازیابی شد. این بررسی کامل تمام صفحات یا سازگاری زنده نیست. مثال‌های کد تألیفی و داده‌ها ساختگی‌اند.
+کد و مثال‌ها تألیفی هستند. این درس جایگزین مستندات endpoint یا تست واقعی سرویس نیست.

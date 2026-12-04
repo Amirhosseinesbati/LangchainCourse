@@ -24,9 +24,12 @@ from build_slides import build
 FONT = "Vazirmatn"
 LATIN = "DejaVu Sans"
 MONO = "DejaVu Sans Mono"
-INK = "17233B"
-TEAL = "0E7490"
-MUTED = "475569"
+BG = "F6F1E8"
+INK = "24314B"
+TEAL = "2949AC"
+ACCENT = "B44C42"
+PALE = "E6E9F3"
+MUTED = "5C6170"
 PARSER = MarkdownIt("commonmark", {"html": False}).enable("table")
 
 
@@ -74,8 +77,8 @@ def style_paragraph(p, *, rtl=True, heading=False, code=False):
     props = p._p.get_or_add_pPr()
     xml(props, "bidi", val="1" if rtl else "0")
     f = p.paragraph_format
-    f.space_after = Pt(7 if not code else 3)
-    f.line_spacing = 1.35 if not code else 1.15
+    f.space_after = Pt(8 if not code else 4)
+    f.line_spacing = 1.42 if not code else 1.16
     f.widow_control = True
     if heading:
         f.keep_with_next = True
@@ -144,7 +147,7 @@ def render_table(doc, tokens):
             style_paragraph(p)
             render_inline(p, token, size=10, bold=(r == 0))
             if r == 0:
-                xml(cell._tc.get_or_add_tcPr(), "shd", fill="E0F2FE")
+                xml(cell._tc.get_or_add_tcPr(), "shd", fill=PALE)
     xml(table.rows[0]._tr.get_or_add_trPr(), "tblHeader", val="1")
 
 
@@ -165,7 +168,7 @@ def render_markdown(doc, source, *, reference_section=False):
                 level = max(2, level)
             p = doc.add_paragraph()
             style_paragraph(p, heading=True)
-            render_inline(p, tokens[i+1], size=23 if level == 1 else 16 if level == 2 else 13,
+            render_inline(p, tokens[i+1], size=25 if level == 1 else 17 if level == 2 else 14,
                           bold=True, color=INK if level == 1 else TEAL)
             i += 1
         elif kind == "paragraph_open":
@@ -182,7 +185,7 @@ def render_markdown(doc, source, *, reference_section=False):
         elif kind in ("fence", "code_block"):
             p = doc.add_paragraph()
             style_paragraph(p, rtl=False, code=True)
-            xml(p._p.get_or_add_pPr(), "shd", fill="F1F5F9")
+            xml(p._p.get_or_add_pPr(), "shd", fill=PALE)
             add_text(p, token.content.rstrip(), size=10, code=True)
         elif kind == "table_open":
             end = i+1
@@ -203,7 +206,64 @@ def render_markdown(doc, source, *, reference_section=False):
         i += 1
 
 
-def handout(notes, references, unit, out):
+def study_figure(doc, slide):
+    """Compact study figure based on the actual diagram/data of the lesson."""
+    typ = slide["type"]
+    caption = doc.add_paragraph()
+    style_paragraph(caption, heading=True)
+    add_text(caption, "شکل | " + slide["title"], size=14, bold=True, color=ACCENT)
+    if typ == "flow":
+        items = slide["items"]
+        count = len(items)
+        table = doc.add_table(rows=2, cols=2*count-1)
+        table.autofit = False
+        for i,col in enumerate(table.columns):
+            col.width = Mm(160 / (count + .22*(count-1)) * (.22 if i%2 else 1))
+        for i,(label,body) in enumerate(items):
+            c = 2*(count-1-i)
+            for row,content in enumerate((label,body)):
+                cell=table.cell(row,c)
+                p=cell.paragraphs[0]
+                style_paragraph(p, rtl=bool(re.search(r"[\u0600-\u06ff]",content)))
+                p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+                p.paragraph_format.space_after=Pt(4)
+                add_text(p,content,size=10,bold=(row==0),color=TEAL if row==0 else INK)
+                xml(cell._tc.get_or_add_tcPr(),"shd",fill=PALE)
+            if c>0:
+                p=table.cell(0,c-1).paragraphs[0]
+                p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+                add_text(p,"←",size=14,bold=True,color=ACCENT)
+    elif typ == "matrix":
+        values=slide["values"]
+        table=doc.add_table(rows=len(values),cols=len(values[0]))
+        table.style="Table Grid"
+        for r,row in enumerate(values):
+            for c,value in enumerate(row):
+                cell=table.cell(r,c)
+                p=cell.paragraphs[0]
+                p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+                add_text(p,f"{value:.2f}",size=12,bold=True,color=INK)
+                tint=max(0,min(1,float(value)))
+                shade="".join(f"{round(a+(b-a)*tint):02X}" for a,b in zip((246,241,232),(174,190,235)))
+                xml(cell._tc.get_or_add_tcPr(),"shd",fill=shade)
+    elif typ == "bars":
+        scale=max(slide["values"])
+        for label,value in zip(slide["labels"],slide["values"]):
+            p=doc.add_paragraph()
+            style_paragraph(p,rtl=False)
+            add_text(p,f"{label}: {value:.4g}   ",size=10,bold=True)
+            add_text(p,"█"*round(25*value/scale),size=10,color=TEAL)
+    else:
+        raise ValueError("Unsupported study figure")
+    body=doc.add_paragraph()
+    style_paragraph(body)
+    add_text(body,slide.get("body",""),size=11,color=MUTED)
+    if typ in {"flow","matrix"}:
+        for row in table.rows:
+            xml(row._tr.get_or_add_trPr(),"cantSplit")
+
+
+def handout(notes, references, unit, out, slides=None):
     doc = Document()
     section = doc.sections[0]
     section.page_width = Mm(210)
@@ -219,8 +279,9 @@ def handout(notes, references, unit, out):
     normal.font.name = FONT
     normal.font.size = Pt(12)
     header = section.header.paragraphs[0]
-    header.alignment = WD_ALIGN_PARAGRAPH.LEFT
-    add_text(header, f"LANGCHAINCOURSE   /   {unit}   /   DRAFT", size=9, bold=True, color=TEAL)
+    style_paragraph(header)
+    add_text(header, "مهندسی هوش مصنوعی  /  ", size=10, bold=True, color=TEAL)
+    add_text(header, unit, size=9, color=MUTED)
     footer = section.footer.paragraphs[0]
     footer.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     add_text(footer, unit + "  |  ", size=9, color=MUTED)
@@ -230,6 +291,14 @@ def handout(notes, references, unit, out):
     field.text = " PAGE "
     xml(run._r, "fldChar", fldCharType="end")
     render_markdown(doc, notes.read_text(encoding="utf-8"))
+    if slides:
+        figures=[s for s in slides["slides"] if s["type"] in {"flow","matrix","bars"}]
+        if figures:
+            p=doc.add_paragraph()
+            style_paragraph(p, heading=True)
+            add_text(p,"مرور تصویری",size=17,bold=True,color=TEAL)
+            for figure in figures[:2]:
+                study_figure(doc,figure)
     render_markdown(doc, references.read_text(encoding="utf-8"), reference_section=True)
     doc.save(out)
 
@@ -286,7 +355,7 @@ def main():
                 raise ValueError(f"Slide ID mismatch: {uid}")
             note_doc = tmp/f"{uid}-notes.docx"
             deck = tmp/f"{uid}-slides.pptx"
-            handout(notes, refs, uid, note_doc)
+            handout(notes, refs, uid, note_doc, slides=data)
             build(data, deck)
             with ZipFile(deck) as archive:
                 if archive.testzip() is not None:
@@ -313,7 +382,7 @@ def main():
     manifest = out/"docs/production/media-manifest.json"
     manifest.parent.mkdir(parents=True, exist_ok=True)
     manifest.write_text(json.dumps({"source_commit":subprocess.check_output(["git","rev-parse","HEAD"],cwd=root,text=True).strip(),
-                                     "status":"draft","font":FONT,"units":records},indent=2)+"\n",encoding="utf-8")
+                                     "status":"draft","design":"editorial-v4","font":FONT,"units":records},indent=2)+"\n",encoding="utf-8")
     print(f"Built {len(records)*3} real lesson files; {sum(r['note_pages'] for r in records)} handout pages; {sum(r['slide_pages'] for r in records)} slide pages")
 
 
