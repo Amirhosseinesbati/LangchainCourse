@@ -32,3 +32,27 @@ print(chain.invoke({"topic":"LCEL"}))
 
 ## مرور
 Sequence وابستگی ترتیبی، Parallel شاخه مستقل با ورودی مشترک، Branch مسیر شرطی با default است. Parallel لزوماً سرعت بیشتری ندارد؛ شبکه و rate limit مهم‌اند. این درس جای LangGraph ماندگار را نمی‌گیرد.
+
+
+## مثال حل‌شده: انتخاب الگوی مناسب
+
+ورودی " abc " پس از normalize به "abc" و پس از upper به "ABC" تبدیل می‌شود. این Sequence است. برای دو خروجی مستقل، Parallel مناسب است:
+
+```python
+from langchain_core.runnables import RunnableLambda, RunnableParallel
+parallel = RunnableParallel(
+    length=RunnableLambda(len),
+    upper=RunnableLambda(str.upper)
+)
+print(parallel.invoke("abc"))
+```
+
+خروجی قطعی {"length":3,"upper":"ABC"} است. در Branch نخستین شرط برقرار انتخاب می‌شود. در متن «پرداخت و ورود»، اولویت billing یک قرارداد آموزشی است؛ با جابه‌جایی شرط‌ها technical می‌شود. این دقت مدل زبانی نیست.
+
+| نیاز | الگو | مثال |
+|---|---|---|
+| وابستگی | Sequence | normalize سپس upper |
+| خروجی مستقل | Parallel | length و upper |
+| انتخاب مسیر | Branch | billing یا technical |
+
+اگر جزء اول dict بدهد و جزء دوم str بخواهد، تبدیل صریح لازم است. زمان دو شاخه با زمان فرضی ۲ و ۳ ثانیه در حالت ترتیبی حدود ۵ و همزمان ایده‌آل ۳ ثانیه است؛ سربار و rate limit واقعی باید اندازه‌گیری شوند. batch پیش‌فرض با API batch ارائه‌دهنده یکی نیست. Streaming زنجیره به قابلیت transform اجزا وابسته است. برای جریان کوتاه تابع ساده نیز انتخاب معتبر است.

@@ -75,6 +75,21 @@
       ]
     },
     {
+      "type": "bars",
+      "title": "اثر margin بر DPO loss",
+      "labels": [
+        "z=-0.15",
+        "z=0",
+        "z=0.15"
+      ],
+      "values": [
+        0.770957,
+        0.693147,
+        0.620957
+      ],
+      "body": "محاسبه تابع زیان؛ نه benchmark یا آموزش DPO."
+    },
+    {
       "type": "bullets",
       "title": "تمرین و معیار تسلط",
       "items": [

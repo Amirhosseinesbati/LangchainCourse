@@ -80,6 +80,21 @@
       ]
     },
     {
+      "type": "bars",
+      "title": "حافظه خام KV cache",
+      "labels": [
+        "2048 tokens",
+        "4096 tokens",
+        "8192 tokens"
+      ],
+      "values": [
+        256,
+        512,
+        1024
+      ],
+      "body": "واحد MiB؛ سایر مشخصات ثابت و وزن مدل خارج از محاسبه."
+    },
+    {
       "type": "bullets",
       "title": "تمرین و معیار تسلط",
       "items": [

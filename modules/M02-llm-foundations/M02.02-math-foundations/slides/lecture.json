@@ -69,6 +69,21 @@
       ]
     },
     {
+      "type": "bars",
+      "title": "Softmax سه logit",
+      "labels": [
+        "Token 0",
+        "Token 1",
+        "Token 2"
+      ],
+      "values": [
+        0.09003057,
+        0.24472847,
+        0.66524096
+      ],
+      "body": "logits=[0,1,2]؛ مجموع احتمال یک است."
+    },
+    {
       "type": "bullets",
       "title": "تمرین و معیار تسلط",
       "items": [

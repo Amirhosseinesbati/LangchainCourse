@@ -15,7 +15,7 @@
 بودجه context شامل ورودی و خروجی و قالب پیام است؛ شمارش محلی ممکن است overhead سرویس را در بر نگیرد. در AvalAI برای هر مدل باید usage گزارش‌شده و قابلیت tokenizer را بررسی کنیم. ادغام آموزشی صرفاً توضیح الگوریتم است و مبنای تخمین صورت‌حساب نیست.
 
 ## تمرین عملی
-BPE آموزشی فارسی و انگلیسی، بدون tokenizer بیرونی.
+BPE دستی و آموزش واقعی tokenizer با کتابخانه Tokenizers.
 
 ## جمع‌بندی
 ادغام زوج‌ها در BPE را اجرا کنید و محدودیت شمارش توکن فارسی و انگلیسی را توضیح دهید.
@@ -25,3 +25,33 @@ BPE آموزشی فارسی و انگلیسی، بدون tokenizer بیرونی.
 ## بازبینی تکمیلی: آموزش tokenizer واقعی
 
 در پیکره low، low، lower زوج‌های l,o و o,w هرکدام سه بار رخ می‌دهند. با قانون رفع تساوی مشخص می‌توان ابتدا l,o را ادغام کرد؛ سپس lo,w ادغام می‌شوند. در آزمایش واقعی کتابخانه tokenizers، واژگان BPE بر داده کوچک فارسی و انگلیسی آموزش می‌بینند. خروجی توکن‌ها و شناسه‌ها را مشاهده کنید و نیم‌فاصله را تغییر دهید. این tokenizer آموزشی با tokenizer مدل تجاری یکسان نیست؛ شمارش هزینه API باید با tokenizer یا usage مدل واقعی انجام شود.
+
+
+## کارگاه BPE
+برای corpus low، low، lower دو زوج l,o و o,w هرکدام سه بار رخ می‌دهند. با رفع تساوی واژه‌نامه‌ای l,o انتخاب می‌شود. سپس lo,w سه بار ظاهر می‌شود.
+
+| مرحله | low | lower |
+|---|---|---|
+| آغاز | l o w | l o w e r |
+| merge 1 | lo w | lo w e r |
+| merge 2 | low | low e r |
+
+در مرحله بعد e,r و low,e یک بار رخ می‌دهند؛ e,r انتخاب می‌شود. در encoding قواعد آموخته‌شده به ترتیب اعمال می‌شوند. pipeline واقعی متن → normalizer در صورت تنظیم → pretokenizer → BPE → IDs است؛ decoder بازسازی را تعیین می‌کند.
+
+```python
+from tokenizers import Tokenizer
+from tokenizers.models import BPE
+from tokenizers.pre_tokenizers import Whitespace
+from tokenizers.trainers import BpeTrainer
+tok = Tokenizer(BPE(unk_token="[UNK]"))
+tok.pre_tokenizer = Whitespace()
+tok.train_from_iterator(
+    ["سلام دنیا", "سلامت", "hello world", "hello", "می‌روم میروم", "کتاب"],
+    BpeTrainer(vocab_size=50, special_tokens=["[UNK]"])
+)
+for sentence in ["می‌روم", "میروم"]:
+    encoded = tok.encode(sentence)
+    print(encoded.tokens, encoded.ids)
+```
+
+این tokenizer واقعیِ آموزشی است، نه tokenizer مدل تجاری. نیم‌فاصله U+200C، ی فارسی U+06CC و ی عربی U+064A متفاوت‌اند. بازسازی دقیق فاصله‌ها به preprocessing و decoder وابسته است. corpus آزمون را به train tokenizer اضافه نکنید. Token ID با embedding یکسان نیست؛ دومی بردار عددی است.
