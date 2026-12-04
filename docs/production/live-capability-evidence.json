@@ -217,7 +217,8 @@
       "cell_id": "example-3",
       "provider": "AvalAI",
       "status": "BLOCKED",
-      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb"
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb",
+      "reason": "Report-only cell requires completed live predictions. Empty-state reporting was checked locally."
     },
     {
       "unit": "M03.06",
@@ -447,8 +448,10 @@
       "unit": "M05.05",
       "cell_id": "web-live",
       "provider": "Public Python documentation",
-      "status": "NOT_RUN",
-      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.05-integrations/notebooks/lab.ipynb"
+      "status": "FAIL",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.05-integrations/notebooks/lab.ipynb",
+      "reason": "Direct HTTPX GET failed during the TLS handshake after the existing ten-second timeout. No credential, proxy-policy change, or TLS bypass.",
+      "endpoint": "https://docs.python.org/3/library/sqlite3.html"
     },
     {
       "unit": "M05.06",
@@ -478,5 +481,15 @@
       "project": "toolpilot",
       "status": "BLOCKED"
     }
-  ]
+  ],
+  "candidate_source_sha": "abf2c50b50623e1017c0e50879b05ec8d1c57de4",
+  "candidate_model_hint": "gpt-4.1-mini (documented candidate only; compatibility not confirmed for this account)",
+  "candidate_base_url": "https://api.avalai.ir/v1",
+  "credential_status": "No new scoped key delivered via private environment or approved secure mechanism",
+  "sdk_from_tested_lock": {
+    "openai": "3.63.0",
+    "langchain": "1.4.2",
+    "langchain-openai": "1.6.6",
+    "httpx": "0.28.1"
+  }
 }
