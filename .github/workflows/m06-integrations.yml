@@ -1,0 +1,61 @@
+name: M06 real local integration checks
+on:
+  push:
+    paths:
+      - 'modules/M06-indexing/**'
+      - 'projects/persian_knowledge_engine/**'
+      - 'environments/m06/**'
+      - 'tests/integration/test_m06_postgres.py'
+      - 'scripts/validate_m06_integrations.py'
+      - '.github/workflows/m06-integrations.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    env:
+      M06_PG_DSN: postgresql://langchain:langchain@127.0.0.1:5433/langchain
+      M06_PG_URL: postgresql+psycopg://langchain:langchain@127.0.0.1:5433/langchain
+      LANGSMITH_TRACING: 'false'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: langchain
+          POSTGRES_PASSWORD: langchain
+          POSTGRES_DB: langchain
+        ports:
+          - 5433:5432
+        options: >-
+          --health-cmd "pg_isready -U langchain -d langchain"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install M06 environment
+        run: |
+          python -m pip install -r environments/m06/requirements.in
+          python -m pip check
+          python -m pip freeze > m06-resolved-versions.txt
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-fas fonts-dejavu-core
+          python -m ipykernel install --user --name python3
+      - name: Enable pgvector
+        run: python -c "import os,psycopg; c=psycopg.connect(os.environ['M06_PG_DSN'],autocommit=True); c.execute('CREATE EXTENSION IF NOT EXISTS vector'); c.close()"
+      - name: Real isolated local labs
+        run: python scripts/validate_m06_integrations.py
+      - name: Persistent PostgreSQL project checks
+        run: python -m unittest discover -s tests/integration -p 'test_m06_postgres.py' -v
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m06-resolved-versions
+          path: m06-resolved-versions.txt
+          if-no-files-found: warn
