@@ -355,3 +355,45 @@
 | P23 | [LLM-as-judge / MT-Bench](https://arxiv.org/abs/2305.14314) | candidate |
 | P24 | [Self-RAG](https://arxiv.org/abs/2310.11511) | candidate |
 | P25 | [Lost in the Middle](https://arxiv.org/abs/2307.03172) | candidate |
+
+## AvalAI provider supplement (2026-12-04)
+
+| Unit | Additional source IDs |
+|---|---|
+| M01.01 | A01, A02, A04 |
+| M01.05 | A10 |
+| M03.01 | A01, A02, A03, A05 |
+| M03.05 | A08, A09 |
+| M03.07 | A09, A10 |
+| M04.02 | A01, A02, A09 |
+| M04.07 | A10 |
+| M05.01 | A07, A08 |
+| M05.03 | A08 |
+| M06.04 | A06 |
+| M06.06 | A06 |
+| M07.01 | A06, A09 |
+| M10.05 | A07, A08 |
+| M11.01 | A07, A09 |
+| M11.05 | A09 |
+| M11.06 | A08, A09 |
+| M11.07 | A10 |
+| M13.01 | A09 |
+| M16.04 | A09 |
+| M17.03 | A10 |
+| M19.06 | A03, A04, A10 |
+| M21.03 | A07, A08 |
+
+| ID | Source | Status |
+|---|---|---|
+| A01 | [API base URL and authentication](https://docs.avalai.org/en/api-reference/introduction) | page_excerpt |
+| A02 | [Python SDK configuration](https://docs.avalai.org/en/libraries) | page_excerpt |
+| A03 | [Endpoint choice and deployment](https://docs.avalai.org/en/guides/deployment-checklist) | page_excerpt |
+| A04 | [Official domains](https://docs.avalai.org/en/news/2025-06-15-expanded-api-access-domains) | page_excerpt |
+| A05 | [Candidate chat model](https://docs.avalai.org/en/guides/ai-workflows) | page_excerpt |
+| A06 | [Embedding models](https://docs.avalai.org/en/api-reference/embeddings) | page_excerpt |
+| A07 | [Tool availability](https://docs.avalai.org/en/guides/tools) | page_excerpt |
+| A08 | [Function calling](https://docs.avalai.org/en/guides/function-calling) | page_excerpt |
+| A09 | [Model capability catalog](https://docs.avalai.org/en/models/index) | page_excerpt |
+| A10 | [Rate limits](https://docs.avalai.org/en/rate-limits) | page_excerpt |
+
+No live API or per-model compatibility has been verified.
