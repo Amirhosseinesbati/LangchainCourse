@@ -26,3 +26,10 @@ python -m unittest discover -s tests -v
 - [طرح ۱۴۹ واحد](docs/detailed-plans/README.md)
 - [بانک پروژه‌ها](projects/project-briefs.md)
 - [محدودیت‌های ممیزی](docs/audit/planning-verification.md)
+
+## ممیزی منابع در سطح واحد (پیش‌نویس)
+- [نگاشت منابع ۱۴۹ واحد](docs/audit/unit-source-map.md) و [داده ساختاریافته](docs/audit/unit-source-map.json)
+- [سیاست نسخه و پایداری API](docs/audit/api-stability-and-version-policy.md)
+- [فرایند اعتبارسنجی منابع](docs/audit/source-verification-protocol.md) و [وابستگی‌های تکمیلی](docs/audit/dependency-review.md)
+
+این نگاشت نشان‌دهنده مطالعه کامل منابع یا تست سازگاری نیست؛ وضعیت هر منبع در registry ثبت شده است.
