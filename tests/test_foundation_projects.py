@@ -1,3 +1,4 @@
+from contextlib import closing
 import unittest
 import sqlite3
 import tempfile
@@ -54,7 +55,7 @@ class PromptBenchTests(unittest.TestCase):
 
 class ToolPilotTests(unittest.TestCase):
     def test_role_approval_and_idempotency(self):
-        with sqlite3.connect(":memory:") as db:
+        with closing(sqlite3.connect(":memory:")) as db, db:
             init_db(db)
             task=add_task(db,"Write tests")
             self.assertEqual(complete_task(db,task,role="viewer",approved=True),"forbidden")
@@ -67,7 +68,7 @@ class ToolPilotTests(unittest.TestCase):
     def test_file_persistence(self):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/"tasks.db"
-            with sqlite3.connect(path) as db:
+            with closing(sqlite3.connect(path)) as db, db:
                 init_db(db); add_task(db,"Review")
-            with sqlite3.connect(path) as db:
+            with closing(sqlite3.connect(path)) as db, db:
                 self.assertEqual(list_tasks(db)[0]["title"],"Review")
