@@ -100,6 +100,12 @@
       ]
     },
     {
+      "type": "code",
+      "title": "محاسبه دستی RRF",
+      "code": "a = [\"returns\",\"refunds\",\"shipping\"]\nb = [\"refunds\",\"warranty\",\"returns\"]\nassert rrf([a,b], 1) == [\"refunds\"]",
+      "body": "ترکیب رتبه‌ها بدون یکسان‌سازی score خام."
+    },
+    {
       "type": "bullets",
       "title": "تمرین",
       "items": [

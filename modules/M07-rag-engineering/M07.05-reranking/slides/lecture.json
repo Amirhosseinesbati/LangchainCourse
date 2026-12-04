@@ -101,6 +101,12 @@
       ]
     },
     {
+      "type": "code",
+      "title": "محاسبه MaxSim و سقف recall",
+      "code": "q = [[1.,0.],[0.,1.]]\nassert maxsim(q, [[1.,0.],[0.,1.]]) == 2\nassert maxsim(q, [[1.,0.]]) == 1",
+      "body": "این هندسه دستی خروجی ColBERT نیست."
+    },
+    {
       "type": "bullets",
       "title": "تمرین",
       "items": [

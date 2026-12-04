@@ -16,6 +16,10 @@ The runnable engine displays exact evidence excerpts, not generated paraphrases.
 ## First observed verification and follow-up
 
 - M06 follow-up integration run 47404580173 succeeded (eight kernels, four integration tests including real PGVectorStore CRUD). Live M06 gates and visual review remain open.
-- M07 RED 47405390099 failed before module creation; GREEN 47406450036 succeeded on Python 3.12 and 3.13 (112 tests on each, 111 pass and one pre-existing skip). All five M07 tests passed. M07 isolated kernel and editable media job 145298121287 on 47406436022 passed all nine notebooks; paid/network cells skipped as designed. Published initial media commit 67d3a92be5d05a5ebd1ae197dbe77e406888ebaf.
+- M07 RED 47405390099 failed before module creation; GREEN 47406450036 succeeded on Python 3.12 and 3.13 (112 tests on each, 111 pass and one pre-existing skip). All five M07 tests passed. M07 isolated kernel and editable media job 145298121287 on 47406436022 passed all nine notebooks; paid/network cells skipped as designed. Media generation succeeded in run 47406435989 but publication failed its fast-forward guard when a concurrent extractive-answer commit 67d3a92b advanced the branch. M07 binaries were not present in the tree. Re-trigger publication with updated notes; do not force push.
 - Follow-up adds SQLite cleanup, citation provenance result and tests for project notebook, citation offsets and real PostgreSQL RAG boundary. Fixture generator is test-only; no semantic score claimed. New test-first commit 83744c450622c2d327a0f001d685e0477678bf04 and subsequent implementation require their own CI evidence.
 - No Freeze: live paid provider, local cross-encoder/weights, independent quality dataset, source and visual QA, and teacher acceptance still pending.
+
+## Editorial follow-up
+
+Added nine worked examples and code excerpts in handouts, three code slides, and a bounded live self-corrective grade/rewrite/generate/answer-grade lab (maximum five model invocations; no web search). The examples remain pedagogical, not paper replications. Re-render and inspect media; verify latest CI and database test separately. Paid model cells remain unexecuted.

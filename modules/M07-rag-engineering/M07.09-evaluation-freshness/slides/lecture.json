@@ -109,6 +109,12 @@
       ]
     },
     {
+      "type": "code",
+      "title": "ارزیابی و اثر نسخه",
+      "code": "assert ndcg([\"a\",\"b\"], {\"a\":3,\"b\":1}) == 1\nassert latest(records, 2)[0][\"version\"] == 2\nassert latest(records, 3) == []",
+      "body": "تغییر نسخه یک آزمون جدا از کیفیت شباهت است."
+    },
+    {
       "type": "bullets",
       "title": "تمرین",
       "items": [

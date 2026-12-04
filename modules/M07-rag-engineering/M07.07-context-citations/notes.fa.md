@@ -43,3 +43,17 @@ extractive compression جمله یا span اصلی را نگه می‌دارد �
 - از حذف بی‌صدا یا بریده‌شدن شاهد اجتناب کنید؛ نتیجه خالی abstain است.
 - validator substring فقط نقل را کنترل می‌کند، نه صحت claim.
 - نسخه در retrieval scope تعیین و با source ثبت شود؛ تعارض را پنهان نکنید.
+
+## مثال حل‌شده: اعتبار ارجاع و محدودیت validator
+
+اگر بودجه کمتر از طول کامل شاهد باشد، pack آن را حذف می‌کند نه اینکه نقل ناقص بسازد. compression استخراجی span و offset اصلی را ثبت می‌کند. در پروژه پایدار، quote_start و quote_end نسبت به متن استخراج‌شده section و locator آن‌اند، نه بایت‌های PDF. با quote واقعی و claim نادرست، validator هنوز می‌تواند قبول کند؛ سنجش entailment باید جدا باشد. پروژه اجرایی به نقل دقیق محدود است.
+
+قطعه منتخب برای مرور (بخش‌های قبلی نوت‌بوک را ابتدا اجرا کنید):
+
+```python
+ctx = pack([by_id["returns"]], 500)
+assert pack(ctx, 1) == []
+assert validate(valid, ctx) == valid
+```
+
+بودجه نویسه در این درس proxy است، نه token count.

@@ -45,3 +45,16 @@ role فقط‌خواندنی، limit، timeout، schema محدود، RLS و کن
 - اولی structured و دومی document است؛ ambiguity ممکن است نیاز clarification داشته باشد.
 - از placeholder استفاده کنید؛ جدول و دستور ثابت است.
 - مدل فقط schema مجاز تولید می‌کند و tenant از caller می‌آید.
+
+## مثال حل‌شده: SQL پارامتری و جداسازی tenant
+
+جدول آزمایش سه سفارش دارد: tenant a یک paid با مبلغ 100 و یک pending با مبلغ 50 و tenant b یک paid با مبلغ 999. برای پرسش مجموع سفارش paid در tenant a، plan مسیر sum_orders و status paid دارد و مقدار 100 برمی‌گردد. نام tenant هرگز از مدل استخراج نمی‌شود. رشته شبیه SQL injection که به پارامتر tenant داده شود، با هیچ ردیفی منطبق نیست. این کنترل به‌تنهایی جای RLS و authentication را نمی‌گیرد.
+
+قطعه منتخب برای مرور (بخش‌های قبلی نوت‌بوک را ابتدا اجرا کنید):
+
+```python
+plan = Plan(route="sum_orders", status="paid")
+assert execute_plan(plan, "a", "") == 100
+```
+
+SQL واقعی SQLite؛ route و status از allowlist. پیش از سلول cleanup اجرا شود.
