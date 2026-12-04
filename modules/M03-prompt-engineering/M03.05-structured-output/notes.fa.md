@@ -79,7 +79,7 @@ for raw in ['{"category":"other","urgent":"false"}',
 
 ### دو درخواست واقعی
 
-مدل و پرسش یکسان هستند؛ فقط response_format تغییر می‌کند. اگر قابلیت schema پشتیبانی نشود، خطای واقعی را ثبت کنید.
+پرسش نمونه «رمز ورودم را فراموش کرده‌ام و فوری نیست» است. جزوه متن انگلیسی و نوت‌بوک متن فارسی همین تیکت را نشان می‌دهد. در هر آزمایش مدل و متن ثابت‌اند و فقط response_format عوض می‌شود. در صورت خطای سازگاری schema، پاسخ واقعی سرویس را ثبت کنید.
 
 ```python
 instruction = (
@@ -88,7 +88,7 @@ instruction = (
 )
 messages = [
     {"role": "system", "content": instruction},
-    {"role": "user", "content": "رمز ورود را فراموش کرده‌ام؛ فوری نیست."},
+    {"role": "user", "content": "I forgot my password. It is not urgent."},
 ]
 expected_category, expected_urgent = "technical", False
 for label, params in [

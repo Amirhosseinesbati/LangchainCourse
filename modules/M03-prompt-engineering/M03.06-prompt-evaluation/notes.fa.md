@@ -92,8 +92,14 @@ predictions = {}
 for name, prompt in prompts.items():
     predicted = []
     for text, label in dataset:
-        answer, usage = ask([{"role":"system","content":prompt},{"role":"user","content":text}], limit=30)
-        predicted.append(answer if answer in {"billing","technical","other"} else None)
+        answer, usage = ask([
+            {"role": "system", "content": prompt},
+            {"role": "user", "content": text},
+        ], limit=30)
+        predicted.append(
+            answer if answer in {"billing", "technical", "other"}
+            else None
+        )
         print(name, text, label, predicted[-1], "usage:", usage)
     predictions[name] = predicted
     print(name, "accuracy", accuracy(truth,predicted))
