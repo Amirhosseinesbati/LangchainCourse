@@ -1,0 +1,1 @@
+- [مستند رسمی](https://py.sdk.modelcontextprotocol.io/v2/migration/)؛ قرارداد نسخهٔ آموزش. تاریخ مرور: ۲۰۲۶/۱۲/۰۵.

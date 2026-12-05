@@ -353,6 +353,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default="build/published")
     parser.add_argument("--expected-count", type=int)
+    parser.add_argument("--module", choices=[f"M{i:02d}" for i in range(1,22)],
+                        help="Build just one module without changing the course-wide default")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     out = Path(args.out).resolve()
@@ -361,7 +363,9 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     if "vazirmatn" not in subprocess.check_output(["fc-match", "-f", "%{family}", FONT], text=True).lower():
         raise SystemExit("Install Vazirmatn before building")
-    units = sorted(p.parent for p in (root/"modules").glob("M*/M*.*/notes.fa.md"))
+    pattern = (f"{args.module}-*/{args.module}.*/notes.fa.md" if args.module
+               else "M*/M*.*/notes.fa.md")
+    units = sorted(p.parent for p in (root/"modules").glob(pattern))
     if not units or (args.expected_count is not None and len(units) != args.expected_count):
         raise SystemExit(f"Unexpected unit count: {len(units)}")
     records = []

@@ -1,0 +1,2 @@
+- [مستند رسمی](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization)؛ قرارداد نسخهٔ آموزش. تاریخ مرور: ۲۰۲۶/۱۲/۰۵.
+- [انتقال Streamable HTTP](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports).

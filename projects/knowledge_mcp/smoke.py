@@ -13,7 +13,7 @@ async def check():
                                  args=["-I", str(Path(__file__).with_name("server.py").resolve())],
                                  env={"PYTHONUTF8":"1"})
     async with stdio_client(proc) as (read, write):
-        async with ClientSession(read, write) as session:
+        async with ClientSession(read, write, read_timeout_seconds=5) as session:
             initialized = await session.initialize()
             assert initialized.server_info.name == "Course Knowledge"
             tools = await session.list_tools()

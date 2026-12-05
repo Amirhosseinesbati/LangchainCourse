@@ -1,0 +1,2 @@
+- [مستند رسمی](https://docs.ag-ui.com/concepts/events)؛ قرارداد نسخهٔ آموزش. تاریخ مرور: ۲۰۲۶/۱۲/۰۵.
+- [وضعیت ادغام ACP از بنیاد لینوکس](https://lfaidata.foundation/communityblog/2025/08/29/acp-joins-forces-with-a2a-under-the-linux-foundations-lf-ai-data/).
