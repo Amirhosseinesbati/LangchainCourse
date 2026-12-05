@@ -1,0 +1,199 @@
+{
+  "design": "editorial-v4",
+  "status": "draft",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M13.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M13-deep-agents/M13.01-harness/notes.fa.md": "7057e0664db69e585610b01383ef943eb7f2eef6c994b517a1f22acb34f1210a",
+        "modules/M13-deep-agents/M13.01-harness/references.md": "09a8f04cc0fcaa7bc76e949f37ca3a7d8dd7f0195c15a7afb11a60b977e27148",
+        "modules/M13-deep-agents/M13.01-harness/slides/lecture.json": "48fa8a5a39f8ac498af3fa3397de9905d13ec4faf7664aed202f50eb6761588f"
+      },
+      "files": {
+        "modules/M13-deep-agents/M13.01-harness/notes.fa.pdf": {
+          "sha256": "6f1bf362bb084dac409efe0fee75bd53903c339bd47a7bc8909f20d48945caea",
+          "bytes": 87588
+        },
+        "modules/M13-deep-agents/M13.01-harness/slides/lecture.pptx": {
+          "sha256": "9b21f684f950185cf7c4de3d511d0b04e39d8f1fc6f37a0fe329681a2444512e",
+          "bytes": 34755
+        },
+        "modules/M13-deep-agents/M13.01-harness/slides/lecture.pdf": {
+          "sha256": "582d4497fd85847d7983b2334e2539d1c5918b070f2719aa3e1d9f247e75e846",
+          "bytes": 80385
+        }
+      }
+    },
+    {
+      "id": "M13.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M13-deep-agents/M13.02-planning-checkpoint/notes.fa.md": "ee8de23346aff2d6d5d13da815010b56367ac1d2feb92e961c46eb801129735e",
+        "modules/M13-deep-agents/M13.02-planning-checkpoint/references.md": "7c4e2b8e6dc885e7530e42fb1c44024307ba3a65922052770c9679a9fc0c3930",
+        "modules/M13-deep-agents/M13.02-planning-checkpoint/slides/lecture.json": "6274d3362523852cfad4357e379e1cdb20b97025a78019f0715c22dd1761d08c"
+      },
+      "files": {
+        "modules/M13-deep-agents/M13.02-planning-checkpoint/notes.fa.pdf": {
+          "sha256": "770c6b8d41c904c61b149b01ba5e13b9c749ff3d011d3a57709d90885094c73a",
+          "bytes": 89580
+        },
+        "modules/M13-deep-agents/M13.02-planning-checkpoint/slides/lecture.pptx": {
+          "sha256": "f794263ec7285eed6eb6fefeb482cd46cd25d7fd0061f3b1a172d85002fffacd",
+          "bytes": 34784
+        },
+        "modules/M13-deep-agents/M13.02-planning-checkpoint/slides/lecture.pdf": {
+          "sha256": "aa07a29cae48f26c4cc027810fa578333fc193bc144565f479c9179d15790171",
+          "bytes": 80515
+        }
+      }
+    },
+    {
+      "id": "M13.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M13-deep-agents/M13.03-backends-offloading/notes.fa.md": "e2af9b0c5ac013e6499871c8cb39660c144ce143f23f315c5f9d7bc66b796a78",
+        "modules/M13-deep-agents/M13.03-backends-offloading/references.md": "029880d4f43ec1988cfc321f0ec17c6cbc21008b65dc99e87a870e5931578f6c",
+        "modules/M13-deep-agents/M13.03-backends-offloading/slides/lecture.json": "563207e95fb5ecf51fc1c7fd15c5603330f46632f71f32481cfd15a7188ab811"
+      },
+      "files": {
+        "modules/M13-deep-agents/M13.03-backends-offloading/notes.fa.pdf": {
+          "sha256": "b7f5bd62bca3ad7bbccb4d2776193d3edc4b3c1c1da022dd3729db67b4a54f48",
+          "bytes": 87041
+        },
+        "modules/M13-deep-agents/M13.03-backends-offloading/slides/lecture.pptx": {
+          "sha256": "e6a2163121082e6fa939f3a80ba5198c7c04015d37b5b096904f41edf83e7789",
+          "bytes": 34774
+        },
+        "modules/M13-deep-agents/M13.03-backends-offloading/slides/lecture.pdf": {
+          "sha256": "952f75b71460c6d640e0486336733f39c5f6235bc3bdea35f560b2fede6ec399",
+          "bytes": 80933
+        }
+      }
+    },
+    {
+      "id": "M13.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M13-deep-agents/M13.04-sandbox-interpreter/notes.fa.md": "1bfbec83f6e9ff9c8ceac592355ca310a56973961ab35a70aee6a82b27680311",
+        "modules/M13-deep-agents/M13.04-sandbox-interpreter/references.md": "7abf8f6bddc1f696489a7975b2f6820bf376348fd664bdd8008d7e29b68110e8",
+        "modules/M13-deep-agents/M13.04-sandbox-interpreter/slides/lecture.json": "8f2bae0fe5f242e794d8d2d220b4ec1d424a171d9358f7d34cfe7a24e96aa638"
+      },
+      "files": {
+        "modules/M13-deep-agents/M13.04-sandbox-interpreter/notes.fa.pdf": {
+          "sha256": "aa3af16d17b5e36f2dd3ed16bd6a8ef73932a55aaf9a1a50acccfdaa7f4aa339",
+          "bytes": 87852
+        },
+        "modules/M13-deep-agents/M13.04-sandbox-interpreter/slides/lecture.pptx": {
+          "sha256": "b1b9731d2f5ed98e823aee92de5e178c22b58c22e6d44a20b764924a7a807c11",
+          "bytes": 34816
+        },
+        "modules/M13-deep-agents/M13.04-sandbox-interpreter/slides/lecture.pdf": {
+          "sha256": "c4be7e3737448c531afc3114040a5c066f7ba9c9d728c306582de7823a963abd",
+          "bytes": 79804
+        }
+      }
+    },
+    {
+      "id": "M13.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M13-deep-agents/M13.05-skills-memory-profiles/notes.fa.md": "dec9264ae760d7621b7d79ddda72e6822ba0f20372e89b816287ac2ec711ebcc",
+        "modules/M13-deep-agents/M13.05-skills-memory-profiles/references.md": "53956796a46b66f3d22506b44770d5cf284cd591bd5806dde2c94f97e19ae9f8",
+        "modules/M13-deep-agents/M13.05-skills-memory-profiles/slides/lecture.json": "e6b5d7cb31104f077338c183110a44e37f3bd84533b3ddcd8cfda23e95cbed0f"
+      },
+      "files": {
+        "modules/M13-deep-agents/M13.05-skills-memory-profiles/notes.fa.pdf": {
+          "sha256": "6917811002b52eaadba89f9de7b58a8ccff89ccce556402d1e2fb5fbda6634a5",
+          "bytes": 93636
+        },
+        "modules/M13-deep-agents/M13.05-skills-memory-profiles/slides/lecture.pptx": {
+          "sha256": "3a681b193ff96707744602f0285392e49175e3fef2b55c2711a70cc2950891eb",
+          "bytes": 34802
+        },
+        "modules/M13-deep-agents/M13.05-skills-memory-profiles/slides/lecture.pdf": {
+          "sha256": "4b23eb48b162aa4d410d80db8f80f4383ba14403a30e1c696cb46749e3e3cf3a",
+          "bytes": 82868
+        }
+      }
+    },
+    {
+      "id": "M13.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M13-deep-agents/M13.06-subagents/notes.fa.md": "fc2256f679bcb517ddd47e49a3e8791178d7c2b2bc7bb88f534aad68d57fcafb",
+        "modules/M13-deep-agents/M13.06-subagents/references.md": "cf42486cf5040faa5f4d571240e865ee48e89961427b5fe69ca17dd23f0b4ea0",
+        "modules/M13-deep-agents/M13.06-subagents/slides/lecture.json": "5af87e61cbc6135cc11cb81f741b4b056223c38c298eaf53730bb128484339b1"
+      },
+      "files": {
+        "modules/M13-deep-agents/M13.06-subagents/notes.fa.pdf": {
+          "sha256": "75de52abdce20aaba996ce41325931b89005fe72cf937a9cb1d360cd5aac867f",
+          "bytes": 89749
+        },
+        "modules/M13-deep-agents/M13.06-subagents/slides/lecture.pptx": {
+          "sha256": "67cc45daba77063e32870d22e7d36974a1eca3ebcff3a1a08ac71e8b4d3d7899",
+          "bytes": 34788
+        },
+        "modules/M13-deep-agents/M13.06-subagents/slides/lecture.pdf": {
+          "sha256": "76a090b1cd182bd3b911bfc166942c9595b96cd92996db94d3a3eccac0ac14ff",
+          "bytes": 81522
+        }
+      }
+    },
+    {
+      "id": "M13.07",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M13-deep-agents/M13.07-steering-recovery/notes.fa.md": "baa852a4ea9b5e3454f41c1c8ad66cbeffa660297eddd22de3d7ced6753f4592",
+        "modules/M13-deep-agents/M13.07-steering-recovery/references.md": "609fd8f38d7b556347da97a3b772a2ccc846ebd31edd78715815aca961e8aa7c",
+        "modules/M13-deep-agents/M13.07-steering-recovery/slides/lecture.json": "f80a36fe8d2ad788bb1f8d32eef2a79fd597dea87cec24aed0ce985ad1d859a6"
+      },
+      "files": {
+        "modules/M13-deep-agents/M13.07-steering-recovery/notes.fa.pdf": {
+          "sha256": "fe0c1943645f3c197325f741fb6a9ff8416e4e0a5e62fc13002f85a59bf0fbef",
+          "bytes": 88906
+        },
+        "modules/M13-deep-agents/M13.07-steering-recovery/slides/lecture.pptx": {
+          "sha256": "dae1b946a9ca409f2f9e83a4ca452379c3b9b727f27a4ec104c31d5292963ade",
+          "bytes": 34837
+        },
+        "modules/M13-deep-agents/M13.07-steering-recovery/slides/lecture.pdf": {
+          "sha256": "0b5af896ba951f255dc85e9094e96f86abd00f83ece36e4159f23ab6ca4ac9fb",
+          "bytes": 81020
+        }
+      }
+    },
+    {
+      "id": "M13.08",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M13-deep-agents/M13.08-deep-research-deployment/notes.fa.md": "685bbb52d2667c0aa40c68f734fde80ec59506d5092491b52f4510eb6e34acd1",
+        "modules/M13-deep-agents/M13.08-deep-research-deployment/references.md": "09a8f04cc0fcaa7bc76e949f37ca3a7d8dd7f0195c15a7afb11a60b977e27148",
+        "modules/M13-deep-agents/M13.08-deep-research-deployment/slides/lecture.json": "26c6f17b195ae37db9da71f9ffdd6352cc1c9ae1d97c4a844a855fec00cc81d8"
+      },
+      "files": {
+        "modules/M13-deep-agents/M13.08-deep-research-deployment/notes.fa.pdf": {
+          "sha256": "ba86d84a416d20ff1bb9f3b9d21624741c2f9fc745b57ad4120069cfa9001d9e",
+          "bytes": 87405
+        },
+        "modules/M13-deep-agents/M13.08-deep-research-deployment/slides/lecture.pptx": {
+          "sha256": "2d6438398a5117b24b0ab562474f49f18163e4dbb819d9d11ae95095d204e1de",
+          "bytes": 34806
+        },
+        "modules/M13-deep-agents/M13.08-deep-research-deployment/slides/lecture.pdf": {
+          "sha256": "6bd565e840a5bb0016fc71cbd1f6c11dbd9923a9ae31ee5770a71ce44a0a163d",
+          "bytes": 81311
+        }
+      }
+    }
+  ]
+}

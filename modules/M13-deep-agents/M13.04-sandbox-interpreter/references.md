@@ -1,0 +1,1 @@
+- [مستند رسمی LangChain](https://docs.langchain.com/oss/python/deepagents/sandboxes)، همراه با آزمون قرارداد در نسخهٔ قفل‌شده. تاریخ مرور: ۲۰۲۶/۱۲/۰۵.

@@ -1,0 +1,2 @@
+- [مستند رسمی LangChain](https://docs.langchain.com/oss/python/deepagents/skills)، همراه با آزمون قرارداد در نسخهٔ قفل‌شده. تاریخ مرور: ۲۰۲۶/۱۲/۰۵.
+- [مستند profile](https://docs.langchain.com/oss/python/deepagents/profiles)؛ APIهای آزمایشی را جداگانه بررسی کن.
