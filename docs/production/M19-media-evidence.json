@@ -1,0 +1,207 @@
+{
+  "status": "draft",
+  "design": "editorial-v4",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M19.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M19-deployment/M19.01-fastapi-contract/notes.fa.md": "bebce4edde64d29a1e761128771b7814ce127cc4871ca4eb0ea7c0958cead1df",
+        "modules/M19-deployment/M19.01-fastapi-contract/references.md": "e32905d419535fe116bd602eb7d402e08b6da61c8285467b1a73cb056eef4942",
+        "modules/M19-deployment/M19.01-fastapi-contract/slides/lecture.json": "aa0079dea2e819ef82dba0ca7eeda82e33f5494d91ac52aa3f1779dde4c4b997"
+      },
+      "files": {
+        "modules/M19-deployment/M19.01-fastapi-contract/notes.fa.pdf": {
+          "sha256": "f2a50ae2b5021f624daabc986ed889108c5c20c3aad0a647c4870032491b74b1",
+          "bytes": 81037
+        },
+        "modules/M19-deployment/M19.01-fastapi-contract/slides/lecture.pptx": {
+          "sha256": "4e1924257787f6d2e6399b918ba1975b64f17c3db29e38bf651f80a34c844704",
+          "bytes": 34746
+        },
+        "modules/M19-deployment/M19.01-fastapi-contract/slides/lecture.pdf": {
+          "sha256": "56770fd956018f2f81c998f272ca0a0f72d87f0aa61b15d2d0df24986b2b5dbb",
+          "bytes": 79407
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M19.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M19-deployment/M19.02-docker-boundaries/notes.fa.md": "8c20c2b712a30f4fc70c674aa089f1cda5f562c9f111bc06680b513ddc3a2d6b",
+        "modules/M19-deployment/M19.02-docker-boundaries/references.md": "97926e424234baef5692dd1d8ac85f07fe4cea25af84b802fed90129f5af3614",
+        "modules/M19-deployment/M19.02-docker-boundaries/slides/lecture.json": "5a2abc96f828d04b89a6e7a97d89f8a417794ccd70868c111d9d1f16f29d15f1"
+      },
+      "files": {
+        "modules/M19-deployment/M19.02-docker-boundaries/notes.fa.pdf": {
+          "sha256": "7c3b494a86a280404d25bad5969dd73f738072e209ac981e7f002ba18c9cddff",
+          "bytes": 86754
+        },
+        "modules/M19-deployment/M19.02-docker-boundaries/slides/lecture.pptx": {
+          "sha256": "b4ff3be893cd2f48800dc78d4dc362ce4c7892f50cab9098cd9760ab49a34ea3",
+          "bytes": 34774
+        },
+        "modules/M19-deployment/M19.02-docker-boundaries/slides/lecture.pdf": {
+          "sha256": "2443bb5d6a97b45ce41daafbb13f9f4251e9ed6683fa05d0d73d9b5b6c07c1a3",
+          "bytes": 82973
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M19.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M19-deployment/M19.03-state-and-cache/notes.fa.md": "ae1e6792fb163dd3a8984a4c5909e517ffce008ef8fbe962767dfd4b4dc9a0ca",
+        "modules/M19-deployment/M19.03-state-and-cache/references.md": "65d482cc969ded658d73851ef1ac0da12dab2245816edbb9f28f0657563e880e",
+        "modules/M19-deployment/M19.03-state-and-cache/slides/lecture.json": "5bdc706d285af175c52d5d1b4f42bdf881faa14e23a17410ca7dede244c8e35f"
+      },
+      "files": {
+        "modules/M19-deployment/M19.03-state-and-cache/notes.fa.pdf": {
+          "sha256": "f25709051203e6421b3aab38608d1c3fafe6813a9bb7242b1d16ffbe9881b061",
+          "bytes": 86101
+        },
+        "modules/M19-deployment/M19.03-state-and-cache/slides/lecture.pptx": {
+          "sha256": "61d4acebd08502df8c5c5735dc31e4f78d2749246589e3b5320f7859c1974f43",
+          "bytes": 34775
+        },
+        "modules/M19-deployment/M19.03-state-and-cache/slides/lecture.pdf": {
+          "sha256": "386984641bece749cdcad2ad3bcaa3db675fcec216bd8cef8672e1a84ebd366d",
+          "bytes": 81525
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M19.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M19-deployment/M19.04-workers-idempotency/notes.fa.md": "96dcbfe67a6a624fb06d6f78aae29b6ffbbc6b5474eea26070a4e4bebaab0b09",
+        "modules/M19-deployment/M19.04-workers-idempotency/references.md": "ed0a0c3d23e40b5789d6f34ded9ba2d544cc8dda7151e1c0288bd1fe0a385610",
+        "modules/M19-deployment/M19.04-workers-idempotency/slides/lecture.json": "04fd02fe6a70798422957713faa4152f6bb922aca568186d91eaeb7b15aecfc0"
+      },
+      "files": {
+        "modules/M19-deployment/M19.04-workers-idempotency/notes.fa.pdf": {
+          "sha256": "f11061afb5bb86c8f15695b44bf20475ab94e5f3055b9d5d4f7fcfd15b7a5d9f",
+          "bytes": 81283
+        },
+        "modules/M19-deployment/M19.04-workers-idempotency/slides/lecture.pptx": {
+          "sha256": "7e0166ca03486d8fb9664e26f0d42eb3b77db2df7fcee18a96b54350188d0f4b",
+          "bytes": 34716
+        },
+        "modules/M19-deployment/M19.04-workers-idempotency/slides/lecture.pdf": {
+          "sha256": "c9c6ad4a334ff36e8d8eb90fe95f3bd32ccf8a0efe0c496a5929a79ff920cbfd",
+          "bytes": 78938
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M19.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M19-deployment/M19.05-agent-server-contract/notes.fa.md": "3ed9bad85e5b82110002ab90c1c892a0d35391ea24801ca47016ececc0c72975",
+        "modules/M19-deployment/M19.05-agent-server-contract/references.md": "eca0d14cc4cdd4156204a097e2501baed0e59b884198689b77d2b68aedb3683f",
+        "modules/M19-deployment/M19.05-agent-server-contract/slides/lecture.json": "e14c683d73c02d672a43c900f357efea470c45fc443950cece9b4169cf2b403a"
+      },
+      "files": {
+        "modules/M19-deployment/M19.05-agent-server-contract/notes.fa.pdf": {
+          "sha256": "c6e7bfe179c9bb962d14ab509e6ed7ea92777bb3f2b8de6e94e10a201b9cd8ec",
+          "bytes": 87786
+        },
+        "modules/M19-deployment/M19.05-agent-server-contract/slides/lecture.pptx": {
+          "sha256": "fdb756d784b12c3dd971173b5855f5076206af785516c7e3e924dc2ad28c68c8",
+          "bytes": 34787
+        },
+        "modules/M19-deployment/M19.05-agent-server-contract/slides/lecture.pdf": {
+          "sha256": "b84d44fd3bcab18f60216d3ff69c060c8ca6139378fa6941a0d0f3ca0b6fa3f3",
+          "bytes": 82236
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M19.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M19-deployment/M19.06-deployment-rollbacks/notes.fa.md": "12bf87d10ad92f9a04c572204333ba7827a9cd0930b5f5569b34d47b63673179",
+        "modules/M19-deployment/M19.06-deployment-rollbacks/references.md": "544305bdadd5a5a47e711bcf6bd37621634fa504bea694b2412724f0fd6f7eb2",
+        "modules/M19-deployment/M19.06-deployment-rollbacks/slides/lecture.json": "e3168d6cfe64c9a06f4315beef330ffb06e4f37871a1b1628fc7963106ffaf59"
+      },
+      "files": {
+        "modules/M19-deployment/M19.06-deployment-rollbacks/notes.fa.pdf": {
+          "sha256": "e273366e1d92c20aff620dec8c0f8ea3026dcf66e9f81b346877ffea9caaf82c",
+          "bytes": 82938
+        },
+        "modules/M19-deployment/M19.06-deployment-rollbacks/slides/lecture.pptx": {
+          "sha256": "09a45a2f8ed5d065647eda91c8c190933efe1531f871df5e8ff39ceb1ecfdb5c",
+          "bytes": 34789
+        },
+        "modules/M19-deployment/M19.06-deployment-rollbacks/slides/lecture.pdf": {
+          "sha256": "8c7f8046373a35ad5eaf19cb8be499879ac3e4f05bfea9c77bf9c34e5dd739a5",
+          "bytes": 81748
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M19.07",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M19-deployment/M19.07-bounded-load/notes.fa.md": "72b49e2b934721cc50cf4ef631295f5be3570a3d6934d98caf1a0c9165325b59",
+        "modules/M19-deployment/M19.07-bounded-load/references.md": "917892a048c5ca40d6f1560e2490764cbb5e4d1738a324eab9ae44b577e1e855",
+        "modules/M19-deployment/M19.07-bounded-load/slides/lecture.json": "5021e366caa8c752acf7fbc93a39ff3b882d0b15299677add3e0b73526cb455a"
+      },
+      "files": {
+        "modules/M19-deployment/M19.07-bounded-load/notes.fa.pdf": {
+          "sha256": "1bd6bedb551db8adf2c43d4a19d17b2099493dd550cebdd657d90fb49065e9b1",
+          "bytes": 81932
+        },
+        "modules/M19-deployment/M19.07-bounded-load/slides/lecture.pptx": {
+          "sha256": "a6d313dbc6bdca81e4e6816d9cd057a7137ce41f6ddbd35c8f82bf170f5cf3cd",
+          "bytes": 34765
+        },
+        "modules/M19-deployment/M19.07-bounded-load/slides/lecture.pdf": {
+          "sha256": "10a6c7fcc9fdb595c8d2c66c2309468c491de969ad5fc2ca1400e160c96beae3",
+          "bytes": 80119
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M19.08",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M19-deployment/M19.08-restore-evidence/notes.fa.md": "7a52afb5560217c69ca5f61104e11d2561caa385057ab59584c7e9feabd8db76",
+        "modules/M19-deployment/M19.08-restore-evidence/references.md": "d8fb42096d17b49fa79fedd8c757bd88f9f4e2f3ff288e74757ae5f9feb3d123",
+        "modules/M19-deployment/M19.08-restore-evidence/slides/lecture.json": "36507ce4ecd1f3be06253e80655c9b80049c85aa8695a83dc1e8649a6bad3b6d"
+      },
+      "files": {
+        "modules/M19-deployment/M19.08-restore-evidence/notes.fa.pdf": {
+          "sha256": "65266395411a84d5580b3e208bea4e580a2616a4c26fbd9f1daefb1e88d5d5bb",
+          "bytes": 82305
+        },
+        "modules/M19-deployment/M19.08-restore-evidence/slides/lecture.pptx": {
+          "sha256": "969ca68a467555c0a4ee98f97876d88d8d5af105bf53da02aabfb29a38e3463a",
+          "bytes": 34797
+        },
+        "modules/M19-deployment/M19.08-restore-evidence/slides/lecture.pdf": {
+          "sha256": "8580fd40a65c8a2637b280b4bcc02d98772a6b772e2361fdf46d7e9851a89e09",
+          "bytes": 82235
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    }
+  ]
+}

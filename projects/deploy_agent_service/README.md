@@ -7,3 +7,15 @@ python -m unittest discover -s tests -p test_m19_deploy_seed.py -v
 ```
 
 این نسخه نه worker دارد، نه شبکه و نه استقرار. شناسهٔ tenant باید در سرویس واقعی از هویت بررسی‌شده بیاید؛ فیلد اظهارشدهٔ درخواست کافی نیست.
+
+## اجرای مسیر M19
+
+[محیط نسخه‌دار M19](../../environments/m19/README.md) را نصب کن و از ریشهٔ مخزن `python -m scripts.check_m19_api` را اجرا کن. مسیر ۲۰۲، تکرار همان درخواست، تضاد شناسه، ظرفیت، اعتبارسنجی بدنه و نتیجهٔ پردازش را در فرایند محلی می‌بینی. کارگر فقط الگوی ساختگی را به نتیجهٔ ساختگی تبدیل می‌کند. API هویت واقعی ندارد و به tenant ثابت آموزشی محدود است.
+
+برای تمرین دستی روی loopback، فقط یک مسیر فایل تازه و قابل نوشتن برای `COURSE_DB` بده و اجرا کن:
+
+```bash
+COURSE_DB="./m19-demo.sqlite" uvicorn projects.deploy_agent_service.api:app_factory --factory --host 127.0.0.1 --port 8000
+```
+
+PowerShell: `$env:COURSE_DB = "./m19-demo.sqlite"` را در یک خط و دستور uvicorn را در خط بعد اجرا کن. Dockerfile و Compose از ریشه با `docker compose -f projects/deploy_agent_service/compose.yaml` استفاده می‌شوند؛ ابتدا `config` و سپس، در دستگاه مجاز و دارای Docker، `up --build` و بررسی سلامت. daemon و کانتینر در محیط سازنده آزموده نشده‌اند. برای API پایه فقط وضعیت alive داریم، نه تضمین readiness همهٔ وابستگی‌ها. از فایل قدیمی seed برای schema جدید استفاده نکن؛ migration نسخهٔ واقعی بخشی از یکپارچه‌سازیِ جداست.
