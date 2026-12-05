@@ -1,0 +1,4 @@
+# M15 optional UI and notebook environment
+streamlit==1.68.0
+nbformat
+ipykernel
