@@ -1,0 +1,157 @@
+{
+  "status": "draft",
+  "design": "editorial-v4",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M17.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M17-agentops/M17.01-signals-correlation/notes.fa.md": "e2a9db60f842aab5af0d05c76312c71fc79c1abce26accf9242c0bb319139e50",
+        "modules/M17-agentops/M17.01-signals-correlation/references.md": "0577bc64cab2584f07c68d9fc972e6b71647525fdd061e24c35098a478d04071",
+        "modules/M17-agentops/M17.01-signals-correlation/slides/lecture.json": "b995f36773bb15a354a627b85c65403f37d041896a5d34a2472b3d186ebec486"
+      },
+      "files": {
+        "modules/M17-agentops/M17.01-signals-correlation/notes.fa.pdf": {
+          "sha256": "7b0e018157c119a14153a928c8ef03a34da647a79542618696d1bf7cc26b3300",
+          "bytes": 82680
+        },
+        "modules/M17-agentops/M17.01-signals-correlation/slides/lecture.pptx": {
+          "sha256": "2610739ea6405b69b738105a51f7bef5a9ba1782f4537c8f6b014b6e30e4bbfe",
+          "bytes": 34859
+        },
+        "modules/M17-agentops/M17.01-signals-correlation/slides/lecture.pdf": {
+          "sha256": "8f290c8ac009376fc30559ba1d73ca7430a1676d02e3424c7675e2acf6f34b82",
+          "bytes": 80849
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M17.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M17-agentops/M17.02-langsmith-local/notes.fa.md": "3196a5a0583700b66432109669bf20b5c9932baebd010f941d789554ecd44ebd",
+        "modules/M17-agentops/M17.02-langsmith-local/references.md": "2dce49ed33a2852f94d951a9992c03093071cfd9dfc57beb41d973f3ae6434c2",
+        "modules/M17-agentops/M17.02-langsmith-local/slides/lecture.json": "e1eb7004f0c26729a3d262674c2a8da3c44a45ea4dd3467fbf85e90d0a1f90fc"
+      },
+      "files": {
+        "modules/M17-agentops/M17.02-langsmith-local/notes.fa.pdf": {
+          "sha256": "84b282517442f200201d83ca44054488d1a2bd64f7da5198ae6739c51d2014fb",
+          "bytes": 87189
+        },
+        "modules/M17-agentops/M17.02-langsmith-local/slides/lecture.pptx": {
+          "sha256": "2d50cd9895f4170dcd4f24934403331b66bb81944bbd94d83d86e9b0ee8366ac",
+          "bytes": 34837
+        },
+        "modules/M17-agentops/M17.02-langsmith-local/slides/lecture.pdf": {
+          "sha256": "fac9ac52d17f340630f6a5747fa978222da77a106db48a4b49ddd6bce7ed6d69",
+          "bytes": 81551
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M17.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M17-agentops/M17.03-latency-and-cost/notes.fa.md": "5b90f05aef46402a82e01289c3fd2ba3a6fb3c56ad55c09021f563ea318d8de3",
+        "modules/M17-agentops/M17.03-latency-and-cost/references.md": "3e645b0e1e9cbc80c091f59c8f7e3638a1758f99a656db201235c5a541753908",
+        "modules/M17-agentops/M17.03-latency-and-cost/slides/lecture.json": "2d15db08007fc1c32f317df9da898d1f075cc1ff78c9c3e04e8188e8a6fdb7d5"
+      },
+      "files": {
+        "modules/M17-agentops/M17.03-latency-and-cost/notes.fa.pdf": {
+          "sha256": "37b35ab2c4705ef7e6e38c1cf928e80f74ac9ee0eef3167d7e16440223eb8127",
+          "bytes": 83603
+        },
+        "modules/M17-agentops/M17.03-latency-and-cost/slides/lecture.pptx": {
+          "sha256": "f0d2bcebc129c4ee5cffe718fbe138b953d9301cdff08f829bd6115c876c8f24",
+          "bytes": 34855
+        },
+        "modules/M17-agentops/M17.03-latency-and-cost/slides/lecture.pdf": {
+          "sha256": "a53a5618481470c387571186d7576d2ac3dfa81b1d3bc8b64dcfb5344e8a3e0a",
+          "bytes": 82010
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M17.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M17-agentops/M17.04-slo-incident/notes.fa.md": "57bc2a5ed24383be5d7b9c00ac94b2531e911483f8623df5700322600987d1e9",
+        "modules/M17-agentops/M17.04-slo-incident/references.md": "f4ed60bfd99b1736e6615568088ddc6a5064f7a8182d8a5c825483d18530eeea",
+        "modules/M17-agentops/M17.04-slo-incident/slides/lecture.json": "e35e427cc3ccc85f419f063e0401841ded1894dacdd0735d2da448c89dbc89d6"
+      },
+      "files": {
+        "modules/M17-agentops/M17.04-slo-incident/notes.fa.pdf": {
+          "sha256": "8ed8223e8207ed13b2f509b6bfc85f4ba0bf44ce5d7fb7c4347f524905d224f3",
+          "bytes": 84429
+        },
+        "modules/M17-agentops/M17.04-slo-incident/slides/lecture.pptx": {
+          "sha256": "4a9ccb195e481e5654a100f84dd235ec3a1d54bf4526ec5b2b2be67ce549ae2f",
+          "bytes": 34808
+        },
+        "modules/M17-agentops/M17.04-slo-incident/slides/lecture.pdf": {
+          "sha256": "1c23c2824cd485fa7166d5f92fc256fcab2a14c26af43b683be58e445a43592c",
+          "bytes": 80891
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M17.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M17-agentops/M17.05-feedback-regression/notes.fa.md": "44ecf31fb7b2e95d8ac8d30c58527113c05315f28e3d38d6f5caa48e7425ab91",
+        "modules/M17-agentops/M17.05-feedback-regression/references.md": "0b21e0eb8ee4ea2f32cc89977def142ac59036c5bc4a89f3a2d1e6b47736ecd7",
+        "modules/M17-agentops/M17.05-feedback-regression/slides/lecture.json": "f20ca33a256916338e1c8ae776beda6bc72680a6164e92a1df94cee829a85a85"
+      },
+      "files": {
+        "modules/M17-agentops/M17.05-feedback-regression/notes.fa.pdf": {
+          "sha256": "02217b2030a9a32e714df3ae3b47c80afa6fec52e57f890a2e7f19696e443ab5",
+          "bytes": 82672
+        },
+        "modules/M17-agentops/M17.05-feedback-regression/slides/lecture.pptx": {
+          "sha256": "627f48f0d209f3659a00c75318e9711c20f3d0b7b0ce3ae53824fe1aca3cfd4e",
+          "bytes": 34816
+        },
+        "modules/M17-agentops/M17.05-feedback-regression/slides/lecture.pdf": {
+          "sha256": "bfcd6ff278365fd87c261bf63e9a17d7ddbead3f2af27413ef596e97b115aebe",
+          "bytes": 81547
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M17.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M17-agentops/M17.06-prompt-promotion/notes.fa.md": "5ef2c5651b3ef5489651806b54a907e4df4b4f8ad3791590789110c54793bce6",
+        "modules/M17-agentops/M17.06-prompt-promotion/references.md": "d56223ab0ee5e9a4c5e1f7db420540228d9e99f949c3dc96deaa38346f2f11f6",
+        "modules/M17-agentops/M17.06-prompt-promotion/slides/lecture.json": "c45124868ec2d25fe29675b9a0ca09c70e6a92af828c92a716264622d28e14b2"
+      },
+      "files": {
+        "modules/M17-agentops/M17.06-prompt-promotion/notes.fa.pdf": {
+          "sha256": "721adf7bc5a87c2f086543d20adb00e76001bb1683272aac522bddf5d62c52aa",
+          "bytes": 82868
+        },
+        "modules/M17-agentops/M17.06-prompt-promotion/slides/lecture.pptx": {
+          "sha256": "39c572a00c6ed7ec4b12ada0a91e01e3d2ae5479025433094d2d56e324b8495e",
+          "bytes": 34848
+        },
+        "modules/M17-agentops/M17.06-prompt-promotion/slides/lecture.pdf": {
+          "sha256": "688066ac4755483fd959e97177844957e25e5edd10af18c8831da2fe5978d14e",
+          "bytes": 81184
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    }
+  ]
+}

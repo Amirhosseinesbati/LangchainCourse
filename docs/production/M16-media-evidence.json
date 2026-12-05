@@ -1,0 +1,207 @@
+{
+  "status": "draft",
+  "design": "editorial-v4",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M16.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M16-evaluation/M16.01-test-layers/notes.fa.md": "c5474f3dd636ddacfec12d5949663de399b94374471f81432ff7ae6e09405bab",
+        "modules/M16-evaluation/M16.01-test-layers/references.md": "81d3b957274d47477fe66fdf67c230ae26b3f682bdae35bfcacd6ff9a3e2d597",
+        "modules/M16-evaluation/M16.01-test-layers/slides/lecture.json": "51f6c203898747938f4b6a19074c922c268e00d81b66bd0c402856da7ba352ef"
+      },
+      "files": {
+        "modules/M16-evaluation/M16.01-test-layers/notes.fa.pdf": {
+          "sha256": "805f22dbcead68b5119d0a365f8d2400566caadbaf68f19048ef56d2d909997c",
+          "bytes": 84849
+        },
+        "modules/M16-evaluation/M16.01-test-layers/slides/lecture.pptx": {
+          "sha256": "91cbf79a91b58ae2630d2c38dd0b836757a1be02e15782ac66473f94a4147b92",
+          "bytes": 34855
+        },
+        "modules/M16-evaluation/M16.01-test-layers/slides/lecture.pdf": {
+          "sha256": "4620937755d0106e3fac7eef85f9f2fcae56a1894868d1341088a51caec34ccf",
+          "bytes": 81404
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M16.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M16-evaluation/M16.02-dataset-leakage/notes.fa.md": "23c7b04bda93cb16da667193c4e06dd34f1a26decd65f1c0509c21c0d7cb3f14",
+        "modules/M16-evaluation/M16.02-dataset-leakage/references.md": "1d5aa80e1d560bd4dc740db59e2859a4bef8b9e8cc13b7ff987f9d724be040cc",
+        "modules/M16-evaluation/M16.02-dataset-leakage/slides/lecture.json": "6aa00b2a596ca15b34acbe1ba2fb0e389735020c81fef3954a03d8778f94a09f"
+      },
+      "files": {
+        "modules/M16-evaluation/M16.02-dataset-leakage/notes.fa.pdf": {
+          "sha256": "d22c3384332c892149414512f60f63797a305cc70eead9c663201b7d4af36c8e",
+          "bytes": 83995
+        },
+        "modules/M16-evaluation/M16.02-dataset-leakage/slides/lecture.pptx": {
+          "sha256": "70515db2ce0a420c508ae94c05fe035c9e45f9b1517ddf24b2eb1554ac93892d",
+          "bytes": 34828
+        },
+        "modules/M16-evaluation/M16.02-dataset-leakage/slides/lecture.pdf": {
+          "sha256": "c29b520d39335e5261ef9fd65b3c3d0dc040053e624b5550d01a79dd65397064",
+          "bytes": 80858
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M16.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M16-evaluation/M16.03-human-evaluators/notes.fa.md": "097cd7d04100b816514a525efe363ee693b23082909c2ba07047debe06fd26ca",
+        "modules/M16-evaluation/M16.03-human-evaluators/references.md": "af5cc976827d06618a528631c4e558d2b6d65fc525f82b98de819a70f29a2525",
+        "modules/M16-evaluation/M16.03-human-evaluators/slides/lecture.json": "002fd76a8d197fed84f67194676577eefe2ee0bf48687bec8d5d94ffe4cfa9c4"
+      },
+      "files": {
+        "modules/M16-evaluation/M16.03-human-evaluators/notes.fa.pdf": {
+          "sha256": "a052de6091c947de6521d59a1364c09d88cb269265446656ccff66546952a260",
+          "bytes": 82795
+        },
+        "modules/M16-evaluation/M16.03-human-evaluators/slides/lecture.pptx": {
+          "sha256": "3a891da5c9943a3815178ebb9831a8ae23eeaa1c0e1e1f7a27e28c3117f664eb",
+          "bytes": 34824
+        },
+        "modules/M16-evaluation/M16.03-human-evaluators/slides/lecture.pdf": {
+          "sha256": "994700caa1ddfc435790e3132ee20557945abfc661d9b8d379c31830059dc21c",
+          "bytes": 80964
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M16.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M16-evaluation/M16.04-judge-calibration/notes.fa.md": "72ace2267b7d83ee201d75dccad983b4ccef76f2cde8ebdfa32da8ce5512a329",
+        "modules/M16-evaluation/M16.04-judge-calibration/references.md": "c38f2584051a1730680e07db47d0260de58c4533acb2b61f3be41ee998b0413d",
+        "modules/M16-evaluation/M16.04-judge-calibration/slides/lecture.json": "dbe34ef936b0f14f0f799946aac05602ca3d1731647f2012377f0d1cc84ac71d"
+      },
+      "files": {
+        "modules/M16-evaluation/M16.04-judge-calibration/notes.fa.pdf": {
+          "sha256": "252e7b7e9324062449b54d4b5fdffbb83a0fce522321a9e7b4ad632b453b5443",
+          "bytes": 83963
+        },
+        "modules/M16-evaluation/M16.04-judge-calibration/slides/lecture.pptx": {
+          "sha256": "17ae8f2c8518dd549d5a64e22501ca91df7e765fa5defea61388ba186b869f20",
+          "bytes": 34836
+        },
+        "modules/M16-evaluation/M16.04-judge-calibration/slides/lecture.pdf": {
+          "sha256": "ac916ab541ab960e68023e96d2370784d531b595ac1ed9d7f6aeb9a8fde43478",
+          "bytes": 81666
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M16.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M16-evaluation/M16.05-groundedness/notes.fa.md": "a8f172d4ffed9f4bf615d6ce173d62b12eaa9f5ba546cfe7ea166d2fe7b70009",
+        "modules/M16-evaluation/M16.05-groundedness/references.md": "dfe31620136984182b7edbbf4f3afed753d59e7ba1727277f4c58702dc260cfa",
+        "modules/M16-evaluation/M16.05-groundedness/slides/lecture.json": "fb0b266f532dc58db7f20c980cd90da3e3ae0ef331d8f09679967a52d91bfcce"
+      },
+      "files": {
+        "modules/M16-evaluation/M16.05-groundedness/notes.fa.pdf": {
+          "sha256": "b702653038fe6fb1020031cffaa19ab3a5af3ec5e919d4db6b7818f1fb6588b8",
+          "bytes": 86054
+        },
+        "modules/M16-evaluation/M16.05-groundedness/slides/lecture.pptx": {
+          "sha256": "152632015f4af0784ebd1452f8c9b326aeeaf6460f0b26e2abcd9c964ed25c3b",
+          "bytes": 34821
+        },
+        "modules/M16-evaluation/M16.05-groundedness/slides/lecture.pdf": {
+          "sha256": "b88a72b731420949f2cc6a5fe1143f2727a6b98247803303bff79224ba411fe7",
+          "bytes": 80707
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M16.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M16-evaluation/M16.06-trajectory-evaluation/notes.fa.md": "54a93fb057417933c4d9d2c9916bda78167ca591f2b67731dcc2889b9261c797",
+        "modules/M16-evaluation/M16.06-trajectory-evaluation/references.md": "8269f1001df83b3b07018c40ee49f098853a3f00957b0b55e8c42ed4ca9116b2",
+        "modules/M16-evaluation/M16.06-trajectory-evaluation/slides/lecture.json": "82b7ccb26c51b10a55dda557a8d2ee6fa121c4c4516fc44a0aaa6f4a35739c08"
+      },
+      "files": {
+        "modules/M16-evaluation/M16.06-trajectory-evaluation/notes.fa.pdf": {
+          "sha256": "446115d913be3b775a7c256982681f0058715cac18a1a2003bfa0b1f473a3de5",
+          "bytes": 81214
+        },
+        "modules/M16-evaluation/M16.06-trajectory-evaluation/slides/lecture.pptx": {
+          "sha256": "3e79a392d5dde9e79fd960232cbb6ca0b276138eaf72f9ce2ac6bf128d459842",
+          "bytes": 34823
+        },
+        "modules/M16-evaluation/M16.06-trajectory-evaluation/slides/lecture.pdf": {
+          "sha256": "951491a0f20a2e9d3458c40160d3d99632294364a3a02d991a7d8c767b8004c9",
+          "bytes": 81148
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M16.07",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M16-evaluation/M16.07-langsmith-experiments/notes.fa.md": "a7f4443aeda4fe0d1d453f04c0cfdcc1b35abfba11ab64e609d06d9f4fcd4bfe",
+        "modules/M16-evaluation/M16.07-langsmith-experiments/references.md": "dd29ca662f0122d23492dba919d4ddf24a06cf095b8836e5c3109c29f9be3ea1",
+        "modules/M16-evaluation/M16.07-langsmith-experiments/slides/lecture.json": "891e0ab8ee7c0ae1113fd5559e49fd654a78a3b4171db4b66e658875ae014e63"
+      },
+      "files": {
+        "modules/M16-evaluation/M16.07-langsmith-experiments/notes.fa.pdf": {
+          "sha256": "fb819a3ca32c5588458e307e745c0e4d40c088c13aa81b162811aea2e96794ed",
+          "bytes": 86667
+        },
+        "modules/M16-evaluation/M16.07-langsmith-experiments/slides/lecture.pptx": {
+          "sha256": "b04078e781cee6bec5f6ed4cca9139b770a3de52a50455c5faaafbb4840fa117",
+          "bytes": 34850
+        },
+        "modules/M16-evaluation/M16.07-langsmith-experiments/slides/lecture.pdf": {
+          "sha256": "4f10193e365c8ec16693ace449148820e62daef536c1622ff51d4d17e44f32ea",
+          "bytes": 82917
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M16.08",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M16-evaluation/M16.08-paired-regression/notes.fa.md": "c51abbcc604bb97058525f9b1f22989f80abe47e29930ff1bd7e39601d43ebbc",
+        "modules/M16-evaluation/M16.08-paired-regression/references.md": "0c2873204d0d3eafbf0427a61ee80ed4abac3f22d0f1eb9b0e0150966d521b7d",
+        "modules/M16-evaluation/M16.08-paired-regression/slides/lecture.json": "3d65e69ad76c302f2d950ab4e68c7051e075ae9f5000b7dfac419e8a79da76cb"
+      },
+      "files": {
+        "modules/M16-evaluation/M16.08-paired-regression/notes.fa.pdf": {
+          "sha256": "27df07ce6f565104fbdba29000b5ee67701c4fc54985de4e410b4993297f4a13",
+          "bytes": 83392
+        },
+        "modules/M16-evaluation/M16.08-paired-regression/slides/lecture.pptx": {
+          "sha256": "5ab3c4ac7c7a5fafb2e9c9c454bfde44264f0daae8bf5406f35083b8247ff67e",
+          "bytes": 34864
+        },
+        "modules/M16-evaluation/M16.08-paired-regression/slides/lecture.pdf": {
+          "sha256": "e9621186ecb7c6ef21fb714731a9cf13d8a02d7626b391892f718e1d718ce782",
+          "bytes": 83443
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    }
+  ]
+}

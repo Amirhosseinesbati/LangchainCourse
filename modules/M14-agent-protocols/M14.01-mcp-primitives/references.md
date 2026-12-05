@@ -1,0 +1,1 @@
+- [مستند رسمی](https://modelcontextprotocol.io/specification/2025-11-25)؛ قرارداد نسخهٔ آموزش. تاریخ مرور: ۲۰۲۶/۱۲/۰۵.

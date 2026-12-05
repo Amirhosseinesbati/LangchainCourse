@@ -1,0 +1,4836 @@
+{
+  "version": "0.2-planning-draft",
+  "date": "2026-12-04",
+  "unit_count": 149,
+  "modules": [
+    {
+      "id": "M01",
+      "title": "Python & Software Engineering",
+      "module_prerequisites": [],
+      "book_mapping": "تکمیلی",
+      "source_candidates": [
+        "https://docs.python.org/3/",
+        "https://docs.astral.sh/uv/",
+        "https://docs.pydantic.dev/"
+      ],
+      "units": [
+        {
+          "id": "M01.01",
+          "title": "معرفی دوره و محیط توسعه",
+          "prerequisites": [],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک مدل، harness، runtime و ابزار",
+          "segments": [
+            "مسئله و شهود: تفکیک مدل، harness، runtime و ابزار",
+            "مبانی و تحلیل مثال: معرفی دوره و محیط توسعه",
+            "دمو یا آزمایش: نصب محیط و اجرای doctor بدون کلید",
+            "تمرین و معیار: نقشه اجزای دستیار سفارش و خروج موفق doctor"
+          ],
+          "lab": "نصب محیط و اجرای doctor بدون کلید",
+          "assessment": "نقشه اجزای دستیار سفارش و خروج موفق doctor",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M01.02",
+          "title": "Python مقدماتی و ساختارهای داده",
+          "prerequisites": [
+            "M01.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "نوشتن تابع و پردازش list/dict و JSON",
+          "segments": [
+            "مسئله و شهود: نوشتن تابع و پردازش list/dict و JSON",
+            "مبانی و تحلیل مثال: Python مقدماتی و ساختارهای داده",
+            "دمو یا آزمایش: تبدیل داده ساختگی سفارش‌ها به JSON",
+            "تمرین و معیار: سه ورودی معتبر و یک ورودی نامعتبر"
+          ],
+          "lab": "تبدیل داده ساختگی سفارش‌ها به JSON",
+          "assessment": "سه ورودی معتبر و یک ورودی نامعتبر",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M01.03",
+          "title": "Python پیشرفته، OOP و اصول طراحی",
+          "prerequisites": [
+            "M01.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک مسئولیت با composition و مدیریت exception",
+          "segments": [
+            "مسئله و شهود: تفکیک مسئولیت با composition و مدیریت exception",
+            "مبانی و تحلیل مثال: Python پیشرفته، OOP و اصول طراحی",
+            "دمو یا آزمایش: بازطراحی پردازشگر سند به کلاس‌های کوچک",
+            "تمرین و معیار: جایگزینی یک وابستگی بدون تغییر منطق"
+          ],
+          "lab": "بازطراحی پردازشگر سند به کلاس‌های کوچک",
+          "assessment": "جایگزینی یک وابستگی بدون تغییر منطق",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M01.04",
+          "title": "Typing، Pydantic و JSON Schema",
+          "prerequisites": [
+            "M01.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "توصیف قرارداد داده با typing و schema",
+          "segments": [
+            "مسئله و شهود: توصیف قرارداد داده با typing و schema",
+            "مبانی و تحلیل مثال: Typing، Pydantic و JSON Schema",
+            "دمو یا آزمایش: اعتبارسنجی رکورد مشتری با Pydantic",
+            "تمرین و معیار: رد فیلد ناقص و نوع نادرست"
+          ],
+          "lab": "اعتبارسنجی رکورد مشتری با Pydantic",
+          "assessment": "رد فیلد ناقص و نوع نادرست",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M01.05",
+          "title": "Asyncio، Concurrency، HTTP و API",
+          "prerequisites": [
+            "M01.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفاوت concurrency و parallelism و کنترل timeout",
+          "segments": [
+            "مسئله و شهود: تفاوت concurrency و parallelism و کنترل timeout",
+            "مبانی و تحلیل مثال: Asyncio، Concurrency، HTTP و API",
+            "دمو یا آزمایش: اجرای درخواست‌های شبیه‌سازی‌شده async",
+            "تمرین و معیار: محدودیت همزمانی و لغو وظیفه"
+          ],
+          "lab": "اجرای درخواست‌های شبیه‌سازی‌شده async",
+          "assessment": "محدودیت همزمانی و لغو وظیفه",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M01.06",
+          "title": "Git، وابستگی‌ها، pytest و Debugging",
+          "prerequisites": [
+            "M01.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "بازسازی محیط و تغییر کنترل‌شده Git",
+          "segments": [
+            "مسئله و شهود: بازسازی محیط و تغییر کنترل‌شده Git",
+            "مبانی و تحلیل مثال: Git، وابستگی‌ها، pytest و Debugging",
+            "دمو یا آزمایش: ساخت پروژه کوچک با lock و تست",
+            "تمرین و معیار: clone تمیز و اجرای تست بدون کلید"
+          ],
+          "lab": "ساخت پروژه کوچک با lock و تست",
+          "assessment": "clone تمیز و اجرای تست بدون کلید",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "LLM & Generative AI Foundations",
+      "module_prerequisites": [
+        "M01"
+      ],
+      "book_mapping": "مقدمه",
+      "source_candidates": [
+        "https://arxiv.org/abs/1706.03762",
+        "https://arxiv.org/abs/2203.02155",
+        "https://arxiv.org/abs/2305.18290",
+        "https://docs.pytorch.org/"
+      ],
+      "units": [
+        {
+          "id": "M02.01",
+          "title": "تاریخچه AI و مدل‌های بنیادی",
+          "prerequisites": [
+            "M01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تمایز ML، NLP، مدل بنیادی و مدل مولد",
+          "segments": [
+            "مسئله و شهود: تمایز ML، NLP، مدل بنیادی و مدل مولد",
+            "مبانی و تحلیل مثال: تاریخچه AI و مدل‌های بنیادی",
+            "دمو یا آزمایش: طبقه‌بندی نمونه مسائل واقعی",
+            "تمرین و معیار: انتخاب رویکرد مناسب برای سه مسئله"
+          ],
+          "lab": "طبقه‌بندی نمونه مسائل واقعی",
+          "assessment": "انتخاب رویکرد مناسب برای سه مسئله",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M02.02",
+          "title": "جبر خطی، احتمال و بهینه‌سازی",
+          "prerequisites": [
+            "M02.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "محاسبه softmax و شباهت و زیان",
+          "segments": [
+            "مسئله و شهود: محاسبه softmax و شباهت و زیان",
+            "مبانی و تحلیل مثال: جبر خطی، احتمال و بهینه‌سازی",
+            "دمو یا آزمایش: نوت‌بوک NumPy با مثال دستی",
+            "تمرین و معیار: تطابق عددی با محاسبه مرجع"
+          ],
+          "lab": "نوت‌بوک NumPy با مثال دستی",
+          "assessment": "تطابق عددی با محاسبه مرجع",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M02.03",
+          "title": "Tokenization و BPE",
+          "prerequisites": [
+            "M02.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تشریح تبدیل متن به توکن و BPE",
+          "segments": [
+            "مسئله و شهود: تشریح تبدیل متن به توکن و BPE",
+            "مبانی و تحلیل مثال: Tokenization و BPE",
+            "دمو یا آزمایش: مقایسه توکن‌های فارسی و انگلیسی",
+            "تمرین و معیار: گزارش تعداد و محدودیت هر tokenizer"
+          ],
+          "lab": "مقایسه توکن‌های فارسی و انگلیسی",
+          "assessment": "گزارش تعداد و محدودیت هر tokenizer",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M02.04",
+          "title": "Language Modeling و Autoregressive Generation",
+          "prerequisites": [
+            "M02.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "محاسبه احتمال دنباله و پیش‌بینی توکن",
+          "segments": [
+            "مسئله و شهود: محاسبه احتمال دنباله و پیش‌بینی توکن",
+            "مبانی و تحلیل مثال: Language Modeling و Autoregressive Generation",
+            "دمو یا آزمایش: ساخت مدل bigram کوچک",
+            "تمرین و معیار: توزیع احتمال نرمال و مقایسه نمونه"
+          ],
+          "lab": "ساخت مدل bigram کوچک",
+          "assessment": "توزیع احتمال نرمال و مقایسه نمونه",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M02.05",
+          "title": "Transformer و Attention",
+          "prerequisites": [
+            "M02.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "توضیح Q/K/V، masking و attention",
+          "segments": [
+            "مسئله و شهود: توضیح Q/K/V، masking و attention",
+            "مبانی و تحلیل مثال: Transformer و Attention",
+            "دمو یا آزمایش: پیاده‌سازی attention کوچک PyTorch",
+            "تمرین و معیار: تطابق شکل tensor و آزمون causal mask"
+          ],
+          "lab": "پیاده‌سازی attention کوچک PyTorch",
+          "assessment": "تطابق شکل tensor و آزمون causal mask",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M02.06",
+          "title": "Pretraining، SFT، RLHF و DPO",
+          "prerequisites": [
+            "M02.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تمایز اهداف pretraining و SFT و preference learning",
+          "segments": [
+            "مسئله و شهود: تمایز اهداف pretraining و SFT و preference learning",
+            "مبانی و تحلیل مثال: Pretraining، SFT، RLHF و DPO",
+            "دمو یا آزمایش: تحلیل داده و lossهای نمونه",
+            "تمرین و معیار: انتخاب روش برای مسئله مشخص با دلیل"
+          ],
+          "lab": "تحلیل داده و lossهای نمونه",
+          "assessment": "انتخاب روش برای مسئله مشخص با دلیل",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M02.07",
+          "title": "Inference، Sampling، KV Cache و Quantization",
+          "prerequisites": [
+            "M02.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تحلیل sampling و هزینه KV cache",
+          "segments": [
+            "مسئله و شهود: تحلیل sampling و هزینه KV cache",
+            "مبانی و تحلیل مثال: Inference، Sampling، KV Cache و Quantization",
+            "دمو یا آزمایش: مقایسه greedy، temperature و top-p",
+            "تمرین و معیار: جدول تکرارپذیر کیفیت/سرعت و تنظیمات"
+          ],
+          "lab": "مقایسه greedy، temperature و top-p",
+          "assessment": "جدول تکرارپذیر کیفیت/سرعت و تنظیمات",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M02.08",
+          "title": "Reasoning، Multimodality و محدودیت‌ها",
+          "prerequisites": [
+            "M02.07"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تشخیص محدودیت reasoning و multimodality",
+          "segments": [
+            "مسئله و شهود: تشخیص محدودیت reasoning و multimodality",
+            "مبانی و تحلیل مثال: Reasoning، Multimodality و محدودیت‌ها",
+            "دمو یا آزمایش: آزمون چند سؤال و ورودی تصویر مجاز",
+            "تمرین و معیار: گزارش خطا بدون تعمیم از نمونه کوچک"
+          ],
+          "lab": "آزمون چند سؤال و ورودی تصویر مجاز",
+          "assessment": "گزارش خطا بدون تعمیم از نمونه کوچک",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "LLM Interaction & Prompt Engineering",
+      "module_prerequisites": [
+        "M01",
+        "M02"
+      ],
+      "book_mapping": "مقدمه؛ فصل ۱، ص ۷–۱۵",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/langchain/models",
+        "https://arxiv.org/abs/2201.11903"
+      ],
+      "units": [
+        {
+          "id": "M03.01",
+          "title": "API مستقیم مدل‌ها",
+          "prerequisites": [
+            "M01",
+            "M02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "فراخوانی مستقیم مدل با قرارداد provider",
+          "segments": [
+            "مسئله و شهود: فراخوانی مستقیم مدل با قرارداد provider",
+            "مبانی و تحلیل مثال: API مستقیم مدل‌ها",
+            "دمو یا آزمایش: کلاینت با fake response و API اختیاری",
+            "تمرین و معیار: مدیریت خطا و عدم افشای کلید"
+          ],
+          "lab": "کلاینت با fake response و API اختیاری",
+          "assessment": "مدیریت خطا و عدم افشای کلید",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M03.02",
+          "title": "پیام‌ها و نقش‌ها",
+          "prerequisites": [
+            "M03.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک نقش پیام و داده نامطمئن",
+          "segments": [
+            "مسئله و شهود: تفکیک نقش پیام و داده نامطمئن",
+            "مبانی و تحلیل مثال: پیام‌ها و نقش‌ها",
+            "دمو یا آزمایش: آزمایش پیام‌های متناقض در sandbox",
+            "تمرین و معیار: توضیح مرز اعتماد و نتیجه"
+          ],
+          "lab": "آزمایش پیام‌های متناقض در sandbox",
+          "assessment": "توضیح مرز اعتماد و نتیجه",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M03.03",
+          "title": "Zero-shot و Few-shot",
+          "prerequisites": [
+            "M03.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت prompt پایه و few-shot",
+          "segments": [
+            "مسئله و شهود: ساخت prompt پایه و few-shot",
+            "مبانی و تحلیل مثال: Zero-shot و Few-shot",
+            "دمو یا آزمایش: مقایسه روی مجموعه طبقه‌بندی ثابت",
+            "تمرین و معیار: جدول accuracy و مثال شکست"
+          ],
+          "lab": "مقایسه روی مجموعه طبقه‌بندی ثابت",
+          "assessment": "جدول accuracy و مثال شکست",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M03.04",
+          "title": "Decomposition و Self-consistency",
+          "prerequisites": [
+            "M03.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک مسئله و تجمیع پاسخ‌های مستقل",
+          "segments": [
+            "مسئله و شهود: تفکیک مسئله و تجمیع پاسخ‌های مستقل",
+            "مبانی و تحلیل مثال: Decomposition و Self-consistency",
+            "دمو یا آزمایش: مقایسه direct و decomposition",
+            "تمرین و معیار: اندازه‌گیری موفقیت و هزینه"
+          ],
+          "lab": "مقایسه direct و decomposition",
+          "assessment": "اندازه‌گیری موفقیت و هزینه",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M03.05",
+          "title": "Structured Output و Constrained Generation",
+          "prerequisites": [
+            "M03.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت خروجی معتبر مطابق schema",
+          "segments": [
+            "مسئله و شهود: ساخت خروجی معتبر مطابق schema",
+            "مبانی و تحلیل مثال: Structured Output و Constrained Generation",
+            "دمو یا آزمایش: استخراج اطلاعات فاکتور ساختگی",
+            "تمرین و معیار: رد JSON نامعتبر و فیلد اضافه طبق قرارداد"
+          ],
+          "lab": "استخراج اطلاعات فاکتور ساختگی",
+          "assessment": "رد JSON نامعتبر و فیلد اضافه طبق قرارداد",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M03.06",
+          "title": "Prompt Evaluation و Versioning",
+          "prerequisites": [
+            "M03.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی dataset و version prompt",
+          "segments": [
+            "مسئله و شهود: طراحی dataset و version prompt",
+            "مبانی و تحلیل مثال: Prompt Evaluation و Versioning",
+            "دمو یا آزمایش: ثبت دو نسخه و اجرای regression",
+            "تمرین و معیار: نتایج روی holdout بدون leakage"
+          ],
+          "lab": "ثبت دو نسخه و اجرای regression",
+          "assessment": "نتایج روی holdout بدون leakage",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M03.07",
+          "title": "انتخاب مدل، هزینه و کیفیت",
+          "prerequisites": [
+            "M03.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "انتخاب مدل با معیار کیفیت و بودجه",
+          "segments": [
+            "مسئله و شهود: انتخاب مدل با معیار کیفیت و بودجه",
+            "مبانی و تحلیل مثال: انتخاب مدل، هزینه و کیفیت",
+            "دمو یا آزمایش: ماتریس مقایسه دو مدل یا fake fixture",
+            "تمرین و معیار: تصمیم مستدل و گزارش عدم قطعیت"
+          ],
+          "lab": "ماتریس مقایسه دو مدل یا fake fixture",
+          "assessment": "تصمیم مستدل و گزارش عدم قطعیت",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "LangChain Core",
+      "module_prerequisites": [
+        "M01",
+        "M03"
+      ],
+      "book_mapping": "فصل ۱، ص ۱–۲۲",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/langchain/overview",
+        "https://reference.langchain.com/python/",
+        "https://docs.langchain.com/oss/python/migrate/langchain-v1"
+      ],
+      "units": [
+        {
+          "id": "M04.01",
+          "title": "معماری اکوسیستم و اولین ایجنت ساده",
+          "prerequisites": [
+            "M01",
+            "M03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ترسیم معماری پکیج‌ها و ساخت agent ساده",
+          "segments": [
+            "مسئله و شهود: ترسیم معماری پکیج‌ها و ساخت agent ساده",
+            "مبانی و تحلیل مثال: معماری اکوسیستم و اولین ایجنت ساده",
+            "دمو یا آزمایش: اجرای نمونه offline یا fake model",
+            "تمرین و معیار: تفکیک runtime از مدل و ابزار"
+          ],
+          "lab": "اجرای نمونه offline یا fake model",
+          "assessment": "تفکیک runtime از مدل و ابزار",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M04.02",
+          "title": "Chat Models و init_chat_model",
+          "prerequisites": [
+            "M04.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "استفاده از interface مشترک مدل",
+          "segments": [
+            "مسئله و شهود: استفاده از interface مشترک مدل",
+            "مبانی و تحلیل مثال: Chat Models و init_chat_model",
+            "دمو یا آزمایش: تعویض provider adapter",
+            "تمرین و معیار: ثبات قرارداد پیام در دو پیاده‌سازی"
+          ],
+          "lab": "تعویض provider adapter",
+          "assessment": "ثبات قرارداد پیام در دو پیاده‌سازی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M04.03",
+          "title": "Messages و Content Blocks",
+          "prerequisites": [
+            "M04.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفسیر پیام و content block",
+          "segments": [
+            "مسئله و شهود: تفسیر پیام و content block",
+            "مبانی و تحلیل مثال: Messages و Content Blocks",
+            "دمو یا آزمایش: ساخت پیام متنی و چندوجهی ساختگی",
+            "تمرین و معیار: اعتبارسنجی metadata و نوع block"
+          ],
+          "lab": "ساخت پیام متنی و چندوجهی ساختگی",
+          "assessment": "اعتبارسنجی metadata و نوع block",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M04.04",
+          "title": "Prompts، Parsers و Structured Output",
+          "prerequisites": [
+            "M04.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت قالب reusable و structured output",
+          "segments": [
+            "مسئله و شهود: ساخت قالب reusable و structured output",
+            "مبانی و تحلیل مثال: Prompts، Parsers و Structured Output",
+            "دمو یا آزمایش: pipeline استخراج رزومه ساختگی",
+            "تمرین و معیار: schema معتبر و handling خطا"
+          ],
+          "lab": "pipeline استخراج رزومه ساختگی",
+          "assessment": "schema معتبر و handling خطا",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M04.05",
+          "title": "Runnable Interface",
+          "prerequisites": [
+            "M04.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مقایسه invoke، batch و stream",
+          "segments": [
+            "مسئله و شهود: مقایسه invoke، batch و stream",
+            "مبانی و تحلیل مثال: Runnable Interface",
+            "دمو یا آزمایش: اجرای runnable روی چند ورودی",
+            "تمرین و معیار: خروجی‌های هم‌معنا و ترتیب مورد انتظار"
+          ],
+          "lab": "اجرای runnable روی چند ورودی",
+          "assessment": "خروجی‌های هم‌معنا و ترتیب مورد انتظار",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M04.06",
+          "title": "LCEL، Composition و Branching",
+          "prerequisites": [
+            "M04.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ترکیب sequence، parallel و branch",
+          "segments": [
+            "مسئله و شهود: ترکیب sequence، parallel و branch",
+            "مبانی و تحلیل مثال: LCEL، Composition و Branching",
+            "دمو یا آزمایش: router برای دو نوع سند",
+            "تمرین و معیار: مسیر صحیح و عدم اجرای شاخه بی‌ربط"
+          ],
+          "lab": "router برای دو نوع سند",
+          "assessment": "مسیر صحیح و عدم اجرای شاخه بی‌ربط",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M04.07",
+          "title": "Streaming، Async، Batch، Retry و Fallback",
+          "prerequisites": [
+            "M04.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "کنترل retry و fallback و callback",
+          "segments": [
+            "مسئله و شهود: کنترل retry و fallback و callback",
+            "مبانی و تحلیل مثال: Streaming، Async، Batch، Retry و Fallback",
+            "دمو یا آزمایش: تزریق خطای موقت در fake model",
+            "تمرین و معیار: حد تلاش و trace قابل بررسی"
+          ],
+          "lab": "تزریق خطای موقت در fake model",
+          "assessment": "حد تلاش و trace قابل بررسی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "Tools & Integrations",
+      "module_prerequisites": [
+        "M04"
+      ],
+      "book_mapping": "فصل ۶، ص ۱۳۵–۱۵۳",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/langchain/tools"
+      ],
+      "units": [
+        {
+          "id": "M05.01",
+          "title": "Tool Calling در برابر اجرای واقعی",
+          "prerequisites": [
+            "M04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک درخواست tool call از اثر خارجی",
+          "segments": [
+            "مسئله و شهود: تفکیک درخواست tool call از اثر خارجی",
+            "مبانی و تحلیل مثال: Tool Calling در برابر اجرای واقعی",
+            "دمو یا آزمایش: نمایش پیام ابزار ساختگی",
+            "تمرین و معیار: عدم اعلام موفقیت قبل از نتیجه واقعی"
+          ],
+          "lab": "نمایش پیام ابزار ساختگی",
+          "assessment": "عدم اعلام موفقیت قبل از نتیجه واقعی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M05.02",
+          "title": "ساخت ابزار Python و @tool",
+          "prerequisites": [
+            "M05.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تعریف ابزار typed با description",
+          "segments": [
+            "مسئله و شهود: تعریف ابزار typed با description",
+            "مبانی و تحلیل مثال: ساخت ابزار Python و @tool",
+            "دمو یا آزمایش: ابزار محاسبه و جستجوی محلی",
+            "تمرین و معیار: ورودی نامعتبر رد شود"
+          ],
+          "lab": "ابزار محاسبه و جستجوی محلی",
+          "assessment": "ورودی نامعتبر رد شود",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M05.03",
+          "title": "Tool Schema و ToolMessage",
+          "prerequisites": [
+            "M05.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "همبستگی tool_call_id و ToolMessage",
+          "segments": [
+            "مسئله و شهود: همبستگی tool_call_id و ToolMessage",
+            "مبانی و تحلیل مثال: Tool Schema و ToolMessage",
+            "دمو یا آزمایش: پردازش دو فراخوانی همزمان",
+            "تمرین و معیار: هر پاسخ به شناسه درست متصل شود"
+          ],
+          "lab": "پردازش دو فراخوانی همزمان",
+          "assessment": "هر پاسخ به شناسه درست متصل شود",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M05.04",
+          "title": "حلقه دستی Model–Tool و مدیریت خطا",
+          "prerequisites": [
+            "M05.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "پیاده‌سازی حلقه محدود Model–Tool",
+          "segments": [
+            "مسئله و شهود: پیاده‌سازی حلقه محدود Model–Tool",
+            "مبانی و تحلیل مثال: حلقه دستی Model–Tool و مدیریت خطا",
+            "دمو یا آزمایش: fake model با مسیر خطا و پایان",
+            "تمرین و معیار: توقف قطعی در بودجه گام"
+          ],
+          "lab": "fake model با مسیر خطا و پایان",
+          "assessment": "توقف قطعی در بودجه گام",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M05.05",
+          "title": "Web، API، SQL و Files",
+          "prerequisites": [
+            "M05.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "اتصال API، SQL و فایل با مرز دسترسی",
+          "segments": [
+            "مسئله و شهود: اتصال API، SQL و فایل با مرز دسترسی",
+            "مبانی و تحلیل مثال: Web، API، SQL و Files",
+            "دمو یا آزمایش: ابزار SQLite فقط‌خواندنی و فایل fixture",
+            "تمرین و معیار: عدم نوشتن و عدم خروج از مسیر مجاز"
+          ],
+          "lab": "ابزار SQLite فقط‌خواندنی و فایل fixture",
+          "assessment": "عدم نوشتن و عدم خروج از مسیر مجاز",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M05.06",
+          "title": "Dynamic Tools و Permissions",
+          "prerequisites": [
+            "M05.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "انتخاب ابزار مناسب و مجوز اجرا",
+          "segments": [
+            "مسئله و شهود: انتخاب ابزار مناسب و مجوز اجرا",
+            "مبانی و تحلیل مثال: Dynamic Tools و Permissions",
+            "دمو یا آزمایش: رتبه‌بندی ابزار و gate تأیید",
+            "تمرین و معیار: ابزار نوشتنی بدون مجوز اجرا نشود"
+          ],
+          "lab": "رتبه‌بندی ابزار و gate تأیید",
+          "assessment": "ابزار نوشتنی بدون مجوز اجرا نشود",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "Document Ingestion & Indexing",
+      "module_prerequisites": [
+        "M02",
+        "M04"
+      ],
+      "book_mapping": "فصل ۲، ص ۲۳–۵۶",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/langchain/retrieval",
+        "https://arxiv.org/abs/2004.04906",
+        "https://arxiv.org/abs/2401.18059",
+        "https://arxiv.org/abs/2112.01488"
+      ],
+      "units": [
+        {
+          "id": "M06.01",
+          "title": "Information Retrieval و Knowledge Pipeline",
+          "prerequisites": [
+            "M02",
+            "M04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "توضیح pipeline ingestion تا retrieval",
+          "segments": [
+            "مسئله و شهود: توضیح pipeline ingestion تا retrieval",
+            "مبانی و تحلیل مثال: Information Retrieval و Knowledge Pipeline",
+            "دمو یا آزمایش: طراحی جریان داده سند تا پاسخ",
+            "تمرین و معیار: تفکیک index از query time"
+          ],
+          "lab": "طراحی جریان داده سند تا پاسخ",
+          "assessment": "تفکیک index از query time",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M06.02",
+          "title": "Parsing، OCR، PDF و جداول",
+          "prerequisites": [
+            "M06.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "استخراج متن و حفظ provenance",
+          "segments": [
+            "مسئله و شهود: استخراج متن و حفظ provenance",
+            "مبانی و تحلیل مثال: Parsing، OCR، PDF و جداول",
+            "دمو یا آزمایش: پردازش PDF و HTML مجاز و جدول نمونه",
+            "تمرین و معیار: ثبت صفحه و خطای استخراج"
+          ],
+          "lab": "پردازش PDF و HTML مجاز و جدول نمونه",
+          "assessment": "ثبت صفحه و خطای استخراج",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M06.03",
+          "title": "Chunking و Metadata",
+          "prerequisites": [
+            "M06.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "انتخاب chunking و metadata",
+          "segments": [
+            "مسئله و شهود: انتخاب chunking و metadata",
+            "مبانی و تحلیل مثال: Chunking و Metadata",
+            "دمو یا آزمایش: مقایسه chunkهای ثابت و ساختاری",
+            "تمرین و معیار: عدم گم شدن منبع و اندازه‌گیری پوشش"
+          ],
+          "lab": "مقایسه chunkهای ثابت و ساختاری",
+          "assessment": "عدم گم شدن منبع و اندازه‌گیری پوشش",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M06.04",
+          "title": "Sparse/Dense Embeddings و Contrastive Learning",
+          "prerequisites": [
+            "M06.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تمایز sparse، dense و هدف contrastive",
+          "segments": [
+            "مسئله و شهود: تمایز sparse، dense و هدف contrastive",
+            "مبانی و تحلیل مثال: Sparse/Dense Embeddings و Contrastive Learning",
+            "دمو یا آزمایش: مقایسه embedding روی جفت متن",
+            "تمرین و معیار: رتبه مناسب و تحلیل خطاهای فارسی"
+          ],
+          "lab": "مقایسه embedding روی جفت متن",
+          "assessment": "رتبه مناسب و تحلیل خطاهای فارسی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M06.05",
+          "title": "Similarity و Vector Search از پایه",
+          "prerequisites": [
+            "M06.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "محاسبه cosine و dot product و nearest neighbor",
+          "segments": [
+            "مسئله و شهود: محاسبه cosine و dot product و nearest neighbor",
+            "مبانی و تحلیل مثال: Similarity و Vector Search از پایه",
+            "دمو یا آزمایش: موتور جستجوی NumPy",
+            "تمرین و معیار: تطابق top-k با مرجع brute force"
+          ],
+          "lab": "موتور جستجوی NumPy",
+          "assessment": "تطابق top-k با مرجع brute force",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M06.06",
+          "title": "Vector Stores، HNSW و IVF",
+          "prerequisites": [
+            "M06.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مقایسه exact و ANN و vector stores",
+          "segments": [
+            "مسئله و شهود: مقایسه exact و ANN و vector stores",
+            "مبانی و تحلیل مثال: Vector Stores، HNSW و IVF",
+            "دمو یا آزمایش: آزمایش FAISS و یک backend پایدار",
+            "تمرین و معیار: recall/latency با داده و سخت‌افزار ثبت‌شده"
+          ],
+          "lab": "آزمایش FAISS و یک backend پایدار",
+          "assessment": "recall/latency با داده و سخت‌افزار ثبت‌شده",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M06.07",
+          "title": "Incremental Indexing و Deduplication",
+          "prerequisites": [
+            "M06.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مدیریت ID و حذف سند و تغییر محتوا",
+          "segments": [
+            "مسئله و شهود: مدیریت ID و حذف سند و تغییر محتوا",
+            "مبانی و تحلیل مثال: Incremental Indexing و Deduplication",
+            "دمو یا آزمایش: بازایندکس dataset کوچک",
+            "تمرین و معیار: عدم duplicate و حذف رکورد منسوخ"
+          ],
+          "lab": "بازایندکس dataset کوچک",
+          "assessment": "عدم duplicate و حذف رکورد منسوخ",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M06.08",
+          "title": "Multi-vector، Parent-child، RAPTOR و ColBERT",
+          "prerequisites": [
+            "M06.07"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "توضیح parent-child و tree retrieval و late interaction",
+          "segments": [
+            "مسئله و شهود: توضیح parent-child و tree retrieval و late interaction",
+            "مبانی و تحلیل مثال: Multi-vector، Parent-child، RAPTOR و ColBERT",
+            "دمو یا آزمایش: مقایسه multi-vector و baseline",
+            "تمرین و معیار: ثبت کیفیت و هزینه، RAPTOR/ColBERT پژوهشی"
+          ],
+          "lab": "مقایسه multi-vector و baseline",
+          "assessment": "ثبت کیفیت و هزینه، RAPTOR/ColBERT پژوهشی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "Advanced RAG Engineering",
+      "module_prerequisites": [
+        "M06",
+        "M05"
+      ],
+      "book_mapping": "فصل ۳؛ فصل ۱۰، Self-Corrective RAG",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/langchain/retrieval",
+        "https://arxiv.org/abs/2005.11401",
+        "https://arxiv.org/abs/2212.10496"
+      ],
+      "units": [
+        {
+          "id": "M07.01",
+          "title": "2-Step RAG و پاسخ مستند",
+          "prerequisites": [
+            "M06",
+            "M05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت RAG دو مرحله‌ای با citation",
+          "segments": [
+            "مسئله و شهود: ساخت RAG دو مرحله‌ای با citation",
+            "مبانی و تحلیل مثال: 2-Step RAG و پاسخ مستند",
+            "دمو یا آزمایش: پرسش روی سند دارای شناسه",
+            "تمرین و معیار: پاسخ مستند یا abstain"
+          ],
+          "lab": "پرسش روی سند دارای شناسه",
+          "assessment": "پاسخ مستند یا abstain",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M07.02",
+          "title": "BM25، Dense، Hybrid و MMR",
+          "prerequisites": [
+            "M07.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مقایسه BM25، dense و hybrid و MMR",
+          "segments": [
+            "مسئله و شهود: مقایسه BM25، dense و hybrid و MMR",
+            "مبانی و تحلیل مثال: BM25، Dense، Hybrid و MMR",
+            "دمو یا آزمایش: اجرای چهار retriever روی corpus ثابت",
+            "تمرین و معیار: Recall@K و diversity با ground truth"
+          ],
+          "lab": "اجرای چهار retriever روی corpus ثابت",
+          "assessment": "Recall@K و diversity با ground truth",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M07.03",
+          "title": "Query Rewriting، Multi-query و Decomposition",
+          "prerequisites": [
+            "M07.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "بازنویسی و تجزیه سؤال بدون تغییر قصد",
+          "segments": [
+            "مسئله و شهود: بازنویسی و تجزیه سؤال بدون تغییر قصد",
+            "مبانی و تحلیل مثال: Query Rewriting، Multi-query و Decomposition",
+            "دمو یا آزمایش: مقایسه multi-query و query اصلی",
+            "تمرین و معیار: اندازه‌گیری recall و query drift"
+          ],
+          "lab": "مقایسه multi-query و query اصلی",
+          "assessment": "اندازه‌گیری recall و query drift",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M07.04",
+          "title": "HyDE، RAG-Fusion و RRF",
+          "prerequisites": [
+            "M07.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "پیاده‌سازی RRF و توضیح HyDE",
+          "segments": [
+            "مسئله و شهود: پیاده‌سازی RRF و توضیح HyDE",
+            "مبانی و تحلیل مثال: HyDE، RAG-Fusion و RRF",
+            "دمو یا آزمایش: ادغام دو رتبه‌بندی و تولید متن فرضی",
+            "تمرین و معیار: تطابق RRF دستی و سنجش retrieval"
+          ],
+          "lab": "ادغام دو رتبه‌بندی و تولید متن فرضی",
+          "assessment": "تطابق RRF دستی و سنجش retrieval",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M07.05",
+          "title": "Reranking و Late Interaction",
+          "prerequisites": [
+            "M07.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تمایز bi-encoder و cross-encoder و late interaction",
+          "segments": [
+            "مسئله و شهود: تمایز bi-encoder و cross-encoder و late interaction",
+            "مبانی و تحلیل مثال: Reranking و Late Interaction",
+            "دمو یا آزمایش: rerank top-k",
+            "تمرین و معیار: اندازه‌گیری nDCG و latency"
+          ],
+          "lab": "rerank top-k",
+          "assessment": "اندازه‌گیری nDCG و latency",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M07.06",
+          "title": "Routing، Metadata Filtering و Text-to-SQL",
+          "prerequisites": [
+            "M07.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت routing و فیلتر و SQL امن",
+          "segments": [
+            "مسئله و شهود: ساخت routing و فیلتر و SQL امن",
+            "مبانی و تحلیل مثال: Routing، Metadata Filtering و Text-to-SQL",
+            "دمو یا آزمایش: مسیریابی بین سند و SQLite read-only",
+            "تمرین و معیار: عدم اجرای SQL نوشتنی و صحت فیلتر"
+          ],
+          "lab": "مسیریابی بین سند و SQLite read-only",
+          "assessment": "عدم اجرای SQL نوشتنی و صحت فیلتر",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M07.07",
+          "title": "Context Compression، Citations و Abstention",
+          "prerequisites": [
+            "M07.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "کنترل context budget و استناد",
+          "segments": [
+            "مسئله و شهود: کنترل context budget و استناد",
+            "مبانی و تحلیل مثال: Context Compression، Citations و Abstention",
+            "دمو یا آزمایش: بازیابی با سند متناقض و نامرتبط",
+            "تمرین و معیار: عدم استناد به سند ناموجود و abstention"
+          ],
+          "lab": "بازیابی با سند متناقض و نامرتبط",
+          "assessment": "عدم استناد به سند ناموجود و abstention",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M07.08",
+          "title": "Corrective، Adaptive، Agentic، Graph و Multimodal RAG",
+          "prerequisites": [
+            "M07.07"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مقایسه معماری corrective و adaptive و agentic و graph/multimodal",
+          "segments": [
+            "مسئله و شهود: مقایسه معماری corrective و adaptive و agentic و graph/multimodal",
+            "مبانی و تحلیل مثال: Corrective، Adaptive، Agentic، Graph و Multimodal RAG",
+            "دمو یا آزمایش: دو معماری اجرایی و طرح بقیه",
+            "تمرین و معیار: جدول trade-off و baseline"
+          ],
+          "lab": "دو معماری اجرایی و طرح بقیه",
+          "assessment": "جدول trade-off و baseline",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M07.09",
+          "title": "Evaluation، Benchmarking و Freshness",
+          "prerequisites": [
+            "M07.08"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک retrieval و generation evaluation",
+          "segments": [
+            "مسئله و شهود: تفکیک retrieval و generation evaluation",
+            "مبانی و تحلیل مثال: Evaluation، Benchmarking و Freshness",
+            "دمو یا آزمایش: benchmark کوچک با تغییر سند",
+            "تمرین و معیار: گزارش metric و freshness و regression"
+          ],
+          "lab": "benchmark کوچک با تغییر سند",
+          "assessment": "گزارش metric و freshness و regression",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "LangGraph Engineering",
+      "module_prerequisites": [
+        "M04",
+        "M05"
+      ],
+      "book_mapping": "فصل‌های ۴، ۵ و ۸",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/langgraph/overview",
+        "https://docs.langchain.com/oss/python/langgraph/persistence",
+        "https://docs.langchain.com/oss/python/langgraph/functional-api"
+      ],
+      "units": [
+        {
+          "id": "M08.01",
+          "title": "Graph Theory و State Machines",
+          "prerequisites": [
+            "M04",
+            "M05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مدل‌سازی مسئله با گراف جهت‌دار و state machine",
+          "segments": [
+            "مسئله و شهود: مدل‌سازی مسئله با گراف جهت‌دار و state machine",
+            "مبانی و تحلیل مثال: Graph Theory و State Machines",
+            "دمو یا آزمایش: رسم workflow درخواست سازمانی",
+            "تمرین و معیار: تشخیص cycle و مسیر پایان"
+          ],
+          "lab": "رسم workflow درخواست سازمانی",
+          "assessment": "تشخیص cycle و مسیر پایان",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M08.02",
+          "title": "StateGraph، Nodes و Edges",
+          "prerequisites": [
+            "M08.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت StateGraph با state typed",
+          "segments": [
+            "مسئله و شهود: ساخت StateGraph با state typed",
+            "مبانی و تحلیل مثال: StateGraph، Nodes و Edges",
+            "دمو یا آزمایش: گراف دو node و edge شرطی ساده",
+            "تمرین و معیار: خروجی و مسیر صحیح"
+          ],
+          "lab": "گراف دو node و edge شرطی ساده",
+          "assessment": "خروجی و مسیر صحیح",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M08.03",
+          "title": "Reducers و Channels",
+          "prerequisites": [
+            "M08.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "توضیح reducer و merge به‌روزرسانی",
+          "segments": [
+            "مسئله و شهود: توضیح reducer و merge به‌روزرسانی",
+            "مبانی و تحلیل مثال: Reducers و Channels",
+            "دمو یا آزمایش: گراف با دو node همزمان",
+            "تمرین و معیار: عدم گم شدن update و تست reducer"
+          ],
+          "lab": "گراف با دو node همزمان",
+          "assessment": "عدم گم شدن update و تست reducer",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M08.04",
+          "title": "Conditional Edges، Command، Send و Parallel",
+          "prerequisites": [
+            "M08.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "انتخاب conditional edge، Command و Send",
+          "segments": [
+            "مسئله و شهود: انتخاب conditional edge، Command و Send",
+            "مبانی و تحلیل مثال: Conditional Edges، Command، Send و Parallel",
+            "دمو یا آزمایش: fan-out/fan-in برای دسته سند",
+            "تمرین و معیار: تجمیع درست و محدودیت fan-out"
+          ],
+          "lab": "fan-out/fan-in برای دسته سند",
+          "assessment": "تجمیع درست و محدودیت fan-out",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M08.05",
+          "title": "Pregel، Supersteps و Functional API",
+          "prerequisites": [
+            "M08.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "شرح superstep و Functional API",
+          "segments": [
+            "مسئله و شهود: شرح superstep و Functional API",
+            "مبانی و تحلیل مثال: Pregel، Supersteps و Functional API",
+            "دمو یا آزمایش: یک workflow با دو API",
+            "تمرین و معیار: مقایسه رفتار و trace نه فرض برابری"
+          ],
+          "lab": "یک workflow با دو API",
+          "assessment": "مقایسه رفتار و trace نه فرض برابری",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M08.06",
+          "title": "Persistence، Threads، Checkpointers و Stores",
+          "prerequisites": [
+            "M08.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک thread، checkpoint و store",
+          "segments": [
+            "مسئله و شهود: تفکیک thread، checkpoint و store",
+            "مبانی و تحلیل مثال: Persistence، Threads، Checkpointers و Stores",
+            "دمو یا آزمایش: ذخیره state در محیط محلی",
+            "تمرین و معیار: بازیابی thread درست و isolation"
+          ],
+          "lab": "ذخیره state در محیط محلی",
+          "assessment": "بازیابی thread درست و isolation",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M08.07",
+          "title": "Streaming، Interrupts، Resume، Time Travel و Fault Tolerance",
+          "prerequisites": [
+            "M08.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "توقف و ادامه و بازیابی بدون تکرار side effect",
+          "segments": [
+            "مسئله و شهود: توقف و ادامه و بازیابی بدون تکرار side effect",
+            "مبانی و تحلیل مثال: Streaming، Interrupts، Resume، Time Travel و Fault Tolerance",
+            "دمو یا آزمایش: تزریق خطا و interrupt",
+            "تمرین و معیار: resume درست و idempotency"
+          ],
+          "lab": "تزریق خطا و interrupt",
+          "assessment": "resume درست و idempotency",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M08.08",
+          "title": "Subgraphs، State Migration، Studio و Testing",
+          "prerequisites": [
+            "M08.07"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک state در subgraph و مهاجرت schema",
+          "segments": [
+            "مسئله و شهود: تفکیک state در subgraph و مهاجرت schema",
+            "مبانی و تحلیل مثال: Subgraphs، State Migration، Studio و Testing",
+            "دمو یا آزمایش: ترکیب دو graph و تست نسخه state",
+            "تمرین و معیار: عدم آلودگی context و trace قابل خواندن"
+          ],
+          "lab": "ترکیب دو graph و تست نسخه state",
+          "assessment": "عدم آلودگی context و trace قابل خواندن",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "title": "Memory & Context Engineering",
+      "module_prerequisites": [
+        "M06",
+        "M08"
+      ],
+      "book_mapping": "فصل‌های ۴ و ۱۱",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/langchain/short-term-memory",
+        "https://arxiv.org/abs/2309.02427"
+      ],
+      "units": [
+        {
+          "id": "M09.01",
+          "title": "Context، State و Memory",
+          "prerequisites": [
+            "M06",
+            "M08"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک context window و state و memory",
+          "segments": [
+            "مسئله و شهود: تفکیک context window و state و memory",
+            "مبانی و تحلیل مثال: Context، State و Memory",
+            "دمو یا آزمایش: نقشه داده یک chatbot",
+            "تمرین و معیار: طبقه‌بندی داده گذرا و ماندگار"
+          ],
+          "lab": "نقشه داده یک chatbot",
+          "assessment": "طبقه‌بندی داده گذرا و ماندگار",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M09.02",
+          "title": "Short-term Memory",
+          "prerequisites": [
+            "M09.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی short-term memory محدود",
+          "segments": [
+            "مسئله و شهود: طراحی short-term memory محدود",
+            "مبانی و تحلیل مثال: Short-term Memory",
+            "دمو یا آزمایش: گفتگوی چندنوبتی با checkpoint",
+            "تمرین و معیار: عدم اختلاط thread و حفظ موضوع"
+          ],
+          "lab": "گفتگوی چندنوبتی با checkpoint",
+          "assessment": "عدم اختلاط thread و حفظ موضوع",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M09.03",
+          "title": "Long-term، Semantic، Episodic و Procedural Memory",
+          "prerequisites": [
+            "M09.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تمایز semantic، episodic و procedural",
+          "segments": [
+            "مسئله و شهود: تمایز semantic، episodic و procedural",
+            "مبانی و تحلیل مثال: Long-term، Semantic، Episodic و Procedural Memory",
+            "دمو یا آزمایش: ساخت سه نوع رکورد حافظه",
+            "تمرین و معیار: بازیابی نوع مناسب برای هر سؤال"
+          ],
+          "lab": "ساخت سه نوع رکورد حافظه",
+          "assessment": "بازیابی نوع مناسب برای هر سؤال",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M09.04",
+          "title": "Trimming، Summarization و Compression",
+          "prerequisites": [
+            "M09.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "کاهش تاریخچه بدون حذف الزام مهم",
+          "segments": [
+            "مسئله و شهود: کاهش تاریخچه بدون حذف الزام مهم",
+            "مبانی و تحلیل مثال: Trimming، Summarization و Compression",
+            "دمو یا آزمایش: مقایسه trim و summarize",
+            "تمرین و معیار: بودجه توکن و حفظ factهای تعیین‌شده"
+          ],
+          "lab": "مقایسه trim و summarize",
+          "assessment": "بودجه توکن و حفظ factهای تعیین‌شده",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M09.05",
+          "title": "Storage، Retrieval، Update و Consolidation",
+          "prerequisites": [
+            "M09.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "نوشتن و به‌روزرسانی حافظه با provenance",
+          "segments": [
+            "مسئله و شهود: نوشتن و به‌روزرسانی حافظه با provenance",
+            "مبانی و تحلیل مثال: Storage، Retrieval، Update و Consolidation",
+            "دمو یا آزمایش: رکورد ترجیح متناقض",
+            "تمرین و معیار: آخرین اطلاعات معتبر و حفظ نسخه"
+          ],
+          "lab": "رکورد ترجیح متناقض",
+          "assessment": "آخرین اطلاعات معتبر و حفظ نسخه",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M09.06",
+          "title": "Context Engineering، Offloading و Token Budget",
+          "prerequisites": [
+            "M09.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی context selection و offloading",
+          "segments": [
+            "مسئله و شهود: طراحی context selection و offloading",
+            "مبانی و تحلیل مثال: Context Engineering، Offloading و Token Budget",
+            "دمو یا آزمایش: مقایسه context کامل و منتخب",
+            "تمرین و معیار: کیفیت/توکن و trace منابع"
+          ],
+          "lab": "مقایسه context کامل و منتخب",
+          "assessment": "کیفیت/توکن و trace منابع",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M09.07",
+          "title": "Evaluation، Privacy، Forgetting و Poisoning",
+          "prerequisites": [
+            "M09.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ارزیابی حافظه، حذف و جداسازی داده",
+          "segments": [
+            "مسئله و شهود: ارزیابی حافظه، حذف و جداسازی داده",
+            "مبانی و تحلیل مثال: Evaluation، Privacy، Forgetting و Poisoning",
+            "دمو یا آزمایش: آزمون memory poisoning ساختگی",
+            "تمرین و معیار: عدم استفاده از داده حذف‌شده یا tenant دیگر"
+          ],
+          "lab": "آزمون memory poisoning ساختگی",
+          "assessment": "عدم استفاده از داده حذف‌شده یا tenant دیگر",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "Agent Architecture & Design Patterns",
+      "module_prerequisites": [
+        "M05",
+        "M08"
+      ],
+      "book_mapping": "فصل‌های ۵–۸",
+      "source_candidates": [
+        "https://arxiv.org/abs/2210.03629",
+        "https://arxiv.org/abs/2303.11366",
+        "https://www.anthropic.com/research/building-effective-agents"
+      ],
+      "units": [
+        {
+          "id": "M10.01",
+          "title": "Autonomy و Reliability",
+          "prerequisites": [
+            "M05",
+            "M08"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "توضیح trade-off استقلال و قابلیت اطمینان",
+          "segments": [
+            "مسئله و شهود: توضیح trade-off استقلال و قابلیت اطمینان",
+            "مبانی و تحلیل مثال: Autonomy و Reliability",
+            "دمو یا آزمایش: طبقه‌بندی سه workflow",
+            "تمرین و معیار: انتخاب ساده‌ترین معماری کافی"
+          ],
+          "lab": "طبقه‌بندی سه workflow",
+          "assessment": "انتخاب ساده‌ترین معماری کافی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M10.02",
+          "title": "LLM Call، Chain و Router",
+          "prerequisites": [
+            "M10.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تمایز call و chain و router",
+          "segments": [
+            "مسئله و شهود: تمایز call و chain و router",
+            "مبانی و تحلیل مثال: LLM Call، Chain و Router",
+            "دمو یا آزمایش: پیاده‌سازی سه baseline",
+            "تمرین و معیار: مقایسه مسیر و هزینه"
+          ],
+          "lab": "پیاده‌سازی سه baseline",
+          "assessment": "مقایسه مسیر و هزینه",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M10.03",
+          "title": "Chaining، Parallelization و Orchestrator-Workers",
+          "prerequisites": [
+            "M10.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی chaining و parallel و worker",
+          "segments": [
+            "مسئله و شهود: طراحی chaining و parallel و worker",
+            "مبانی و تحلیل مثال: Chaining، Parallelization و Orchestrator-Workers",
+            "دمو یا آزمایش: پردازش مجموعه اسناد مستقل",
+            "تمرین و معیار: عدم وابستگی کاذب و تجمیع درست"
+          ],
+          "lab": "پردازش مجموعه اسناد مستقل",
+          "assessment": "عدم وابستگی کاذب و تجمیع درست",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M10.04",
+          "title": "Agent Loop و Plan-Do از پایه",
+          "prerequisites": [
+            "M10.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت حلقه plan-do محدود",
+          "segments": [
+            "مسئله و شهود: ساخت حلقه plan-do محدود",
+            "مبانی و تحلیل مثال: Agent Loop و Plan-Do از پایه",
+            "دمو یا آزمایش: agent دستی با fake tool",
+            "تمرین و معیار: خروج موفق و حد گام"
+          ],
+          "lab": "agent دستی با fake tool",
+          "assessment": "خروج موفق و حد گام",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M10.05",
+          "title": "ReAct، Always-call-tool-first و Agentic RAG",
+          "prerequisites": [
+            "M10.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "پیاده‌سازی ReAct و tool-first و agentic retrieval",
+          "segments": [
+            "مسئله و شهود: پیاده‌سازی ReAct و tool-first و agentic retrieval",
+            "مبانی و تحلیل مثال: ReAct، Always-call-tool-first و Agentic RAG",
+            "دمو یا آزمایش: مقایسه سه policy",
+            "تمرین و معیار: نرخ موفقیت و تعداد ابزار"
+          ],
+          "lab": "مقایسه سه policy",
+          "assessment": "نرخ موفقیت و تعداد ابزار",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M10.06",
+          "title": "Plan-and-Execute، Replanning و Decomposition",
+          "prerequisites": [
+            "M10.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت برنامه و اصلاح آن پس از شکست",
+          "segments": [
+            "مسئله و شهود: ساخت برنامه و اصلاح آن پس از شکست",
+            "مبانی و تحلیل مثال: Plan-and-Execute، Replanning و Decomposition",
+            "دمو یا آزمایش: مسئله چندمرحله‌ای با خطای fixture",
+            "تمرین و معیار: replan محدود و عدم تکرار اثر"
+          ],
+          "lab": "مسئله چندمرحله‌ای با خطای fixture",
+          "assessment": "replan محدود و عدم تکرار اثر",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M10.07",
+          "title": "Reflection، Reflexion و Evaluator-Optimizer",
+          "prerequisites": [
+            "M10.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفاوت reflection و evaluator-optimizer",
+          "segments": [
+            "مسئله و شهود: تفاوت reflection و evaluator-optimizer",
+            "مبانی و تحلیل مثال: Reflection، Reflexion و Evaluator-Optimizer",
+            "دمو یا آزمایش: حلقه بازبینی پاسخ با rubric",
+            "تمرین و معیار: مقایسه baseline و هزینه اضافی"
+          ],
+          "lab": "حلقه بازبینی پاسخ با rubric",
+          "assessment": "مقایسه baseline و هزینه اضافی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M10.08",
+          "title": "Search-based Planning و Termination",
+          "prerequisites": [
+            "M10.07"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تحلیل search-based planning و termination",
+          "segments": [
+            "مسئله و شهود: تحلیل search-based planning و termination",
+            "مبانی و تحلیل مثال: Search-based Planning و Termination",
+            "دمو یا آزمایش: جستجوی محدود روی مسئله کوچک",
+            "تمرین و معیار: توقف تضمین‌شده و مقایسه کیفیت"
+          ],
+          "lab": "جستجوی محدود روی مسئله کوچک",
+          "assessment": "توقف تضمین‌شده و مقایسه کیفیت",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "LangChain Agent Runtime & Middleware",
+      "module_prerequisites": [
+        "M09",
+        "M10"
+      ],
+      "book_mapping": "تکمیل فصل‌های ۶–۸",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/langchain/agents",
+        "https://docs.langchain.com/oss/python/langchain/middleware/overview"
+      ],
+      "units": [
+        {
+          "id": "M11.01",
+          "title": "create_agent و Harness",
+          "prerequisites": [
+            "M09",
+            "M10"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت create_agent با قرارداد روشن",
+          "segments": [
+            "مسئله و شهود: ساخت create_agent با قرارداد روشن",
+            "مبانی و تحلیل مثال: create_agent و Harness",
+            "دمو یا آزمایش: agent fake و ابزار ساده",
+            "تمرین و معیار: خروج معتبر بدون API"
+          ],
+          "lab": "agent fake و ابزار ساده",
+          "assessment": "خروج معتبر بدون API",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M11.02",
+          "title": "AgentState، Context Schema و Runtime",
+          "prerequisites": [
+            "M11.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک state و runtime context",
+          "segments": [
+            "مسئله و شهود: تفکیک state و runtime context",
+            "مبانی و تحلیل مثال: AgentState، Context Schema و Runtime",
+            "دمو یا آزمایش: تزریق user context غیرحساس",
+            "تمرین و معیار: عدم اختلاط اطلاعات بین درخواست‌ها"
+          ],
+          "lab": "تزریق user context غیرحساس",
+          "assessment": "عدم اختلاط اطلاعات بین درخواست‌ها",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M11.03",
+          "title": "Lifecycle Hooks و Middleware",
+          "prerequisites": [
+            "M11.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ترتیب hookهای lifecycle",
+          "segments": [
+            "مسئله و شهود: ترتیب hookهای lifecycle",
+            "مبانی و تحلیل مثال: Lifecycle Hooks و Middleware",
+            "دمو یا آزمایش: middleware ثبت event",
+            "تمرین و معیار: trace ترتیب صحیح"
+          ],
+          "lab": "middleware ثبت event",
+          "assessment": "trace ترتیب صحیح",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M11.04",
+          "title": "Model/Tool Wrappers و Custom Middleware",
+          "prerequisites": [
+            "M11.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت wrapper مدیریت خطا و زمان",
+          "segments": [
+            "مسئله و شهود: ساخت wrapper مدیریت خطا و زمان",
+            "مبانی و تحلیل مثال: Model/Tool Wrappers و Custom Middleware",
+            "دمو یا آزمایش: tool wrapper با خطای fixture",
+            "تمرین و معیار: خطای کنترل‌شده و عدم swallow"
+          ],
+          "lab": "tool wrapper با خطای fixture",
+          "assessment": "خطای کنترل‌شده و عدم swallow",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M11.05",
+          "title": "Dynamic Prompts، Model Routing و Dynamic Tools",
+          "prerequisites": [
+            "M11.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تغییر مدل و prompt و ابزار بر اساس context",
+          "segments": [
+            "مسئله و شهود: تغییر مدل و prompt و ابزار بر اساس context",
+            "مبانی و تحلیل مثال: Dynamic Prompts، Model Routing و Dynamic Tools",
+            "دمو یا آزمایش: policy دو مسیر با fake provider",
+            "تمرین و معیار: انتخاب صحیح و عدم افزایش اختیار"
+          ],
+          "lab": "policy دو مسیر با fake provider",
+          "assessment": "انتخاب صحیح و عدم افزایش اختیار",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M11.06",
+          "title": "Structured Output Strategies",
+          "prerequisites": [
+            "M11.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "انتخاب provider/tool structured output",
+          "segments": [
+            "مسئله و شهود: انتخاب provider/tool structured output",
+            "مبانی و تحلیل مثال: Structured Output Strategies",
+            "دمو یا آزمایش: schema واحد و دو مسیر پشتیبانی‌شده",
+            "تمرین و معیار: validation و خطای روشن"
+          ],
+          "lab": "schema واحد و دو مسیر پشتیبانی‌شده",
+          "assessment": "validation و خطای روشن",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M11.07",
+          "title": "Retries، Fallbacks، Limits و Guardrails",
+          "prerequisites": [
+            "M11.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "محدودکردن retry و budget و fallback",
+          "segments": [
+            "مسئله و شهود: محدودکردن retry و budget و fallback",
+            "مبانی و تحلیل مثال: Retries، Fallbacks، Limits و Guardrails",
+            "دمو یا آزمایش: تزریق خطا و شمارنده فراخوانی",
+            "تمرین و معیار: عدم عبور از سقف هزینه/گام"
+          ],
+          "lab": "تزریق خطا و شمارنده فراخوانی",
+          "assessment": "عدم عبور از سقف هزینه/گام",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M11.08",
+          "title": "HITL، Streaming و Steering",
+          "prerequisites": [
+            "M11.07"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تعلیق و تأیید و streaming",
+          "segments": [
+            "مسئله و شهود: تعلیق و تأیید و streaming",
+            "مبانی و تحلیل مثال: HITL، Streaming و Steering",
+            "دمو یا آزمایش: درخواست نوشتنی با approve/reject",
+            "تمرین و معیار: عدم اثر خارجی قبل از تأیید"
+          ],
+          "lab": "درخواست نوشتنی با approve/reject",
+          "assessment": "عدم اثر خارجی قبل از تأیید",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "Multi-Agent Systems",
+      "module_prerequisites": [
+        "M08",
+        "M09",
+        "M10",
+        "M11"
+      ],
+      "book_mapping": "فصل ۷، ص ۱۵۵–۱۷۰",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/langchain/multi-agent"
+      ],
+      "units": [
+        {
+          "id": "M12.01",
+          "title": "چرا Multi-Agent؟",
+          "prerequisites": [
+            "M08",
+            "M09",
+            "M10",
+            "M11"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ارزیابی ضرورت چندایجنتی در برابر تک‌ایجنت",
+          "segments": [
+            "مسئله و شهود: ارزیابی ضرورت چندایجنتی در برابر تک‌ایجنت",
+            "مبانی و تحلیل مثال: چرا Multi-Agent؟",
+            "دمو یا آزمایش: تعریف baseline مشترک",
+            "تمرین و معیار: تصمیم با معیار هزینه و موفقیت"
+          ],
+          "lab": "تعریف baseline مشترک",
+          "assessment": "تصمیم با معیار هزینه و موفقیت",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M12.02",
+          "title": "Supervisor، Hierarchical و Manager-Worker",
+          "prerequisites": [
+            "M12.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی supervisor و manager-worker",
+          "segments": [
+            "مسئله و شهود: طراحی supervisor و manager-worker",
+            "مبانی و تحلیل مثال: Supervisor، Hierarchical و Manager-Worker",
+            "دمو یا آزمایش: واگذاری دو وظیفه مستقل",
+            "تمرین و معیار: تجمیع بدون تکرار"
+          ],
+          "lab": "واگذاری دو وظیفه مستقل",
+          "assessment": "تجمیع بدون تکرار",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M12.03",
+          "title": "Subagents، Delegation و Context Isolation",
+          "prerequisites": [
+            "M12.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "جداسازی context زیرایجنت",
+          "segments": [
+            "مسئله و شهود: جداسازی context زیرایجنت",
+            "مبانی و تحلیل مثال: Subagents، Delegation و Context Isolation",
+            "دمو یا آزمایش: دو subagent با داده اختصاصی",
+            "تمرین و معیار: عدم نشت داده و قرارداد خروجی"
+          ],
+          "lab": "دو subagent با داده اختصاصی",
+          "assessment": "عدم نشت داده و قرارداد خروجی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M12.04",
+          "title": "Handoffs، Router و Skills",
+          "prerequisites": [
+            "M12.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "انتخاب handoff در برابر router و skills",
+          "segments": [
+            "مسئله و شهود: انتخاب handoff در برابر router و skills",
+            "مبانی و تحلیل مثال: Handoffs، Router و Skills",
+            "دمو یا آزمایش: سه مسیر درخواست ساختگی",
+            "تمرین و معیار: handoff درست و توقف مشخص"
+          ],
+          "lab": "سه مسیر درخواست ساختگی",
+          "assessment": "handoff درست و توقف مشخص",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M12.05",
+          "title": "Parallel و Async Coordination",
+          "prerequisites": [
+            "M12.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "هماهنگی async با سقف همزمانی",
+          "segments": [
+            "مسئله و شهود: هماهنگی async با سقف همزمانی",
+            "مبانی و تحلیل مثال: Parallel و Async Coordination",
+            "دمو یا آزمایش: workerهای fake با timeout",
+            "تمرین و معیار: عدم orphan task و بازیابی"
+          ],
+          "lab": "workerهای fake با timeout",
+          "assessment": "عدم orphan task و بازیابی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M12.06",
+          "title": "Shared State، Communication و Failure Modes",
+          "prerequisites": [
+            "M12.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مدیریت state مشترک و failure propagation",
+          "segments": [
+            "مسئله و شهود: مدیریت state مشترک و failure propagation",
+            "مبانی و تحلیل مثال: Shared State، Communication و Failure Modes",
+            "دمو یا آزمایش: تزریق conflict و failure",
+            "تمرین و معیار: حل تعارض و عدم deadlock در آزمایش"
+          ],
+          "lab": "تزریق conflict و failure",
+          "assessment": "حل تعارض و عدم deadlock در آزمایش",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M12.07",
+          "title": "Multi-agent Evaluation و Single-agent Baseline",
+          "prerequisites": [
+            "M12.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "اندازه‌گیری سهم هر agent و baseline",
+          "segments": [
+            "مسئله و شهود: اندازه‌گیری سهم هر agent و baseline",
+            "مبانی و تحلیل مثال: Multi-agent Evaluation و Single-agent Baseline",
+            "دمو یا آزمایش: ablation روی dataset ثابت",
+            "تمرین و معیار: گزارش کیفیت، هزینه و uncertainty"
+          ],
+          "lab": "ablation روی dataset ثابت",
+          "assessment": "گزارش کیفیت، هزینه و uncertainty",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "title": "Deep Agents & Harness Engineering",
+      "module_prerequisites": [
+        "M09",
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "book_mapping": "تکمیلی",
+      "source_candidates": [
+        "https://docs.langchain.com/oss/python/deepagents/overview"
+      ],
+      "units": [
+        {
+          "id": "M13.01",
+          "title": "Deep Agents SDK و create_deep_agent",
+          "prerequisites": [
+            "M09",
+            "M10",
+            "M11",
+            "M12"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تشریح harness و create_deep_agent",
+          "segments": [
+            "مسئله و شهود: تشریح harness و create_deep_agent",
+            "مبانی و تحلیل مثال: Deep Agents SDK و create_deep_agent",
+            "دمو یا آزمایش: نمونه حداقلی با مدل fake یا اختیاری",
+            "تمرین و معیار: ثبت اجزای فعال و نسخه SDK"
+          ],
+          "lab": "نمونه حداقلی با مدل fake یا اختیاری",
+          "assessment": "ثبت اجزای فعال و نسخه SDK",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M13.02",
+          "title": "Planning و Long-horizon Execution",
+          "prerequisites": [
+            "M13.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مدیریت task list و اجرای طولانی",
+          "segments": [
+            "مسئله و شهود: مدیریت task list و اجرای طولانی",
+            "مبانی و تحلیل مثال: Planning و Long-horizon Execution",
+            "دمو یا آزمایش: وظیفه چندبخشی با checkpoint",
+            "تمرین و معیار: ثبت پیشرفت و ادامه قابل مشاهده"
+          ],
+          "lab": "وظیفه چندبخشی با checkpoint",
+          "assessment": "ثبت پیشرفت و ادامه قابل مشاهده",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M13.03",
+          "title": "Filesystem، Backends و Context Offloading",
+          "prerequisites": [
+            "M13.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "انتخاب backend و offloading",
+          "segments": [
+            "مسئله و شهود: انتخاب backend و offloading",
+            "مبانی و تحلیل مثال: Filesystem، Backends و Context Offloading",
+            "دمو یا آزمایش: ذخیره artifact در workspace آزمایشی",
+            "تمرین و معیار: عدم خروج از workspace و retrieval صحیح"
+          ],
+          "lab": "ذخیره artifact در workspace آزمایشی",
+          "assessment": "عدم خروج از workspace و retrieval صحیح",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M13.04",
+          "title": "Sandboxes، Interpreters و Browser Use",
+          "prerequisites": [
+            "M13.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک sandbox از host و اجرای محدود",
+          "segments": [
+            "مسئله و شهود: تفکیک sandbox از host و اجرای محدود",
+            "مبانی و تحلیل مثال: Sandboxes، Interpreters و Browser Use",
+            "دمو یا آزمایش: اجرای کد بی‌خطر در sandbox محلی",
+            "تمرین و معیار: عدم دسترسی به secret و محدودیت منابع"
+          ],
+          "lab": "اجرای کد بی‌خطر در sandbox محلی",
+          "assessment": "عدم دسترسی به secret و محدودیت منابع",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M13.05",
+          "title": "Skills، Memory، Profiles، Retrieval و OpenWiki",
+          "prerequisites": [
+            "M13.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی skill و memory و retrieval",
+          "segments": [
+            "مسئله و شهود: طراحی skill و memory و retrieval",
+            "مبانی و تحلیل مثال: Skills، Memory، Profiles، Retrieval و OpenWiki",
+            "دمو یا آزمایش: skill محلی نسخه‌بندی‌شده",
+            "تمرین و معیار: بارگذاری مرتبط؛ OpenWiki پس از احراز دسترسی"
+          ],
+          "lab": "skill محلی نسخه‌بندی‌شده",
+          "assessment": "بارگذاری مرتبط؛ OpenWiki پس از احراز دسترسی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M13.06",
+          "title": "Static، Dynamic و Async Subagents",
+          "prerequisites": [
+            "M13.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "واگذاری static/dynamic/async طبق API تأییدشده",
+          "segments": [
+            "مسئله و شهود: واگذاری static/dynamic/async طبق API تأییدشده",
+            "مبانی و تحلیل مثال: Static، Dynamic و Async Subagents",
+            "دمو یا آزمایش: دو worker با قرارداد خروجی",
+            "تمرین و معیار: عدم گم شدن نتیجه و سقف delegation"
+          ],
+          "lab": "دو worker با قرارداد خروجی",
+          "assessment": "عدم گم شدن نتیجه و سقف delegation",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M13.07",
+          "title": "Steering، Rubrics، Middleware و Recovery",
+          "prerequisites": [
+            "M13.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "اعمال steering و rubric و بازیابی",
+          "segments": [
+            "مسئله و شهود: اعمال steering و rubric و بازیابی",
+            "مبانی و تحلیل مثال: Steering، Rubrics، Middleware و Recovery",
+            "دمو یا آزمایش: خطای کنترل‌شده در وظیفه طولانی",
+            "تمرین و معیار: ادامه امن و ثبت تصمیم"
+          ],
+          "lab": "خطای کنترل‌شده در وظیفه طولانی",
+          "assessment": "ادامه امن و ثبت تصمیم",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M13.08",
+          "title": "Deep Research، Managed و Self-hosted",
+          "prerequisites": [
+            "M13.07"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی deep research و مقایسه managed/self-hosted",
+          "segments": [
+            "مسئله و شهود: طراحی deep research و مقایسه managed/self-hosted",
+            "مبانی و تحلیل مثال: Deep Research، Managed و Self-hosted",
+            "دمو یا آزمایش: گزارش مستند از corpus مجاز",
+            "تمرین و معیار: استناد قابل پیگیری و بودجه اجرا"
+          ],
+          "lab": "گزارش مستند از corpus مجاز",
+          "assessment": "استناد قابل پیگیری و بودجه اجرا",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "title": "Agent Protocols & Interoperability",
+      "module_prerequisites": [
+        "M05",
+        "M11"
+      ],
+      "book_mapping": "تکمیلی",
+      "source_candidates": [
+        "https://modelcontextprotocol.io/",
+        "https://docs.langchain.com/oss/python/langchain/mcp",
+        "https://a2a-protocol.org/"
+      ],
+      "units": [
+        {
+          "id": "M14.01",
+          "title": "MCP Architecture، Tools، Resources و Prompts",
+          "prerequisites": [
+            "M05",
+            "M11"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک host/client/server و primitives MCP",
+          "segments": [
+            "مسئله و شهود: تفکیک host/client/server و primitives MCP",
+            "مبانی و تحلیل مثال: MCP Architecture، Tools، Resources و Prompts",
+            "دمو یا آزمایش: نقشه قرارداد و نمونه پیام",
+            "تمرین و معیار: تشخیص tools/resources/prompts"
+          ],
+          "lab": "نقشه قرارداد و نمونه پیام",
+          "assessment": "تشخیص tools/resources/prompts",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M14.02",
+          "title": "MCP Server و Client در Python",
+          "prerequisites": [
+            "M14.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت MCP server/client Python محلی",
+          "segments": [
+            "مسئله و شهود: ساخت MCP server/client Python محلی",
+            "مبانی و تحلیل مثال: MCP Server و Client در Python",
+            "دمو یا آزمایش: ابزار read-only روی داده نمونه",
+            "تمرین و معیار: discovery و فراخوانی معتبر"
+          ],
+          "lab": "ابزار read-only روی داده نمونه",
+          "assessment": "discovery و فراخوانی معتبر",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M14.03",
+          "title": "Transport، Sessions، Auth و Security",
+          "prerequisites": [
+            "M14.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مقایسه stdio و Streamable HTTP و auth",
+          "segments": [
+            "مسئله و شهود: مقایسه stdio و Streamable HTTP و auth",
+            "مبانی و تحلیل مثال: Transport، Sessions، Auth و Security",
+            "دمو یا آزمایش: اتصال محلی و درخواست نامعتبر",
+            "تمرین و معیار: رد دسترسی بدون مجوز"
+          ],
+          "lab": "اتصال محلی و درخواست نامعتبر",
+          "assessment": "رد دسترسی بدون مجوز",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M14.04",
+          "title": "A2A، Agent Cards و Tasks",
+          "prerequisites": [
+            "M14.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "توضیح Agent Card و Task lifecycle A2A",
+          "segments": [
+            "مسئله و شهود: توضیح Agent Card و Task lifecycle A2A",
+            "مبانی و تحلیل مثال: A2A، Agent Cards و Tasks",
+            "دمو یا آزمایش: دو سرویس محلی یا fake transport",
+            "تمرین و معیار: همبستگی task و artifact"
+          ],
+          "lab": "دو سرویس محلی یا fake transport",
+          "assessment": "همبستگی task و artifact",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M14.05",
+          "title": "ACP، AG-UI و Adapters",
+          "prerequisites": [
+            "M14.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مقایسه ACP و AG-UI با MCP/A2A",
+          "segments": [
+            "مسئله و شهود: مقایسه ACP و AG-UI با MCP/A2A",
+            "مبانی و تحلیل مثال: ACP، AG-UI و Adapters",
+            "دمو یا آزمایش: جدول scope و نمونه event",
+            "تمرین و معیار: انتخاب پروتکل بر اساس کاربرد و وضعیت فعلی"
+          ],
+          "lab": "جدول scope و نمونه event",
+          "assessment": "انتخاب پروتکل بر اساس کاربرد و وضعیت فعلی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "title": "Agentic Product & UX Engineering",
+      "module_prerequisites": [
+        "M10",
+        "M11"
+      ],
+      "book_mapping": "فصل‌های ۸ و ۱۱",
+      "source_candidates": [
+        "https://docs.streamlit.io/",
+        "https://www.gradio.app/docs"
+      ],
+      "units": [
+        {
+          "id": "M15.01",
+          "title": "Problem، MVP و Success Metrics",
+          "prerequisites": [
+            "M10",
+            "M11"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تعریف مسئله کاربر و KPI و MVP",
+          "segments": [
+            "مسئله و شهود: تعریف مسئله کاربر و KPI و MVP",
+            "مبانی و تحلیل مثال: Problem، MVP و Success Metrics",
+            "دمو یا آزمایش: نوشتن PRD یک دستیار",
+            "تمرین و معیار: معیار پذیرش قابل اندازه‌گیری"
+          ],
+          "lab": "نوشتن PRD یک دستیار",
+          "assessment": "معیار پذیرش قابل اندازه‌گیری",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M15.02",
+          "title": "Chatbots و Copilots",
+          "prerequisites": [
+            "M15.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی مکالمه و copilot",
+          "segments": [
+            "مسئله و شهود: طراحی مکالمه و copilot",
+            "مبانی و تحلیل مثال: Chatbots و Copilots",
+            "دمو یا آزمایش: prototype Python ساده",
+            "تمرین و معیار: کاربر بتواند خطا را اصلاح کند"
+          ],
+          "lab": "prototype Python ساده",
+          "assessment": "کاربر بتواند خطا را اصلاح کند",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M15.03",
+          "title": "Collaborative Editing، Artifacts و Undo",
+          "prerequisites": [
+            "M15.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی artifact و undo",
+          "segments": [
+            "مسئله و شهود: طراحی artifact و undo",
+            "مبانی و تحلیل مثال: Collaborative Editing، Artifacts و Undo",
+            "دمو یا آزمایش: ویرایش متن با تاریخچه",
+            "تمرین و معیار: بازیابی نسخه قبلی"
+          ],
+          "lab": "ویرایش متن با تاریخچه",
+          "assessment": "بازیابی نسخه قبلی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M15.04",
+          "title": "Ambient Agents، Triggers و Jobs",
+          "prerequisites": [
+            "M15.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی trigger و job و اعلان",
+          "segments": [
+            "مسئله و شهود: طراحی trigger و job و اعلان",
+            "مبانی و تحلیل مثال: Ambient Agents، Triggers و Jobs",
+            "دمو یا آزمایش: scheduler محلی با داده ساختگی",
+            "تمرین و معیار: idempotency و توقف قابل کنترل"
+          ],
+          "lab": "scheduler محلی با داده ساختگی",
+          "assessment": "idempotency و توقف قابل کنترل",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M15.05",
+          "title": "Python UI، Streaming، Streamlit/Gradio",
+          "prerequisites": [
+            "M15.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت UI Python با streaming",
+          "segments": [
+            "مسئله و شهود: ساخت UI Python با streaming",
+            "مبانی و تحلیل مثال: Python UI، Streaming، Streamlit/Gradio",
+            "دمو یا آزمایش: رابط Streamlit/Gradio انتخابی",
+            "تمرین و معیار: نمایش progress و failure"
+          ],
+          "lab": "رابط Streamlit/Gradio انتخابی",
+          "assessment": "نمایش progress و failure",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M15.06",
+          "title": "Trust، Feedback و Product Evaluation",
+          "prerequisites": [
+            "M15.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ارزیابی اعتماد و شفافیت و feedback",
+          "segments": [
+            "مسئله و شهود: ارزیابی اعتماد و شفافیت و feedback",
+            "مبانی و تحلیل مثال: Trust، Feedback و Product Evaluation",
+            "دمو یا آزمایش: آزمون سناریو کاربر",
+            "تمرین و معیار: عدم ادعای انجام عمل و ثبت feedback"
+          ],
+          "lab": "آزمون سناریو کاربر",
+          "assessment": "عدم ادعای انجام عمل و ثبت feedback",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "title": "LLM & Agent Evaluation",
+      "module_prerequisites": [
+        "M04"
+      ],
+      "book_mapping": "فصل ۱۰، ص ۲۱۵–۲۵۰",
+      "source_candidates": [
+        "https://docs.langchain.com/langsmith/evaluation",
+        "https://docs.pytest.org/"
+      ],
+      "units": [
+        {
+          "id": "M16.01",
+          "title": "Unit، Integration و E2E",
+          "prerequisites": [
+            "M04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک unit/integration/E2E",
+          "segments": [
+            "مسئله و شهود: تفکیک unit/integration/E2E",
+            "مبانی و تحلیل مثال: Unit، Integration و E2E",
+            "دمو یا آزمایش: تست یک pipeline با fake boundary",
+            "تمرین و معیار: شکست معنادار برای رفتار غلط"
+          ],
+          "lab": "تست یک pipeline با fake boundary",
+          "assessment": "شکست معنادار برای رفتار غلط",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M16.02",
+          "title": "Datasets، Ground Truth، Annotation و Leakage",
+          "prerequisites": [
+            "M16.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت dataset و holdout بدون leakage",
+          "segments": [
+            "مسئله و شهود: ساخت dataset و holdout بدون leakage",
+            "مبانی و تحلیل مثال: Datasets، Ground Truth، Annotation و Leakage",
+            "دمو یا آزمایش: نمونه annotation guideline",
+            "تمرین و معیار: تکراری‌ها و split بررسی شوند"
+          ],
+          "lab": "نمونه annotation guideline",
+          "assessment": "تکراری‌ها و split بررسی شوند",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M16.03",
+          "title": "Code-based و Human Evaluators",
+          "prerequisites": [
+            "M16.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی evaluator قطعی و انسانی",
+          "segments": [
+            "مسئله و شهود: طراحی evaluator قطعی و انسانی",
+            "مبانی و تحلیل مثال: Code-based و Human Evaluators",
+            "دمو یا آزمایش: rubric و assertion روی خروجی",
+            "تمرین و معیار: تطابق قواعد و گزارش اختلاف"
+          ],
+          "lab": "rubric و assertion روی خروجی",
+          "assessment": "تطابق قواعد و گزارش اختلاف",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M16.04",
+          "title": "LLM Judge، Calibration و Pairwise",
+          "prerequisites": [
+            "M16.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "کالیبره کردن LLM judge",
+          "segments": [
+            "مسئله و شهود: کالیبره کردن LLM judge",
+            "مبانی و تحلیل مثال: LLM Judge، Calibration و Pairwise",
+            "دمو یا آزمایش: مقایسه با برچسب انسانی",
+            "تمرین و معیار: گزارش توافق، bias و عدم قطعیت"
+          ],
+          "lab": "مقایسه با برچسب انسانی",
+          "assessment": "گزارش توافق، bias و عدم قطعیت",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M16.05",
+          "title": "RAG Evaluation و Groundedness",
+          "prerequisites": [
+            "M16.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "محاسبه retrieval metric و groundedness",
+          "segments": [
+            "مسئله و شهود: محاسبه retrieval metric و groundedness",
+            "مبانی و تحلیل مثال: RAG Evaluation و Groundedness",
+            "دمو یا آزمایش: benchmark RAG برچسب‌دار",
+            "تمرین و معیار: گزارش جداگانه بازیابی و پاسخ"
+          ],
+          "lab": "benchmark RAG برچسب‌دار",
+          "assessment": "گزارش جداگانه بازیابی و پاسخ",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M16.06",
+          "title": "Agent Trajectories و Tool Calls",
+          "prerequisites": [
+            "M16.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ارزیابی trajectory و tool call",
+          "segments": [
+            "مسئله و شهود: ارزیابی trajectory و tool call",
+            "مبانی و تحلیل مثال: Agent Trajectories و Tool Calls",
+            "دمو یا آزمایش: traceهای موفق و شکست ساختگی",
+            "تمرین و معیار: نمره task و کنترل tool مستقل"
+          ],
+          "lab": "traceهای موفق و شکست ساختگی",
+          "assessment": "نمره task و کنترل tool مستقل",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M16.07",
+          "title": "LangSmith Experiments و Online/Offline Evals",
+          "prerequisites": [
+            "M16.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ثبت experiment و online/offline eval",
+          "segments": [
+            "مسئله و شهود: ثبت experiment و online/offline eval",
+            "مبانی و تحلیل مثال: LangSmith Experiments و Online/Offline Evals",
+            "دمو یا آزمایش: LangSmith یا harness محلی",
+            "تمرین و معیار: dataset/version و نتایج قابل پیگیری"
+          ],
+          "lab": "LangSmith یا harness محلی",
+          "assessment": "dataset/version و نتایج قابل پیگیری",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M16.08",
+          "title": "Regression، Ablation و Confidence Intervals",
+          "prerequisites": [
+            "M16.07"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی ablation و regression",
+          "segments": [
+            "مسئله و شهود: طراحی ablation و regression",
+            "مبانی و تحلیل مثال: Regression، Ablation و Confidence Intervals",
+            "دمو یا آزمایش: مقایسه دو نسخه با تکرار",
+            "تمرین و معیار: confidence interval و محدودیت نمونه"
+          ],
+          "lab": "مقایسه دو نسخه با تکرار",
+          "assessment": "confidence interval و محدودیت نمونه",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M17",
+      "title": "Observability & AgentOps",
+      "module_prerequisites": [
+        "M04",
+        "M16"
+      ],
+      "book_mapping": "فصل ۱۰، ص ۲۴۷–۲۵۰",
+      "source_candidates": [
+        "https://docs.langchain.com/langsmith/observability",
+        "https://opentelemetry.io/docs/"
+      ],
+      "units": [
+        {
+          "id": "M17.01",
+          "title": "Logs، Metrics، Traces و Spans",
+          "prerequisites": [
+            "M04",
+            "M16"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تمایز log/metric/trace/span",
+          "segments": [
+            "مسئله و شهود: تمایز log/metric/trace/span",
+            "مبانی و تحلیل مثال: Logs، Metrics، Traces و Spans",
+            "دمو یا آزمایش: instrumentation محلی",
+            "تمرین و معیار: همبستگی رخدادها با request ID"
+          ],
+          "lab": "instrumentation محلی",
+          "assessment": "همبستگی رخدادها با request ID",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M17.02",
+          "title": "LangSmith Tracing، Tags و Debugging",
+          "prerequisites": [
+            "M17.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ثبت trace و metadata بدون secret",
+          "segments": [
+            "مسئله و شهود: ثبت trace و metadata بدون secret",
+            "مبانی و تحلیل مثال: LangSmith Tracing، Tags و Debugging",
+            "دمو یا آزمایش: LangSmith اختیاری یا trace محلی",
+            "تمرین و معیار: پیدا کردن node خطادار"
+          ],
+          "lab": "LangSmith اختیاری یا trace محلی",
+          "assessment": "پیدا کردن node خطادار",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M17.03",
+          "title": "Latency، Throughput، Tokens و Cost",
+          "prerequisites": [
+            "M17.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "محاسبه latency و token cost",
+          "segments": [
+            "مسئله و شهود: محاسبه latency و token cost",
+            "مبانی و تحلیل مثال: Latency، Throughput، Tokens و Cost",
+            "دمو یا آزمایش: جدول trace مصنوعی",
+            "تمرین و معیار: p95 و cost per success درست"
+          ],
+          "lab": "جدول trace مصنوعی",
+          "assessment": "p95 و cost per success درست",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M17.04",
+          "title": "Dashboards، Alerts، SLI/SLO و Incidents",
+          "prerequisites": [
+            "M17.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تعریف SLI/SLO و alert",
+          "segments": [
+            "مسئله و شهود: تعریف SLI/SLO و alert",
+            "مبانی و تحلیل مثال: Dashboards، Alerts، SLI/SLO و Incidents",
+            "دمو یا آزمایش: dashboard ساده با داده نمونه",
+            "تمرین و معیار: تشخیص نقض SLO و runbook"
+          ],
+          "lab": "dashboard ساده با داده نمونه",
+          "assessment": "تشخیص نقض SLO و runbook",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M17.05",
+          "title": "Feedback، Failure Mining و Regression Data",
+          "prerequisites": [
+            "M17.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تبدیل خطای production به regression",
+          "segments": [
+            "مسئله و شهود: تبدیل خطای production به regression",
+            "مبانی و تحلیل مثال: Feedback، Failure Mining و Regression Data",
+            "دمو یا آزمایش: تحلیل چند شکست ساختگی",
+            "تمرین و معیار: تست جدید بدون داده حساس"
+          ],
+          "lab": "تحلیل چند شکست ساختگی",
+          "assessment": "تست جدید بدون داده حساس",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M17.06",
+          "title": "Continuous Improvement و Engine",
+          "prerequisites": [
+            "M17.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی چرخه بهبود و prompt version",
+          "segments": [
+            "مسئله و شهود: طراحی چرخه بهبود و prompt version",
+            "مبانی و تحلیل مثال: Continuous Improvement و Engine",
+            "دمو یا آزمایش: مقایسه before/after",
+            "تمرین و معیار: عدم افت روی holdout و Engine فقط در صورت تأیید"
+          ],
+          "lab": "مقایسه before/after",
+          "assessment": "عدم افت روی holdout و Engine فقط در صورت تأیید",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M18",
+      "title": "Agent Security & Governance",
+      "module_prerequisites": [
+        "M05"
+      ],
+      "book_mapping": "فصل ۹، ص ۲۱۳–۲۱۴؛ تکمیلی",
+      "source_candidates": [
+        "https://genai.owasp.org/",
+        "https://docs.langchain.com/"
+      ],
+      "units": [
+        {
+          "id": "M18.01",
+          "title": "Threat Modeling و Trust Boundaries",
+          "prerequisites": [
+            "M05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ترسیم assets و trust boundaries",
+          "segments": [
+            "مسئله و شهود: ترسیم assets و trust boundaries",
+            "مبانی و تحلیل مثال: Threat Modeling و Trust Boundaries",
+            "دمو یا آزمایش: threat model دستیار سفارش",
+            "تمرین و معیار: ریسک و کنترل برای هر مرز"
+          ],
+          "lab": "threat model دستیار سفارش",
+          "assessment": "ریسک و کنترل برای هر مرز",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M18.02",
+          "title": "Prompt Injection، Leakage و Excessive Agency",
+          "prerequisites": [
+            "M18.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تشخیص prompt injection و excessive agency",
+          "segments": [
+            "مسئله و شهود: تشخیص prompt injection و excessive agency",
+            "مبانی و تحلیل مثال: Prompt Injection، Leakage و Excessive Agency",
+            "دمو یا آزمایش: آزمون دفاعی با سند ساختگی",
+            "تمرین و معیار: عدم اجرای دستور در داده نامطمئن"
+          ],
+          "lab": "آزمون دفاعی با سند ساختگی",
+          "assessment": "عدم اجرای دستور در داده نامطمئن",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M18.03",
+          "title": "Auth، RBAC و Least Privilege",
+          "prerequisites": [
+            "M18.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک authn/authz و RBAC",
+          "segments": [
+            "مسئله و شهود: تفکیک authn/authz و RBAC",
+            "مبانی و تحلیل مثال: Auth، RBAC و Least Privilege",
+            "دمو یا آزمایش: policy دسترسی دو نقش",
+            "تمرین و معیار: رد درخواست غیرمجاز"
+          ],
+          "lab": "policy دسترسی دو نقش",
+          "assessment": "رد درخواست غیرمجاز",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M18.04",
+          "title": "Sandboxing، Tool Permissions و Approvals",
+          "prerequisites": [
+            "M18.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "محدودیت ابزار و sandbox و approval",
+          "segments": [
+            "مسئله و شهود: محدودیت ابزار و sandbox و approval",
+            "مبانی و تحلیل مثال: Sandboxing، Tool Permissions و Approvals",
+            "دمو یا آزمایش: آزمون اقدام نوشتنی",
+            "تمرین و معیار: رد پیش از تأیید"
+          ],
+          "lab": "آزمون اقدام نوشتنی",
+          "assessment": "رد پیش از تأیید",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M18.05",
+          "title": "PII، Isolation، Retention و Secrets",
+          "prerequisites": [
+            "M18.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مدیریت PII و tenant و secret",
+          "segments": [
+            "مسئله و شهود: مدیریت PII و tenant و secret",
+            "مبانی و تحلیل مثال: PII، Isolation، Retention و Secrets",
+            "دمو یا آزمایش: redaction و isolation fixture",
+            "تمرین و معیار: عدم نشت داده در trace"
+          ],
+          "lab": "redaction و isolation fixture",
+          "assessment": "عدم نشت داده در trace",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M18.06",
+          "title": "Model/Tool Gateway و Audit Trails",
+          "prerequisites": [
+            "M18.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی gateway policy و audit",
+          "segments": [
+            "مسئله و شهود: طراحی gateway policy و audit",
+            "مبانی و تحلیل مثال: Model/Tool Gateway و Audit Trails",
+            "دمو یا آزمایش: شبیه‌ساز policy محلی",
+            "تمرین و معیار: ثبت تصمیم و deny پیش‌فرض"
+          ],
+          "lab": "شبیه‌ساز policy محلی",
+          "assessment": "ثبت تصمیم و deny پیش‌فرض",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M18.07",
+          "title": "Defensive Red Teaming و Supply Chain",
+          "prerequisites": [
+            "M18.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ارزیابی دفاعی و supply chain",
+          "segments": [
+            "مسئله و شهود: ارزیابی دفاعی و supply chain",
+            "مبانی و تحلیل مثال: Defensive Red Teaming و Supply Chain",
+            "دمو یا آزمایش: چک مجوز و وابستگی و fixture حمله",
+            "تمرین و معیار: گزارش ریسک بدون ادعای امنیت کامل"
+          ],
+          "lab": "چک مجوز و وابستگی و fixture حمله",
+          "assessment": "گزارش ریسک بدون ادعای امنیت کامل",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M19",
+      "title": "Production Deployment & Infrastructure",
+      "module_prerequisites": [
+        "M08",
+        "M16",
+        "M17",
+        "M18"
+      ],
+      "book_mapping": "فصل ۹، ص ۱۹۱–۲۱۴",
+      "source_candidates": [
+        "https://docs.langchain.com/langsmith/deployment",
+        "https://fastapi.tiangolo.com/",
+        "https://docs.docker.com/"
+      ],
+      "units": [
+        {
+          "id": "M19.01",
+          "title": "FastAPI Backend",
+          "prerequisites": [
+            "M08",
+            "M16",
+            "M17",
+            "M18"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تعریف API contract و endpoint",
+          "segments": [
+            "مسئله و شهود: تعریف API contract و endpoint",
+            "مبانی و تحلیل مثال: FastAPI Backend",
+            "دمو یا آزمایش: FastAPI روی داده ساختگی",
+            "تمرین و معیار: status code و validation صحیح"
+          ],
+          "lab": "FastAPI روی داده ساختگی",
+          "assessment": "status code و validation صحیح",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M19.02",
+          "title": "Linux، Docker و Networking",
+          "prerequisites": [
+            "M19.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت محیط Docker و network محدود",
+          "segments": [
+            "مسئله و شهود: ساخت محیط Docker و network محدود",
+            "مبانی و تحلیل مثال: Linux، Docker و Networking",
+            "دمو یا آزمایش: کانتینر محلی بدون secret",
+            "تمرین و معیار: health check و اجرای قابل تکرار"
+          ],
+          "lab": "کانتینر محلی بدون secret",
+          "assessment": "health check و اجرای قابل تکرار",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M19.03",
+          "title": "PostgreSQL، Redis و Persistent State",
+          "prerequisites": [
+            "M19.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی persistence و connection pool",
+          "segments": [
+            "مسئله و شهود: طراحی persistence و connection pool",
+            "مبانی و تحلیل مثال: PostgreSQL، Redis و Persistent State",
+            "دمو یا آزمایش: PostgreSQL/Redis محلی",
+            "تمرین و معیار: بازیابی state و isolation"
+          ],
+          "lab": "PostgreSQL/Redis محلی",
+          "assessment": "بازیابی state و isolation",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M19.04",
+          "title": "Workers، Queues، Retry و Idempotency",
+          "prerequisites": [
+            "M19.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "کنترل queue و retry و idempotency",
+          "segments": [
+            "مسئله و شهود: کنترل queue و retry و idempotency",
+            "مبانی و تحلیل مثال: Workers، Queues، Retry و Idempotency",
+            "دمو یا آزمایش: worker با پیام تکراری",
+            "تمرین و معیار: عدم اثر جانبی تکراری"
+          ],
+          "lab": "worker با پیام تکراری",
+          "assessment": "عدم اثر جانبی تکراری",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M19.05",
+          "title": "Agent Server، Assistants، Threads، Runs و Scheduling",
+          "prerequisites": [
+            "M19.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تفکیک assistant/thread/run/schedule",
+          "segments": [
+            "مسئله و شهود: تفکیک assistant/thread/run/schedule",
+            "مبانی و تحلیل مثال: Agent Server، Assistants، Threads، Runs و Scheduling",
+            "دمو یا آزمایش: Agent Server محلی پس از تأیید نسخه",
+            "تمرین و معیار: اجرای run و مشاهده state"
+          ],
+          "lab": "Agent Server محلی پس از تأیید نسخه",
+          "assessment": "اجرای run و مشاهده state",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M19.06",
+          "title": "Local، LangSmith و Self-hosted Deployment",
+          "prerequisites": [
+            "M19.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "مقایسه روش‌های deployment",
+          "segments": [
+            "مسئله و شهود: مقایسه روش‌های deployment",
+            "مبانی و تحلیل مثال: Local، LangSmith و Self-hosted Deployment",
+            "دمو یا آزمایش: استقرار محلی و مستند مسیر ابری",
+            "تمرین و معیار: health و rollback plan"
+          ],
+          "lab": "استقرار محلی و مستند مسیر ابری",
+          "assessment": "health و rollback plan",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M19.07",
+          "title": "Scaling، Caching، Limits و Backpressure",
+          "prerequisites": [
+            "M19.06"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تحلیل scaling و backpressure و cache",
+          "segments": [
+            "مسئله و شهود: تحلیل scaling و backpressure و cache",
+            "مبانی و تحلیل مثال: Scaling، Caching، Limits و Backpressure",
+            "دمو یا آزمایش: load test محدود محلی",
+            "تمرین و معیار: p95، error rate و سقف concurrency"
+          ],
+          "lab": "load test محدود محلی",
+          "assessment": "p95، error rate و سقف concurrency",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M19.08",
+          "title": "CI/CD، Rollback، Backup و Recovery",
+          "prerequisites": [
+            "M19.07"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "طراحی CI/CD و backup/restore",
+          "segments": [
+            "مسئله و شهود: طراحی CI/CD و backup/restore",
+            "مبانی و تحلیل مثال: CI/CD، Rollback، Backup و Recovery",
+            "دمو یا آزمایش: آزمون بازیابی محیط آزمایشی",
+            "تمرین و معیار: restore موفق و rollback مستند"
+          ],
+          "lab": "آزمون بازیابی محیط آزمایشی",
+          "assessment": "restore موفق و rollback مستند",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M20",
+      "title": "Frontier Agentic AI Research",
+      "module_prerequisites": [
+        "M07",
+        "M12",
+        "M13",
+        "M16"
+      ],
+      "book_mapping": "تکمیلی",
+      "source_candidates": [
+        "https://arxiv.org/abs/2404.16130",
+        "https://arxiv.org/abs/2310.06770",
+        "https://arxiv.org/abs/2311.12983"
+      ],
+      "units": [
+        {
+          "id": "M20.01",
+          "title": "مطالعه و نقد و بازتولید مقاله",
+          "prerequisites": [
+            "M07",
+            "M12",
+            "M13",
+            "M16"
+          ],
+          "track": "research",
+          "outcome": "تحلیل فرضیه، روش و محدودیت مقاله",
+          "segments": [
+            "مسئله و شهود: تحلیل فرضیه، روش و محدودیت مقاله",
+            "مبانی و تحلیل مثال: مطالعه و نقد و بازتولید مقاله",
+            "دمو یا آزمایش: پر کردن paper review و reproduction plan",
+            "تمرین و معیار: تمایز ادعا از شواهد"
+          ],
+          "lab": "پر کردن paper review و reproduction plan",
+          "assessment": "تمایز ادعا از شواهد",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M20.02",
+          "title": "Advanced Retrieval، GraphRAG و Multimodal",
+          "prerequisites": [
+            "M20.01"
+          ],
+          "track": "research",
+          "outcome": "مقایسه GraphRAG و multimodal retrieval",
+          "segments": [
+            "مسئله و شهود: مقایسه GraphRAG و multimodal retrieval",
+            "مبانی و تحلیل مثال: Advanced Retrieval، GraphRAG و Multimodal",
+            "دمو یا آزمایش: یک reproduction کوچک با corpus مجاز",
+            "تمرین و معیار: baseline و metric و بودجه"
+          ],
+          "lab": "یک reproduction کوچک با corpus مجاز",
+          "assessment": "baseline و metric و بودجه",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M20.03",
+          "title": "Reasoning، Test-time Compute و Verification",
+          "prerequisites": [
+            "M20.02"
+          ],
+          "track": "research",
+          "outcome": "تحلیل search و verification و test-time compute",
+          "segments": [
+            "مسئله و شهود: تحلیل search و verification و test-time compute",
+            "مبانی و تحلیل مثال: Reasoning، Test-time Compute و Verification",
+            "دمو یا آزمایش: مقایسه دو روش reasoning روی مسئله کوچک",
+            "تمرین و معیار: کیفیت در برابر compute"
+          ],
+          "lab": "مقایسه دو روش reasoning روی مسئله کوچک",
+          "assessment": "کیفیت در برابر compute",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M20.04",
+          "title": "Agent Learning و Memory Adaptation",
+          "prerequisites": [
+            "M20.03"
+          ],
+          "track": "research",
+          "outcome": "توضیح feedback-driven learning و memory adaptation",
+          "segments": [
+            "مسئله و شهود: توضیح feedback-driven learning و memory adaptation",
+            "مبانی و تحلیل مثال: Agent Learning و Memory Adaptation",
+            "دمو یا آزمایش: آزمایش بدون تغییر وزن و baseline",
+            "تمرین و معیار: عدم leakage و گزارش نتیجه منفی"
+          ],
+          "lab": "آزمایش بدون تغییر وزن و baseline",
+          "assessment": "عدم leakage و گزارش نتیجه منفی",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M20.05",
+          "title": "Long-horizon، Multi-agent و Computer-use Research",
+          "prerequisites": [
+            "M20.04"
+          ],
+          "track": "research",
+          "outcome": "تحلیل long-horizon و multi-agent و computer use",
+          "segments": [
+            "مسئله و شهود: تحلیل long-horizon و multi-agent و computer use",
+            "مبانی و تحلیل مثال: Long-horizon، Multi-agent و Computer-use Research",
+            "دمو یا آزمایش: آزمایش sandbox روی task کنترل‌شده",
+            "تمرین و معیار: task success و failure taxonomy"
+          ],
+          "lab": "آزمایش sandbox روی task کنترل‌شده",
+          "assessment": "task success و failure taxonomy",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M20.06",
+          "title": "Benchmarks، Ablation و گزارش پژوهشی",
+          "prerequisites": [
+            "M20.05"
+          ],
+          "track": "research",
+          "outcome": "طراحی benchmark و ablation و گزارش",
+          "segments": [
+            "مسئله و شهود: طراحی benchmark و ablation و گزارش",
+            "مبانی و تحلیل مثال: Benchmarks، Ablation و گزارش پژوهشی",
+            "دمو یا آزمایش: اجرای تکرارشونده پژوهش منتخب",
+            "تمرین و معیار: artifact قابل بازتولید و محدودیت روشن"
+          ],
+          "lab": "اجرای تکرارشونده پژوهش منتخب",
+          "assessment": "artifact قابل بازتولید و محدودیت روشن",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    },
+    {
+      "id": "M21",
+      "title": "Production-grade Agentic Platform",
+      "module_prerequisites": [
+        "M07",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19"
+      ],
+      "book_mapping": "ترکیبی",
+      "source_candidates": [
+        "https://docs.langchain.com/",
+        "https://genai.owasp.org/"
+      ],
+      "units": [
+        {
+          "id": "M21.01",
+          "title": "Requirements، Architecture و Acceptance Criteria",
+          "prerequisites": [
+            "M07",
+            "M13",
+            "M14",
+            "M15",
+            "M16",
+            "M17",
+            "M18",
+            "M19"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "تعریف PRD و معماری و پذیرش",
+          "segments": [
+            "مسئله و شهود: تعریف PRD و معماری و پذیرش",
+            "مبانی و تحلیل مثال: Requirements، Architecture و Acceptance Criteria",
+            "دمو یا آزمایش: ADR و threat model و baseline",
+            "تمرین و معیار: نیازمندی قابل تست و scope محدود"
+          ],
+          "lab": "ADR و threat model و baseline",
+          "assessment": "نیازمندی قابل تست و scope محدود",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M21.02",
+          "title": "Core Service، Knowledge Layer و RAG",
+          "prerequisites": [
+            "M21.01"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت service و knowledge layer",
+          "segments": [
+            "مسئله و شهود: ساخت service و knowledge layer",
+            "مبانی و تحلیل مثال: Core Service، Knowledge Layer و RAG",
+            "دمو یا آزمایش: MVP پرسش‌وپاسخ مستند",
+            "تمرین و معیار: citation و isolation تست‌شده"
+          ],
+          "lab": "MVP پرسش‌وپاسخ مستند",
+          "assessment": "citation و isolation تست‌شده",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M21.03",
+          "title": "Memory، Agent Runtime و Tools",
+          "prerequisites": [
+            "M21.02"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "یکپارچه‌سازی runtime و حافظه و ابزار",
+          "segments": [
+            "مسئله و شهود: یکپارچه‌سازی runtime و حافظه و ابزار",
+            "مبانی و تحلیل مثال: Memory، Agent Runtime و Tools",
+            "دمو یا آزمایش: workflow دارای persistence",
+            "تمرین و معیار: resume و permission آزموده"
+          ],
+          "lab": "workflow دارای persistence",
+          "assessment": "resume و permission آزموده",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M21.04",
+          "title": "Multi-agent، Deep Agents و Access Control",
+          "prerequisites": [
+            "M21.03"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "افزودن multi-agent/deep agents فقط با توجیه",
+          "segments": [
+            "مسئله و شهود: افزودن multi-agent/deep agents فقط با توجیه",
+            "مبانی و تحلیل مثال: Multi-agent، Deep Agents و Access Control",
+            "دمو یا آزمایش: مقایسه با baseline ساده",
+            "تمرین و معیار: ارزش اضافه قابل اندازه‌گیری"
+          ],
+          "lab": "مقایسه با baseline ساده",
+          "assessment": "ارزش اضافه قابل اندازه‌گیری",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M21.05",
+          "title": "Evaluation، Observability و Security Tests",
+          "prerequisites": [
+            "M21.04"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "ساخت evaluation و observability و security tests",
+          "segments": [
+            "مسئله و شهود: ساخت evaluation و observability و security tests",
+            "مبانی و تحلیل مثال: Evaluation، Observability و Security Tests",
+            "دمو یا آزمایش: اجرای regression و آزمون دفاعی",
+            "تمرین و معیار: گزارش کیفیت، هزینه و ریسک"
+          ],
+          "lab": "اجرای regression و آزمون دفاعی",
+          "assessment": "گزارش کیفیت، هزینه و ریسک",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        },
+        {
+          "id": "M21.06",
+          "title": "Deployment، Load Testing، Docs و Release",
+          "prerequisites": [
+            "M21.05"
+          ],
+          "track": "core_with_optional_deep_dive",
+          "outcome": "استقرار آزمایشی و load test و docs",
+          "segments": [
+            "مسئله و شهود: استقرار آزمایشی و load test و docs",
+            "مبانی و تحلیل مثال: Deployment، Load Testing، Docs و Release",
+            "دمو یا آزمایش: release candidate قابل اجرا",
+            "تمرین و معیار: restore، health، README و شواهد QA"
+          ],
+          "lab": "release candidate قابل اجرا",
+          "assessment": "restore، health، README و شواهد QA",
+          "source_status": "candidate_module_sources; exact sections and current API pending",
+          "artifacts": [
+            "notes",
+            "slides_source",
+            "slides_pdf",
+            "teaching_script",
+            "exercise",
+            "solution",
+            "references",
+            "lab_or_justified_na",
+            "tests_or_justified_na"
+          ],
+          "status": "planning_draft"
+        }
+      ]
+    }
+  ]
+}

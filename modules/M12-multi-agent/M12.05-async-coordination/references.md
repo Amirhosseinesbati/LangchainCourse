@@ -1,0 +1,1 @@
+- [مستند رسمی پیاده‌سازی](https://docs.python.org/3/library/asyncio-task.html)؛ مطالعهٔ قرارداد و حد ادعا. بررسی: ۲۰۲۶/۱۲/۰۴.

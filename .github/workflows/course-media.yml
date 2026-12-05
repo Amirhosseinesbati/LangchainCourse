@@ -1,0 +1,63 @@
+name: Course media and notebook validation
+on:
+  push:
+    paths:
+      - 'modules/M01-python-engineering/**'
+      - 'modules/M02-llm-foundations/**'
+      - 'modules/M03-prompt-engineering/**'
+      - 'modules/M04-langchain-core/**'
+      - 'modules/M05-tools-integrations/**'
+      - 'modules/M06-indexing/**'
+      - 'modules/M07-rag-engineering/**'
+      - 'environments/**'
+      - 'scripts/build_slides.py'
+      - 'scripts/build_module_media.py'
+      - 'scripts/validate_notebooks.py'
+      - 'docs/standards/notebook-standard.md'
+      - 'shared/**'
+      - '.github/workflows/course-media.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  module-media:
+    strategy:
+      fail-fast: false
+      matrix:
+        module: [M01, M02, M03, M04, M05, M06, M07]
+    runs-on: ubuntu-latest
+    env:
+      AVALAI_LIVE: '0'
+      LANGSMITH_TRACING: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install media and notebook tools
+        run: |
+          python -m pip install --require-hashes -r environments/foundation.lock.txt
+          python -m ipykernel install --user --name course-check
+          sudo apt-get update
+          sudo apt-get install -y libreoffice-impress fonts-noto-core fonts-dejavu-core
+      - name: Install Persian font from upstream versioned release
+        run: |
+          mkdir -p ~/.local/share/fonts/vazirmatn
+          for weight in Regular Bold; do
+            curl --fail --location --retry 2 "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/fonts/ttf/Vazirmatn-$weight.ttf" -o "$HOME/.local/share/fonts/vazirmatn/Vazirmatn-$weight.ttf"
+          done
+          fc-cache -f
+          fc-match -f '%{family}\n' Vazirmatn | grep -i Vazirmatn
+      - name: Capture resolved dependencies
+        run: |
+          python -m pip check
+          python -m pip freeze > resolved-versions.txt
+      - name: Execute standalone notebooks in isolated kernel (offline)
+        run: python scripts/validate_notebooks.py --module ${{ matrix.module }} --kernel course-check
+      - name: Build editable slides and PDFs
+        run: python scripts/build_module_media.py --module ${{ matrix.module }} --out build/slides
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.module }}-slide-drafts
+          path: build/slides/
+          if-no-files-found: error

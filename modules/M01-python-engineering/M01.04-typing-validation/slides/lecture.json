@@ -1,0 +1,90 @@
+{
+  "id": "M01.04",
+  "slides": [
+    {
+      "type": "title",
+      "title": "قرارداد داده؛ از Typing تا Pydantic",
+      "label": "CORE",
+      "tag": "Type hints\n≠ Validation",
+      "body": "قرارداد داده را قبل از فراخوانی مدل یا ابزار بررسی می‌کنیم."
+    },
+    {
+      "type": "cards",
+      "title": "سطوح قرارداد و مجوز",
+      "items": [
+        [
+          "Syntax",
+          "JSON قابل parse"
+        ],
+        [
+          "Type",
+          "نوع مورد انتظار"
+        ],
+        [
+          "Domain",
+          "قیدهای تجاری"
+        ],
+        [
+          "Auth",
+          "مجوز عملیات"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Type hints چه می‌کنند؟",
+      "items": [
+        "خوانایی و کمک به IDE",
+        "تحلیل استاتیک",
+        "بدون تضمین عمومی runtime",
+        "نیاز به validation و تست مستقل"
+      ]
+    },
+    {
+      "type": "code",
+      "title": "Pydantic v2",
+      "code": "class Order(BaseModel):\n    model_config = ConfigDict(strict=True, extra='forbid')\n    id: int = Field(gt=0)\n    item: str = Field(min_length=1)\n    quantity: int = Field(gt=0)",
+      "body": "قطعه منتخب؛ تست واقعی و setup در نوت‌بوک."
+    },
+    {
+      "type": "cards",
+      "title": "خروجی و schema",
+      "items": [
+        [
+          "model_validate",
+          "اعتبارسنجی ورودی"
+        ],
+        [
+          "model_dump",
+          "تبدیل به داده Python"
+        ],
+        [
+          "model_json_schema",
+          "توصیف قرارداد"
+        ],
+        [
+          "ValidationError",
+          "خطای قابل بررسی"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "نوع نادرست و صفر را رد کنید.",
+        "schema را استخراج کنید.",
+        "قید دامنه را از مجوز جدا کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "مرور قبل از تمرین",
+      "items": [
+        "type hint و validation و منطق دامنه مستقل‌اند.",
+        "مثال حل‌شده و پاسخ خودآزمایی را در جزوه مرور کنید.",
+        "نوت‌بوک مستقل را از ابتدا اجرا کنید."
+      ]
+    }
+  ]
+}

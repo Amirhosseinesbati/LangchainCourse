@@ -1,0 +1,132 @@
+{
+  "status": "draft",
+  "design": "editorial-v4",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M14.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M14-agent-protocols/M14.01-mcp-primitives/notes.fa.md": "ca56837dde3e7da134f715409d71383b0846fdcb8c299fe961e2d69d6ecf18e9",
+        "modules/M14-agent-protocols/M14.01-mcp-primitives/references.md": "944b7d5ec6d4b908915eb9f4b782e908b4271ce53cb2b3ddcdc52269281f38f5",
+        "modules/M14-agent-protocols/M14.01-mcp-primitives/slides/lecture.json": "c98da5d84477edcb878c95480fd91daf5aa94c345b1252fdcc88972d4f30d7a4"
+      },
+      "files": {
+        "modules/M14-agent-protocols/M14.01-mcp-primitives/notes.fa.pdf": {
+          "sha256": "361e9b7b8feb0653aa05e904bd7e29ae0774e118d94c335a44129fd58c306bcc",
+          "bytes": 90517
+        },
+        "modules/M14-agent-protocols/M14.01-mcp-primitives/slides/lecture.pptx": {
+          "sha256": "727e249e30793e412da1ece9df18e3dade30dd21c21063425d675b3eddeaf003",
+          "bytes": 34730
+        },
+        "modules/M14-agent-protocols/M14.01-mcp-primitives/slides/lecture.pdf": {
+          "sha256": "a1aae5262796e350a42460b197d87278e37287051d2a93d6e6b91a5c368e6e01",
+          "bytes": 80011
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M14.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M14-agent-protocols/M14.02-mcp-python/notes.fa.md": "d749bfcc02e34fd7d8427a9f27dd65b6df635abe5ed961f5966ec3d70ef5c2ac",
+        "modules/M14-agent-protocols/M14.02-mcp-python/references.md": "ee9b5de45cc56f4d50ef0526b07eacad47d0efc2bd3e10e44035f1d3f063d7d2",
+        "modules/M14-agent-protocols/M14.02-mcp-python/slides/lecture.json": "8cebb4270ca613d9862b97171ca9c28be03743068b12d56228ecdd137a596f18"
+      },
+      "files": {
+        "modules/M14-agent-protocols/M14.02-mcp-python/notes.fa.pdf": {
+          "sha256": "26b34c9dea9458094049394d8144f6c901a21d121c9dad7350af02175a63aafa",
+          "bytes": 89778
+        },
+        "modules/M14-agent-protocols/M14.02-mcp-python/slides/lecture.pptx": {
+          "sha256": "4bc8f316570bc482ebe71cdcace79568bc548cd3e78eedba53a2a54e551a0ca5",
+          "bytes": 34725
+        },
+        "modules/M14-agent-protocols/M14.02-mcp-python/slides/lecture.pdf": {
+          "sha256": "8fc0602054b5dacf800657b94db6b1f365f6c1e881ca16bde5a7c099943102b9",
+          "bytes": 80583
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M14.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M14-agent-protocols/M14.03-transport-auth/notes.fa.md": "ec0ce803fd529aa632b0429aa610b32ab972f805e9b0cbbde194d55e8ef47239",
+        "modules/M14-agent-protocols/M14.03-transport-auth/references.md": "022f4654591f43b5ad74b9dd767229e326c993912de951763b5174ed894153f6",
+        "modules/M14-agent-protocols/M14.03-transport-auth/slides/lecture.json": "0157c198cfbe4f7b531c928b2980025e3c557896196dbce387b6ab5f77f99ea2"
+      },
+      "files": {
+        "modules/M14-agent-protocols/M14.03-transport-auth/notes.fa.pdf": {
+          "sha256": "f58a51a35983662b10e6308ff085ad8a487c2942f770a849f3eab276a0b3103f",
+          "bytes": 93806
+        },
+        "modules/M14-agent-protocols/M14.03-transport-auth/slides/lecture.pptx": {
+          "sha256": "0bb0694a41e7c220da5fad0eb38f90c63df23e438003eb2b6110ec321fd0bbfd",
+          "bytes": 34733
+        },
+        "modules/M14-agent-protocols/M14.03-transport-auth/slides/lecture.pdf": {
+          "sha256": "8b08d575c4c8d66b44a1d06a6af80a69b62f3fae2b919bd71dd3de465724d11e",
+          "bytes": 80073
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M14.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M14-agent-protocols/M14.04-a2a-cards-tasks/notes.fa.md": "2c7b2c4c7d5abbfcb1a1d5e0daa7e5190a8cf43033ae1e7fa9d0ff7ea9605c4c",
+        "modules/M14-agent-protocols/M14.04-a2a-cards-tasks/references.md": "97edac79bdc107f9980d313152cd58a95f709d4e9b8b6d1d649a1fd326e1f70a",
+        "modules/M14-agent-protocols/M14.04-a2a-cards-tasks/slides/lecture.json": "57091a65b8047e1108e47ebae481b5e1cf18fd896cd0ae53e62f7118061cec3e"
+      },
+      "files": {
+        "modules/M14-agent-protocols/M14.04-a2a-cards-tasks/notes.fa.pdf": {
+          "sha256": "b27340109371364f078eaf5bad6af540087bd15c92dd1f07c54b0f367b886d55",
+          "bytes": 92684
+        },
+        "modules/M14-agent-protocols/M14.04-a2a-cards-tasks/slides/lecture.pptx": {
+          "sha256": "bd2949c2d3623e91e64f5092c7160d3272acd74ba90fc4415d0616323485ee04",
+          "bytes": 34736
+        },
+        "modules/M14-agent-protocols/M14.04-a2a-cards-tasks/slides/lecture.pdf": {
+          "sha256": "55475d21e15eea3303c35da1f3ad70fd18eca4264b4b4f0f2bd1d6f2e85243a6",
+          "bytes": 80650
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M14.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M14-agent-protocols/M14.05-ag-ui-acp/notes.fa.md": "e07bb4cf93b488dae269ea5b51a8945deabf10520af9db1067b7e4260ef20f00",
+        "modules/M14-agent-protocols/M14.05-ag-ui-acp/references.md": "2a96023bff42cec1ade16c90f41bdcbe6e53fb8a27632ca358a2664e9f6b7388",
+        "modules/M14-agent-protocols/M14.05-ag-ui-acp/slides/lecture.json": "9d7b5dd7bab733cc939d8aa0f1940e17e58997d0ce220faa6c4d31d73fe7445e"
+      },
+      "files": {
+        "modules/M14-agent-protocols/M14.05-ag-ui-acp/notes.fa.pdf": {
+          "sha256": "547831cc92d03a617791c6517fd5696adc5627e867cd31af8a155998443b2df6",
+          "bytes": 95420
+        },
+        "modules/M14-agent-protocols/M14.05-ag-ui-acp/slides/lecture.pptx": {
+          "sha256": "b041ef81e1cc6a5106bcc0b8d6248430ca454c42ca7dc81ebaa2ac8f3bef94c8",
+          "bytes": 34807
+        },
+        "modules/M14-agent-protocols/M14.05-ag-ui-acp/slides/lecture.pdf": {
+          "sha256": "007c4e2cdc1ad0b809596352c5863f4d97443f1ab97906c908e90fdc03cf9c70",
+          "bytes": 80588
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# M06 production checkpoint
+
+2026-12-04: owner authorized M06 draft production, not acceptance, recording, merge or release. Foundation acceptance on baseline 81242e5162ac0b9eea086d36ff5a5ffbef2b8fb6 remains NO-GO; preserve prior pending live runs. All 149 units must be completed/reviewed before recording.
+
+M06.01 unchanged: original independent notebook, notes, 14 slides, exercises and tests. Existing evidence RED 47390227582, GREEN 47391034387 (99 passed, one prior media skip on each Python matrix). Real draft media was published on commit 936e81c47c53a5cf8c1699f4021820771bec6222; human review still pending.
+
+M06.02–08: independent notebook, original Persian notes, lesson plan, teacher guide, exercises/solutions, references, editable slide JSON for each. New project notebook for BM25/dense/RRF, metadata/tenant filters and SQL update/delete. M06.01 is not overwritten. New regression gates in tests/test_m06_remaining.py. Current commit adds source only; CI and existing publication workflow results must be separately observed.
+
+Source checks: chapter 2 of attached book; official current LangChain semantic search, recursive splitter, embedding interface and PGVectorStore docs; pgvector README; RAPTOR and ColBERTv2 original paper records. Other library-specific sources listed per lesson are follow-up review targets. PGVector deprecated as of langchain-postgres v0.0.14; use PGVectorStore for new labs. No claim of full replication of RAPTOR; ColBERT model needs download.
+
+Open gates: resolved M06 dependency lock and compatibility on Windows/Linux, real PDF/OCR (including Persian), splitter, AvalAI, FAISS, Qdrant, PostgreSQL and RAGatouille execution; no fabricated external outputs. CI base skips tagged integrations. Existing workflow generates draft binaries; actual completion and visual QA must be checked. Project is an educational notebook, not a production persistent application; needs file-ingestion pipeline, durable schema, concurrency/version guards, independent corpus and full quality evaluation. Instructor review and Freeze remain NO-GO.
+
+## Second implementation checkpoint
+
+Baseline draft CI 47403052892: 102 tests, 101 pass and one existing media skip on Python 3.12; Python 3.13 job also successful. Prior RED run 47393849417 failed before remaining lesson implementation. Draft-media publish commit f56d86cea523a532c880d622aee8a8e706d2dc5e is the new base. Source regression tests for persistent project were committed first (d61113e6ee4f0c1adc9363ff11192f08c08b92c9); observe RED/green separately. Added persistent project package, real file parsing, source-scoped version guards, tombstones, transactional writer locks, retrieval filters, 30 authored source-level qrels, evaluation CLI, real service CI with PostgreSQL + local dependency cells. PyPI direct release candidates pinned for selected libraries (not a resolved lock). PostgreSQL fixture embeddings are geometric test inputs only; no provider results are fabricated. New CI, integration dependency resolution, actual paid provider runs, ColBERT model download, Persian OCR quality, source checks and visual inspection remain open until evidence is observed. No acceptance or Freeze claimed.
+
+## Verified second checkpoint
+
+- Media publish: all 24 generated files (eight handout PDFs, eight editable PPTX and eight slide PDFs) present at f56d86cea523a532c880d622aee8a8e706d2dc5e. Course media run 47403041280 successful. Human page inspection still open.
+- RED run 47403542071: missing project package, expected ImportError on Python 3.12. GREEN run 47403996871 on ff5c782e: both Python 3.12/3.13, 107 tests each, 106 passed and one prior media-environment skip. New five pure project tests all passed.
+- Integration run 47403986645 job 145289544137: pip check passed, all eight isolated kernels (real local PDF parsing, English OCR, splitter, FAISS, Qdrant local, pgvector SQL, transaction labs), two real PostgreSQL integration tests (persistence, isolation, source conflict, tombstone, rollback, concurrency) passed. Fixture vectors in project tests are not semantic evaluation. Paid cells and ColBERT network cells remained skipped.
+- Captured Linux Python 3.12 version constraints from installation log and retained pip freeze artifact 15878149736. Not a hash lock; Windows not verified.
+- Follow-up commit adds real Persian OCR/scan fixture, actual InMemoryVectorStore and PGVectorStore adapter regression tests and project PDF check. These additions require their own CI confirmation; do not treat prior success as evidence for new tests. Live AvalAI and ColBERT, external source audit, visual QA and instructor review remain open; no Freeze.

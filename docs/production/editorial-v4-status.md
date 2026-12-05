@@ -1,0 +1,5 @@
+# Editorial rebuild checkpoint — 2026-12-04
+
+Owner selected first Modern Editorial palette and requested provider-neutral covers, complete study handouts and meaningful visual learning material. Applied editorial renderer across all existing lesson sources; RTL flow arrows, native PowerPoint elements, chapter index cover, selected visual review figures in notes. Three content packages received targeted enrichment: M04.02 real-first notes/slides/lesson plan/exercises, M04.05 Runnable corrected visible code and expanded notes, M02.05 worked numerical attention example. Other units retain earlier source depth and require individual scientific and pedagogical review. Live experiments not verified. All 34 media packages must be regenerated and checked against new sources; CI status and Git tree must be verified before claiming publication. No merge or recording.
+## Foundations review checkpoint
+See [foundation-audit-v4.md](foundation-audit-v4.md). The previous media validation was successful but does not validate the revised sources. Current changes require fresh notebook execution, media publishing and visual/scientific acceptance.

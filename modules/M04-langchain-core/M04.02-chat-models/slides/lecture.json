@@ -1,0 +1,133 @@
+{
+  "id": "M04.02",
+  "slides": [
+    {
+      "type": "title",
+      "title": "اولین گفت‌وگو با مدل واقعی",
+      "body": "از ساخت رابط مدل تا ارسال درخواست و بررسی پاسخ",
+      "tag": "Chat Models"
+    },
+    {
+      "type": "flow",
+      "title": "وقتی مدل را فراخوانی می‌کنیم چه می‌گذرد؟",
+      "items": [
+        [
+          "Python",
+          "ساخت پیام"
+        ],
+        [
+          "ChatOpenAI",
+          "رابط مدل"
+        ],
+        [
+          "API",
+          "سرویس مقصد"
+        ],
+        [
+          "AIMessage",
+          "پاسخ برنامه"
+        ]
+      ],
+      "body": "رابط مدل درخواست را آماده می‌کند؛ سرویس مقصد پاسخ مدل را برمی‌گرداند."
+    },
+    {
+      "type": "cards",
+      "title": "مدل، مسیر، کلید و سقف خروجی",
+      "items": [
+        [
+          "model",
+          "شناسه مدل زبانی"
+        ],
+        [
+          "base_url",
+          "نشانی سرویس مقصد"
+        ],
+        [
+          "api_key",
+          "اعتبار دسترسی خصوصی"
+        ],
+        [
+          "max_tokens",
+          "سقف خروجی، نه سقف کل هزینه"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "تنظیم اتصال به مدل",
+      "code": "import os\nfrom dotenv import load_dotenv\nfrom langchain_openai import ChatOpenAI\nload_dotenv('.env')\nmodel = ChatOpenAI(\n    model=os.getenv('AVALAI_MODEL', 'gpt-4.1-mini'),\n    api_key=os.environ['AVALAI_API_KEY'],\n    base_url='https://api.avalai.ir/v1',\n    max_tokens=120, max_retries=0, timeout=30,\n)",
+      "body": "کلید در فایل خصوصی است. ساخت شیء هنوز درخواست تولید متن نیست؛ اجرای واقعی نیازمند مجوز و دسترسی معتبر است."
+    },
+    {
+      "type": "code",
+      "title": "ارسال اولین سؤال",
+      "code": "answer = model.invoke('Explain RAG in one sentence.')\nprint(answer.content)",
+      "body": "اینجا درخواست واقعی فرستاده می‌شود. پاسخ واقعی هنوز در محیط توسعه تأیید نشده است."
+    },
+    {
+      "type": "code",
+      "title": "داخل پیام پاسخ چه داریم؟",
+      "code": "print(type(answer).__name__)\nprint(answer.content)\nprint(answer.usage_metadata)",
+      "body": "اطلاعات مصرف ممکن است موجود نباشد؛ عدد فرضی گزارش نکنید."
+    },
+    {
+      "type": "code",
+      "title": "ساخت مدل با رابط عمومی",
+      "code": "from langchain.chat_models import init_chat_model\nfactory_model = init_chat_model(\n    os.getenv('AVALAI_MODEL', 'gpt-4.1-mini'),\n    model_provider='openai',\n    api_key=os.environ['AVALAI_API_KEY'],\n    base_url='https://api.avalai.ir/v1',\n    max_tokens=120, max_retries=0, timeout=30,\n)",
+      "body": "ساخت factory به معنی اجرای درخواست نیست. در تمرین می‌توان آن را جایگزین model کرد."
+    },
+    {
+      "type": "cards",
+      "title": "یک متغیر را تغییر بدهید",
+      "items": [
+        [
+          "Prompt A",
+          "تعریف RAG در یک جمله"
+        ],
+        [
+          "Prompt B",
+          "توضیح RAG با مثال"
+        ],
+        [
+          "Fixed",
+          "مدل و سقف توکن ثابت"
+        ],
+        [
+          "Evidence",
+          "صحت، طول و مصرف واقعی"
+        ]
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "اگر درخواست موفق نشد",
+      "items": [
+        [
+          "401 / 403",
+          "اعتبار دسترسی یا مجوز"
+        ],
+        [
+          "429",
+          "نرخ، سهمیه یا اعتبار"
+        ],
+        [
+          "Timeout",
+          "مشکل زمان انتظار یا شبکه"
+        ],
+        [
+          "Incomplete",
+          "پاسخ ناقص، نه موفقیت"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "سه نکته برای مرور",
+      "items": [
+        "ساخت شیء مدل با فراخوانی مدل فرق دارد.",
+        "شناسه مدل، adapter و endpoint را جدا نگه دارید.",
+        "پاسخ واقعی را بررسی کنید؛ شبیه‌سازی جای اجرای زنده نیست."
+      ]
+    }
+  ]
+}

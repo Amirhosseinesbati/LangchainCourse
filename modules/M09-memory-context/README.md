@@ -1,17 +1,13 @@
-# M09 — Memory & Context Engineering
+# M09 | حافظه و مهندسی زمینه
 
-Status: planned.
+پیش‌نویس اجرایی؛ پیش‌نیاز: M06 و M08.
 
-Book: فصل‌های ۴ و ۱۱
+- [زمینه، وضعیت و حافظه](M09.01-state-context/README.md)
+- [حافظهٔ کوتاه‌مدت و جداسازی گفتگو](M09.02-short-term/README.md)
+- [انواع حافظهٔ بلندمدت](M09.03-long-term/README.md)
+- [کوتاه‌سازی تاریخچه بدون حذف الزام مهم](M09.04-compression/README.md)
+- [به‌روزرسانی با نسخه و منشأ](M09.05-consolidation/README.md)
+- [انتخاب زمینه، واگذاری داده و بودجه](M09.06-selection/README.md)
+- [ارزیابی، حریم خصوصی و فراموشی](M09.07-privacy-eval/README.md)
 
-Prerequisites: M06, M08
-
-- M09.01: Context، State و Memory
-- M09.02: Short-term Memory
-- M09.03: Long-term، Semantic، Episodic و Procedural Memory
-- M09.04: Trimming، Summarization و Compression
-- M09.05: Storage، Retrieval، Update و Consolidation
-- M09.06: Context Engineering، Offloading و Token Budget
-- M09.07: Evaluation، Privacy، Forgetting و Poisoning
-
-Project: MemoryMate. Detailed lessons and verified implementations pending.
+[پروژهٔ MemoryMate](project/README.md)

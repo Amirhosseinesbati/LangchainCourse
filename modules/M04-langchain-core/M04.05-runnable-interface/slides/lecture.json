@@ -1,0 +1,86 @@
+{
+  "id": "M04.05",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Runnable Interface",
+      "tag": "Input\n→ Runnable\n→ Output",
+      "body": "invoke، batch و ainvoke را با یک تابع قطعی مقایسه و قرارداد ورودی و خروجی را تشریح کنید."
+    },
+    {
+      "type": "formula",
+      "title": "ترکیب توابع",
+      "equation": "g(f(x)) = 2(x+1)",
+      "body": "ترتیب مهم است؛ f(g(3))=7 ولی g(f(3))=8."
+    },
+    {
+      "type": "cards",
+      "title": "چهار رابط اصلی",
+      "items": [
+        [
+          "invoke",
+          "یک ورودی"
+        ],
+        [
+          "batch",
+          "چند ورودی"
+        ],
+        [
+          "ainvoke",
+          "awaitable"
+        ],
+        [
+          "stream",
+          "قطعه‌های خروجی"
+        ]
+      ]
+    },
+    {
+      "type": "flow",
+      "title": "داده چگونه از زنجیره عبور می‌کند؟",
+      "items": [
+        [
+          "x = 3",
+          "ورودی"
+        ],
+        [
+          "f(x) = 4",
+          "جمع با یک"
+        ],
+        [
+          "g(4) = 8",
+          "ضرب در دو"
+        ],
+        [
+          "8",
+          "خروجی"
+        ]
+      ],
+      "body": "ترتیب محاسبه همان ترتیب ترکیب است؛ f | g."
+    },
+    {
+      "type": "code",
+      "title": "RunnableLambda",
+      "code": "from langchain_core.runnables import RunnableLambda\nf = RunnableLambda(lambda x: x + 1)\ng = RunnableLambda(lambda x: x * 2)\nchain = f | g\nchain.invoke(3)  # 8\nchain.batch([1, 2, 3])  # [4, 6, 8]",
+      "body": "دو تابع قابل مشاهده را ترکیب می‌کنیم؛ batch لزوماً یک درخواست شبکه نیست."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "ترتیب f و g را عوض کنید؛ چرا پاسخ ۷ می‌شود؟",
+        "یک تابع مربع و سپس جمع با ۳ بسازید.",
+        "invoke، batch و ainvoke را با محاسبه دستی بررسی کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Runnable قرارداد مشترک برای اجرای اجزاست.",
+        "ترکیب توابع تابع ترتیب و نوع داده است.",
+        "در درس بعد الگوهای Sequence، Parallel و Branch را تمرین می‌کنیم."
+      ]
+    }
+  ]
+}

@@ -1,18 +1,14 @@
-# M08 — LangGraph Engineering
+# M08 | مهندسی LangGraph
 
-Status: planned.
+پیش‌نویس اجرایی؛ پیش‌نیاز: M04 و M05.
 
-Book: فصل‌های ۴، ۵ و ۸
+- [از تصمیم کسب‌وکار تا ماشین حالت](M08.01-state-machines/README.md)
+- [اولین StateGraph تایپ‌دار](M08.02-stategraph/README.md)
+- [ادغام نتیجهٔ گره‌های موازی](M08.03-reducers/README.md)
+- [شاخه‌بندی پویا با Send و Command](M08.04-routing-parallel/README.md)
+- [Superstep و مقایسهٔ Graph API با Functional API](M08.05-functional/README.md)
+- [Checkpoint، Thread و Store](M08.06-persistence/README.md)
+- [وقفه، ادامه و تکرار ایمن](M08.07-resume/README.md)
+- [Subgraph و مهاجرت دادهٔ وضعیت](M08.08-subgraphs/README.md)
 
-Prerequisites: M04, M05
-
-- M08.01: Graph Theory و State Machines
-- M08.02: StateGraph، Nodes و Edges
-- M08.03: Reducers و Channels
-- M08.04: Conditional Edges، Command، Send و Parallel
-- M08.05: Pregel، Supersteps و Functional API
-- M08.06: Persistence، Threads، Checkpointers و Stores
-- M08.07: Streaming، Interrupts، Resume، Time Travel و Fault Tolerance
-- M08.08: Subgraphs، State Migration، Studio و Testing
-
-Project: WorkflowOS. Detailed lessons and verified implementations pending.
+پروژهٔ نهایی: [WorkflowOS](project/README.md).

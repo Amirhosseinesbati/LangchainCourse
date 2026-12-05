@@ -1,0 +1,81 @@
+name: Publish draft lesson files to course branch
+on:
+  push:
+    branches:
+      - course/full-production-plan
+    paths:
+      - 'modules/**/notes.fa.md'
+      - 'modules/**/references.md'
+      - 'modules/**/slides/lecture.json'
+      - 'scripts/build_lesson_deliverables.py'
+      - 'scripts/install_lesson_deliverables.py'
+      - 'scripts/build_slides.py'
+      - '.github/workflows/publish-course-drafts.yml'
+permissions:
+  contents: read
+concurrency:
+  group: course-draft-media-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install rendering tools
+        run: |
+          python -m pip install --require-hashes -r environments/foundation.lock.txt
+          sudo apt-get update
+          sudo apt-get install -y libreoffice-writer libreoffice-impress fonts-noto-core fonts-dejavu-core poppler-utils
+      - name: Install Vazirmatn from official versioned release
+        run: |
+          mkdir -p ~/.local/share/fonts/vazirmatn
+          for weight in Regular Bold; do
+            curl --fail --location --retry 2 "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/fonts/ttf/Vazirmatn-$weight.ttf" -o "$HOME/.local/share/fonts/vazirmatn/Vazirmatn-$weight.ttf"
+          done
+          fc-cache -f
+          fc-match -f '%{family}\n' Vazirmatn | grep -i Vazirmatn
+      - name: Test editorial media contract
+        run: python -m unittest discover -s tests -p 'test_editorial_media.py' -v
+      - name: Verify actual RTL PDF alignment
+        run: python -m unittest discover -s tests -p 'test_rtl_layout.py' -v
+      - name: Render handouts and slide files and validate PDFs
+        run: python scripts/build_lesson_deliverables.py --out build/published
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tracked-draft-lesson-media
+          path: build/published/
+          if-no-files-found: error
+  publish:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/course/full-production-plan'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: tracked-draft-lesson-media
+          path: staging
+      - name: Validate source and file hashes; stage only generated files
+        run: python scripts/install_lesson_deliverables.py staging
+      - name: Publish only to existing development branch without force
+        run: |
+          current="$(git ls-remote origin refs/heads/course/full-production-plan | cut -f1)"
+          test "$current" = "$GITHUB_SHA"
+          if git diff --cached --quiet; then
+            echo "Generated media unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish generated draft lesson PDFs and PPTX"
+          git push origin HEAD:refs/heads/course/full-production-plan

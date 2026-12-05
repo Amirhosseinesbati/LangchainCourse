@@ -1,0 +1,80 @@
+{
+  "id": "M05.05",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Web، API، SQL و Files",
+      "tag": "Adapter\n→ Boundary",
+      "body": "مرز adapterها را طراحی و query پارامتری روی داده مصنوعی اجرا کنید."
+    },
+    {
+      "type": "cards",
+      "title": "چهار adapter",
+      "items": [
+        [
+          "Web",
+          "منبع نامطمئن"
+        ],
+        [
+          "API",
+          "قرارداد و timeout"
+        ],
+        [
+          "SQL",
+          "query پارامتری"
+        ],
+        [
+          "Files",
+          "شناسه سند مجاز"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "SQL پارامتری",
+      "code": "row = db.execute(\n    'SELECT quantity FROM stock WHERE sku=?',\n    (sku,),\n).fetchone()\n# Parameter value is separate from SQL.",
+      "body": "SQL آزاد مدل وارد execute نمی‌شود."
+    },
+    {
+      "type": "flow",
+      "title": "درخواست HTTP محلی واقعی",
+      "items": [
+        [
+          "Client",
+          "GET"
+        ],
+        [
+          "Server",
+          "loopback"
+        ],
+        [
+          "JSON",
+          "پاسخ"
+        ],
+        [
+          "Check",
+          "schema"
+        ]
+      ],
+      "body": "سرور موقت واقعی؛ فقط خطاهای عمدی در تست با fixture تولید می‌شوند."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "برای API خواندنی و فایل محلی، مرز اعتماد و محدودیت ورودی و خروجی تعریف کنید.",
+        "نتیجه واقعی ابزار را از پیشنهاد مدل جدا کنید.",
+        "محدودیت آزمایش را گزارش کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "خروجی واقعی و پاسخ مدل را از هم جدا کنید.",
+        "داده مصنوعی با اجرای ساختگی یکی نیست.",
+        "منابع و تمرین‌ها در جزوه و نوت‌بوک."
+      ]
+    }
+  ]
+}

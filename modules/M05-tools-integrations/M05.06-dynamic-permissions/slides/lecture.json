@@ -1,0 +1,95 @@
+{
+  "id": "M05.06",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Dynamic Tools و Permissions",
+      "tag": "Select\n→ Authorize",
+      "body": "انتخاب ابزار مرتبط را از authorization جدا کنید و تأیید و replay را تست کنید."
+    },
+    {
+      "type": "cards",
+      "title": "دو کنترل مستقل",
+      "items": [
+        [
+          "Selection",
+          "مرتبط بودن"
+        ],
+        [
+          "Authorization",
+          "اجازه اجرا"
+        ],
+        [
+          "Approval",
+          "تأیید host"
+        ],
+        [
+          "Receipt",
+          "شاهد اثر"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "موجودی در replay آموزشی",
+      "labels": [
+        "Initial",
+        "After write",
+        "After replay"
+      ],
+      "values": [
+        3,
+        2,
+        2
+      ],
+      "body": "فراخوانی تکراری همان نتیجه را می‌دهد؛ موجودی دوباره کم نمی‌شود."
+    },
+    {
+      "type": "code",
+      "title": "نمونه اجرای مستقیم",
+      "code": "visible = select_tools('viewer', 'reserve')\nprint(visible)  # ['read_stock']\n# Selection is not authorization.\n# Dispatch still checks role and approval.",
+      "body": "کد قابل مشاهده در نوت‌بوک مستقل؛ جزئیات و setup در جزوه."
+    },
+    {
+      "type": "flow",
+      "title": "انتخاب ابزار مجوز اجرا نیست",
+      "items": [
+        [
+          "Relevant",
+          "ابزار مرتبط"
+        ],
+        [
+          "Role",
+          "مجوز میزبان"
+        ],
+        [
+          "Approval",
+          "تأیید payload"
+        ],
+        [
+          "Execute",
+          "عمل و رسید"
+        ]
+      ],
+      "body": "فیلتر ارتباط و کنترل نهایی dispatch مستقل‌اند."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "همان call_id با quantity=2 را امتحان کنید؛ چرا approval نباید آرگومان مدل باشد؟",
+        "نتیجه واقعی ابزار را از پیشنهاد مدل جدا کنید.",
+        "محدودیت آزمایش را گزارش کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "خروجی واقعی و پاسخ مدل را از هم جدا کنید.",
+        "داده مصنوعی با اجرای ساختگی یکی نیست.",
+        "منابع و تمرین‌ها در جزوه و نوت‌بوک."
+      ]
+    }
+  ]
+}

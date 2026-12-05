@@ -1,0 +1,2 @@
+- [مستند رسمی LangChain](https://docs.langchain.com/oss/python/deepagents/overview)، همراه با آزمون قرارداد در نسخهٔ قفل‌شده. تاریخ مرور: ۲۰۲۶/۱۲/۰۵.
+- [Checkpoint و بازیابی LangGraph](https://docs.langchain.com/oss/python/langgraph/persistence).

@@ -1,0 +1,157 @@
+{
+  "status": "draft",
+  "design": "editorial-v4",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M15.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M15-agentic-product/M15.01-mvp-metrics/notes.fa.md": "15a006668d8bbbb9a4b530db957ba0ea344eea766dc6ade9cb94c89d7be567ea",
+        "modules/M15-agentic-product/M15.01-mvp-metrics/references.md": "34ef1ff4deb11901915df09a9f0db2e93dd0b0bb49b6ccb4278fff5c2ac73901",
+        "modules/M15-agentic-product/M15.01-mvp-metrics/slides/lecture.json": "f36f740695326daf99e260ea54243b8feeb6e5eca8d3e24188e64e244831b585"
+      },
+      "files": {
+        "modules/M15-agentic-product/M15.01-mvp-metrics/notes.fa.pdf": {
+          "sha256": "9df36ccb1f7c02df7c0c030f0e5daa34edbfa161aa6caa4afb717a5215761244",
+          "bytes": 83994
+        },
+        "modules/M15-agentic-product/M15.01-mvp-metrics/slides/lecture.pptx": {
+          "sha256": "628000fb06baa4e09fc699ff10611ff9905927fd17471e5f2c45f550ba950562",
+          "bytes": 34746
+        },
+        "modules/M15-agentic-product/M15.01-mvp-metrics/slides/lecture.pdf": {
+          "sha256": "f43d673c896b4d3096b86da0ec0ce47a318bf5188ee71826d9caf109c8b72da4",
+          "bytes": 79920
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M15.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M15-agentic-product/M15.02-chat-copilot/notes.fa.md": "6982f0d9e4888d901f655c4d616b8f828f5eee750c69176ab311961e0be6ac5b",
+        "modules/M15-agentic-product/M15.02-chat-copilot/references.md": "c611cb186e6e6cc2f6b826d37941753435d4511705a21b140e55a3233be52079",
+        "modules/M15-agentic-product/M15.02-chat-copilot/slides/lecture.json": "76b151919e84dad7c6490fc942bb669dda608f74419fac314d538844ce05d223"
+      },
+      "files": {
+        "modules/M15-agentic-product/M15.02-chat-copilot/notes.fa.pdf": {
+          "sha256": "bff958edd6df124ce462238d39c528883114477532f20cb89d514db5b53605f5",
+          "bytes": 86484
+        },
+        "modules/M15-agentic-product/M15.02-chat-copilot/slides/lecture.pptx": {
+          "sha256": "ff836aee5c5dc0b15fd8d9b77832dcddfee6b6c6031671abcdcda31acbee5876",
+          "bytes": 34758
+        },
+        "modules/M15-agentic-product/M15.02-chat-copilot/slides/lecture.pdf": {
+          "sha256": "7320762b95719eccba9910b2f576fe40cde0fa70c8c1e6563b1b1d604e02d0f7",
+          "bytes": 81044
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M15.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M15-agentic-product/M15.03-editing-undo/notes.fa.md": "665de14fde89b0417e4e85803a55065cfa1de606bee075818ffabe402ef1fe97",
+        "modules/M15-agentic-product/M15.03-editing-undo/references.md": "85ba83dcfbbb2657c915f17b7a5b5b3523250e5f185b0b14dd48035a2d81142e",
+        "modules/M15-agentic-product/M15.03-editing-undo/slides/lecture.json": "d101c95bf7be0b4a0884bf33648806d1948aa8061dae0b97f69906ca1cff2986"
+      },
+      "files": {
+        "modules/M15-agentic-product/M15.03-editing-undo/notes.fa.pdf": {
+          "sha256": "b2217a3c0e241ce565c1c4e4262456ec277ea7c092f5e8d3e549fdd8e016b4c4",
+          "bytes": 86136
+        },
+        "modules/M15-agentic-product/M15.03-editing-undo/slides/lecture.pptx": {
+          "sha256": "6f6e864d6353de26d1790072da2fe548faf2352392447218f4d85ce5eb646cc4",
+          "bytes": 34810
+        },
+        "modules/M15-agentic-product/M15.03-editing-undo/slides/lecture.pdf": {
+          "sha256": "74f13f60dc159bd47c54bc442e04c6dadba26ebafe10579352b8b05ed04b1d14",
+          "bytes": 80551
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M15.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M15-agentic-product/M15.04-ambient-jobs/notes.fa.md": "868940270a16684c896c8c62d2b591a39d53b242ac7adb510d8d099446f65384",
+        "modules/M15-agentic-product/M15.04-ambient-jobs/references.md": "c8d72c26eb386239225e854d598f7d346c954dd4bbf2111d44e2b25089478b3b",
+        "modules/M15-agentic-product/M15.04-ambient-jobs/slides/lecture.json": "843884edfd326200d9522504588d883644f96f7364ec70d60abe30cae7bd79f2"
+      },
+      "files": {
+        "modules/M15-agentic-product/M15.04-ambient-jobs/notes.fa.pdf": {
+          "sha256": "16c480d988df58b89079eb39f55ac58f4f947dbae18ec81a2b6e0356a1888a70",
+          "bytes": 84776
+        },
+        "modules/M15-agentic-product/M15.04-ambient-jobs/slides/lecture.pptx": {
+          "sha256": "99e5019c34d9d9b9be6e5aeebc24a79e5de3cb3c7ca03fac9df9c03f1743fe72",
+          "bytes": 34766
+        },
+        "modules/M15-agentic-product/M15.04-ambient-jobs/slides/lecture.pdf": {
+          "sha256": "dd27e59be9f04e4bfac3eb42906593bee8822f2614e8ef212007290c9a60706b",
+          "bytes": 80104
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M15.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M15-agentic-product/M15.05-streamlit-streaming/notes.fa.md": "7927bfc904b7b550527cae74c398c174a56cebebdcd352c209e3e9e2fe18c2c2",
+        "modules/M15-agentic-product/M15.05-streamlit-streaming/references.md": "90f89593ffca897f8cc62498e4602367ece27466a8b3938d4d18244e787abe27",
+        "modules/M15-agentic-product/M15.05-streamlit-streaming/slides/lecture.json": "80bc5a9a9fef3dfc9bdb7985b5ce32c9e89bd88a3fba22881ad4a6c2b49c4519"
+      },
+      "files": {
+        "modules/M15-agentic-product/M15.05-streamlit-streaming/notes.fa.pdf": {
+          "sha256": "4c8b611a2b06eb7cb1110411b29fae26d855fb62c49400977e4da3aa2f56bc7c",
+          "bytes": 86506
+        },
+        "modules/M15-agentic-product/M15.05-streamlit-streaming/slides/lecture.pptx": {
+          "sha256": "338d347190232d38c5ce5426650395c8a96b983c3dd83459f1fd8f58182a03ca",
+          "bytes": 34751
+        },
+        "modules/M15-agentic-product/M15.05-streamlit-streaming/slides/lecture.pdf": {
+          "sha256": "d8e25e31f9e38dfff43b7be6cfecf0bd21de6909a9d7b4ea590ec845fbb58a63",
+          "bytes": 79788
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M15.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M15-agentic-product/M15.06-trust-feedback/notes.fa.md": "8b7763c0d9abbdd7cbc2e522b33558804c8374ad4e7631c808865eadba581ebc",
+        "modules/M15-agentic-product/M15.06-trust-feedback/references.md": "c611cb186e6e6cc2f6b826d37941753435d4511705a21b140e55a3233be52079",
+        "modules/M15-agentic-product/M15.06-trust-feedback/slides/lecture.json": "05711a5b5674b3145f03f6cdbcce0d63e035b15fde8aceb4baa8d2d6b163bb67"
+      },
+      "files": {
+        "modules/M15-agentic-product/M15.06-trust-feedback/notes.fa.pdf": {
+          "sha256": "e982b018570b68d12f70e50b51dd3726a90764860dd56058d0559f7eff88ef55",
+          "bytes": 84912
+        },
+        "modules/M15-agentic-product/M15.06-trust-feedback/slides/lecture.pptx": {
+          "sha256": "86fd9579b6b8859738987e897e69ada191532fd056ca2a67ccb36f5e8d52d124",
+          "bytes": 34737
+        },
+        "modules/M15-agentic-product/M15.06-trust-feedback/slides/lecture.pdf": {
+          "sha256": "24804bc05868e613ae221e36f54cfa4266cc0e36ac61825a076c0e6a58dd100e",
+          "bytes": 79747
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "M01.06",
+  "slides": [
+    {
+      "type": "title",
+      "title": "تغییر قابل اعتماد؛ Git، تست و محیط",
+      "label": "CORE",
+      "tag": "Change\n→ Test\n→ Review",
+      "body": "کد دوره باید از محیط تمیز قابل بازتولید باشد."
+    },
+    {
+      "type": "cards",
+      "title": "مدل Git",
+      "items": [
+        [
+          "Working tree",
+          "تغییرات فایل"
+        ],
+        [
+          "Stage",
+          "انتخاب تغییر"
+        ],
+        [
+          "Commit",
+          "snapshot"
+        ],
+        [
+          "Branch",
+          "اشاره‌گر"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "بررسی تغییر و تست",
+      "code": "git status\ngit diff\npython -m pytest -q\n# A lockfile records resolved dependencies.",
+      "body": "قطعه منتخب؛ تست واقعی و setup در نوت‌بوک.",
+      "language": "TERMINAL"
+    },
+    {
+      "type": "cards",
+      "title": "تست و ارزیابی",
+      "items": [
+        [
+          "Unit",
+          "رفتار کوچک"
+        ],
+        [
+          "Integration",
+          "مرز اجزا"
+        ],
+        [
+          "E2E",
+          "مسیر کامل"
+        ],
+        [
+          "AI eval",
+          "کیفیت احتمالی"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "محیط قابل بازتولید",
+      "items": [
+        "ثبت نسخه Python و وابستگی‌ها",
+        "lock و sync کنترل‌شده",
+        "ثبت مدل و داده در درس‌های واقعی",
+        "عدم افشای secrets"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "تست ورودی نامعتبر اضافه کنید.",
+        "تغییر را روی branch مرور کنید.",
+        "خروجی تست را ثبت کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "مرور قبل از تمرین",
+      "items": [
+        "ابتدا شکست قابل بازتولید، سپس اصلاح و تست.",
+        "مثال حل‌شده و پاسخ خودآزمایی را در جزوه مرور کنید.",
+        "نوت‌بوک مستقل را از ابتدا اجرا کنید."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "design": "editorial-v4",
+  "status": "draft",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M12.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M12-multi-agent/M12.01-why-multi-agent/notes.fa.md": "8fc38d867369b3335398c0b1c7e2dfc1b5830c7fe47f7d36e979ef69e4b8d185",
+        "modules/M12-multi-agent/M12.01-why-multi-agent/references.md": "3042ff0196928b2e5c065ef71ca0d5cf55ddbf90ee22c51947de1a4b520a5022",
+        "modules/M12-multi-agent/M12.01-why-multi-agent/slides/lecture.json": "efc3f015fedc2cfe6d796568c20e65b6b968d6f922e25e61a3c03791d2513211"
+      },
+      "files": {
+        "modules/M12-multi-agent/M12.01-why-multi-agent/notes.fa.pdf": {
+          "sha256": "7c8e61f4e8e85f5a7e107bd85527495b1baa62267b6d4e9af215c15be13e21fd",
+          "bytes": 91230
+        },
+        "modules/M12-multi-agent/M12.01-why-multi-agent/slides/lecture.pptx": {
+          "sha256": "383e9bc5f1f2411078d2d78a590b1c27470830719b8e3bcb3220fbf3594517f5",
+          "bytes": 34775
+        },
+        "modules/M12-multi-agent/M12.01-why-multi-agent/slides/lecture.pdf": {
+          "sha256": "0420f7bfcaae771a0948d9674c99bc3137b4e2a1e8b1f2ed250e76a7f7e3f310",
+          "bytes": 80279
+        }
+      }
+    },
+    {
+      "id": "M12.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M12-multi-agent/M12.02-supervisor-hierarchy/notes.fa.md": "a18819a4d01a5a1ea400d057acac2971bcd8a341562e9f29b2ef622863db88e2",
+        "modules/M12-multi-agent/M12.02-supervisor-hierarchy/references.md": "50b26ba0a0fe24b05cf02a9228a827914559a256b13d89e8f29a71d332162a73",
+        "modules/M12-multi-agent/M12.02-supervisor-hierarchy/slides/lecture.json": "16675e79c774eec8d9a575c5ee7b393889fe0f1a8a7a534f3f7085d145a63a0d"
+      },
+      "files": {
+        "modules/M12-multi-agent/M12.02-supervisor-hierarchy/notes.fa.pdf": {
+          "sha256": "a8fc45f0e5204e578780ce67ff879da98fce2397c126a934dce180ab30bfc541",
+          "bytes": 87605
+        },
+        "modules/M12-multi-agent/M12.02-supervisor-hierarchy/slides/lecture.pptx": {
+          "sha256": "33843baf3c4a3b795b62a7538e1c71e7d332be777bae6ba06982c5ac55d27e6f",
+          "bytes": 34813
+        },
+        "modules/M12-multi-agent/M12.02-supervisor-hierarchy/slides/lecture.pdf": {
+          "sha256": "a0cc4ab6841e038e5fa8dc7323945015bce2c3388d65fbaddb8a851335455712",
+          "bytes": 81343
+        }
+      }
+    },
+    {
+      "id": "M12.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M12-multi-agent/M12.03-context-isolation/notes.fa.md": "cee85434ce8f606012d4ed848fcb45462509d7ed2084988ab3f7420fad68ec73",
+        "modules/M12-multi-agent/M12.03-context-isolation/references.md": "5087a83e0d3b397639fbc9ffd6094cf7956cdfeafa232b1a89b3f2ad273d481f",
+        "modules/M12-multi-agent/M12.03-context-isolation/slides/lecture.json": "1e91f6afefa5c0fa08230567e0e668fa0d0705940e9001ffbd475f765bad1938"
+      },
+      "files": {
+        "modules/M12-multi-agent/M12.03-context-isolation/notes.fa.pdf": {
+          "sha256": "e0d9d174b879f62abf3a32f6dd0cc149991cc9c9cfc895eab44b91130ca8a189",
+          "bytes": 85509
+        },
+        "modules/M12-multi-agent/M12.03-context-isolation/slides/lecture.pptx": {
+          "sha256": "71cf103ed01fe4c290a4c0478c43bdd402b8c0600007c1d7b2dd2290e271669c",
+          "bytes": 34790
+        },
+        "modules/M12-multi-agent/M12.03-context-isolation/slides/lecture.pdf": {
+          "sha256": "cf5c0b5bc05b5c64881f8f151cddbfffecb5d024086b681c15c0c0b84ee073ff",
+          "bytes": 81575
+        }
+      }
+    },
+    {
+      "id": "M12.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M12-multi-agent/M12.04-handoff-router-skills/notes.fa.md": "f6948723a1776f24276984157b33a73f6dd03fa7de8a666c40edecd252ef9635",
+        "modules/M12-multi-agent/M12.04-handoff-router-skills/references.md": "164acbb739a1284aeed51be95029bd0ed536abe036cf80e1147408b42eca3f6c",
+        "modules/M12-multi-agent/M12.04-handoff-router-skills/slides/lecture.json": "ef8c4a334f4b0f0a761d853a848750d3336bf8bbf94a675aeafb48eacebe31e2"
+      },
+      "files": {
+        "modules/M12-multi-agent/M12.04-handoff-router-skills/notes.fa.pdf": {
+          "sha256": "ad16498a96e76a3c1f72749c627a29eae740f55f7a094ec203fcfc3394d8bc97",
+          "bytes": 90591
+        },
+        "modules/M12-multi-agent/M12.04-handoff-router-skills/slides/lecture.pptx": {
+          "sha256": "03e780cc4fbea9689bfc36c62f05e0867d5e86d703943f41a48154158f03d74c",
+          "bytes": 34847
+        },
+        "modules/M12-multi-agent/M12.04-handoff-router-skills/slides/lecture.pdf": {
+          "sha256": "ad91607666632fc707443d11e6d51d6f736c3ecfd5c15f2a4a2a44f7ec025564",
+          "bytes": 82592
+        }
+      }
+    },
+    {
+      "id": "M12.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M12-multi-agent/M12.05-async-coordination/notes.fa.md": "2ce82becfe09d2f48b1186974fd66449e8389e20683bc416a613d4fd1d24cc9e",
+        "modules/M12-multi-agent/M12.05-async-coordination/references.md": "b15cb1c5aa35a737ef687a112d954bb0d050603c3279a00271c810351cedac2f",
+        "modules/M12-multi-agent/M12.05-async-coordination/slides/lecture.json": "bd8143c59906ffef999ab33f22847c557a886022d202eaa5ef2b922a06418e5a"
+      },
+      "files": {
+        "modules/M12-multi-agent/M12.05-async-coordination/notes.fa.pdf": {
+          "sha256": "f679e99e3b88fd7d67b8d3bec77ee4f31f28e0d8e7c97fec86e213ccf6ae4f68",
+          "bytes": 87974
+        },
+        "modules/M12-multi-agent/M12.05-async-coordination/slides/lecture.pptx": {
+          "sha256": "b37ecc26e2068bd8479a66b95303721022f2b7de7e0f6c0b9d91c1d4c6b9a017",
+          "bytes": 34807
+        },
+        "modules/M12-multi-agent/M12.05-async-coordination/slides/lecture.pdf": {
+          "sha256": "0524f8e872a880aa8f6509219b0cceb23778907f36a05e589196ca43e26d4a7d",
+          "bytes": 82023
+        }
+      }
+    },
+    {
+      "id": "M12.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M12-multi-agent/M12.06-shared-state-failures/notes.fa.md": "8f099e01be9b6d92633ce36fb6e0514cd6710841378037a82d7a31ba6c1c346f",
+        "modules/M12-multi-agent/M12.06-shared-state-failures/references.md": "308cb1a7c2cc8809739239ed4474bd7c1431cca710c55d45bdeadc0604bcf605",
+        "modules/M12-multi-agent/M12.06-shared-state-failures/slides/lecture.json": "726755136b373cd30f98de55bbc5ddb0c3247309a5f71490726ee0c4a8836ff2"
+      },
+      "files": {
+        "modules/M12-multi-agent/M12.06-shared-state-failures/notes.fa.pdf": {
+          "sha256": "55d73146de7348bd39b15ce8eac6bde24ce3edaefb82fc874c5c6e1c6507f3b5",
+          "bytes": 87232
+        },
+        "modules/M12-multi-agent/M12.06-shared-state-failures/slides/lecture.pptx": {
+          "sha256": "9dd742e66087313ea3c61340232d8d3ef82aea673f016555b81f672d98a4d9ab",
+          "bytes": 34834
+        },
+        "modules/M12-multi-agent/M12.06-shared-state-failures/slides/lecture.pdf": {
+          "sha256": "3951edb28d189b6dc11dd69c839791a11fd37952aca6b385149dc996ab880337",
+          "bytes": 82365
+        }
+      }
+    },
+    {
+      "id": "M12.07",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M12-multi-agent/M12.07-multi-agent-evaluation/notes.fa.md": "ab5f4af18e48e5960c0424547febbbea4c0013930b70c45eac68358e9ddbe67e",
+        "modules/M12-multi-agent/M12.07-multi-agent-evaluation/references.md": "878497a6ea62fe823f1f0fce5eb9f84ed87aa432a5ca9d9e217ddf567107cba1",
+        "modules/M12-multi-agent/M12.07-multi-agent-evaluation/slides/lecture.json": "2f52af39922a1be35bff0c2f53fbd7901e28f6f63a08e64d87d5d7289248536f"
+      },
+      "files": {
+        "modules/M12-multi-agent/M12.07-multi-agent-evaluation/notes.fa.pdf": {
+          "sha256": "9ff1d4838fe7c8e31dfc4af3b1a5d5fb94b2915d3b3cf469dcff7b0fcd754130",
+          "bytes": 85377
+        },
+        "modules/M12-multi-agent/M12.07-multi-agent-evaluation/slides/lecture.pptx": {
+          "sha256": "2e6da52386b7b1ffa22f6a927ef8b25cc4d0b2cb6813895a473b7e17f4f905c9",
+          "bytes": 34838
+        },
+        "modules/M12-multi-agent/M12.07-multi-agent-evaluation/slides/lecture.pdf": {
+          "sha256": "8bfc45244c737b217f18188c0427aa3889c43c4dfe4a1dc4f8af3fa810a383ef",
+          "bytes": 81414
+        }
+      }
+    }
+  ]
+}

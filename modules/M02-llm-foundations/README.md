@@ -1,18 +1,14 @@
 # M02 — LLM & Generative AI Foundations
 
-Status: planned.
+هشت بسته پیش‌نویس؛ مثال‌های اصلی Python استاندارد و آفلاین. NumPy/PyTorch اختیاری و نیازمند محیط قفل‌شده جداگانه هستند.
 
-Book: مقدمه
+- [M02.01](M02.01-ai-foundations/README.md) — 7 slides
+- [M02.02](M02.02-math-foundations/README.md) — 9 slides
+- [M02.03](M02.03-tokenization/README.md) — 7 slides
+- [M02.04](M02.04-language-modeling/README.md) — 7 slides
+- [M02.05](M02.05-transformer-attention/README.md) — 9 slides
+- [M02.06](M02.06-training-alignment/README.md) — 8 slides
+- [M02.07](M02.07-inference-sampling/README.md) — 8 slides
+- [M02.08](M02.08-reasoning-multimodal/README.md) — 8 slides
 
-Prerequisites: M01
-
-- M02.01: تاریخچه AI و مدل‌های بنیادی
-- M02.02: جبر خطی، احتمال و بهینه‌سازی
-- M02.03: Tokenization و BPE
-- M02.04: Language Modeling و Autoregressive Generation
-- M02.05: Transformer و Attention
-- M02.06: Pretraining، SFT، RLHF و DPO
-- M02.07: Inference، Sampling، KV Cache و Quantization
-- M02.08: Reasoning، Multimodality و محدودیت‌ها
-
-Project: Attention and sampling lab. Detailed lessons and verified implementations pending.
+[پروژه آزمایشگاهی](project/README.md)
