@@ -16,4 +16,4 @@ python -m projects.agent_ui.check_ui
 python -m streamlit run projects/agent_ui/app.py --server.address 127.0.0.1 --browser.gatherUsageStats false
 ```
 
-AppTest مسیر کلیک و state را درون‌پردازه‌ای می‌سنجد؛ اثبات خوانایی در مرورگر، دسترسی‌پذیری، دوام یا پذیرش محصول نیست. معیارهای محصول و درس‌ها هنوز بازند.
+AppTest مسیر کلیک و state را درون‌پردازه‌ای می‌سنجد؛ اثبات خوانایی در مرورگر، دسترسی‌پذیری، دوام یا پذیرش محصول نیست. برای معیارهای محصول و موردهای پایلوت، [برگهٔ پذیرش](product-brief.fa.md) را ببین. [نمونهٔ job محلی](ambient.py) جدا از رابط اجرا می‌شود و تنها رکورد SQLite می‌نویسد؛ اعلان یا زمان‌بندی بیرونی ندارد.

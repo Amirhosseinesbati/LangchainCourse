@@ -1,0 +1,1 @@
+- [منبع اولیه](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/)؛ قرارداد، معیار یا ابزار این درس. مرور: ۲۰۲۶/۱۲/۰۵.

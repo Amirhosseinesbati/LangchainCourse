@@ -1,0 +1,2 @@
+- [منبع اولیه](https://docs.streamlit.io/develop/concepts/app-testing)؛ قرارداد، معیار یا ابزار این درس. مرور: ۲۰۲۶/۱۲/۰۵.
+- [مستند Streaming](https://docs.streamlit.io/develop/api-reference/write-magic/st.write_stream).
