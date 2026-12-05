@@ -1,0 +1,157 @@
+{
+  "status": "draft",
+  "design": "editorial-v4",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M20.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M20-frontier-research/M20.01-paper-reproduction/notes.fa.md": "0c3d5939432c7daaedb62a2fd858139fbaaca542b4357071501e11ad3915d1f3",
+        "modules/M20-frontier-research/M20.01-paper-reproduction/references.md": "0cc182b468c84729feb2e7739524052eccd272e4a86f12e2f9a75d06add844d4",
+        "modules/M20-frontier-research/M20.01-paper-reproduction/slides/lecture.json": "48ec7e6774e4809ea26c9587a67dd5701c8173066b582f5b89084a3b989032db"
+      },
+      "files": {
+        "modules/M20-frontier-research/M20.01-paper-reproduction/notes.fa.pdf": {
+          "sha256": "e8d56082c1475845b3262a9238182f8fd05c36a2b27fd6b0dddc047c754a9969",
+          "bytes": 84281
+        },
+        "modules/M20-frontier-research/M20.01-paper-reproduction/slides/lecture.pptx": {
+          "sha256": "16aaec4b499d540f48356d9f5d778d632a0d200b09cffcce8726fced2d21e42f",
+          "bytes": 34778
+        },
+        "modules/M20-frontier-research/M20.01-paper-reproduction/slides/lecture.pdf": {
+          "sha256": "02444d7e9a48db471bb1f82f07e74fd78bc2ebf8d5770e6f0afe10c901e68b8b",
+          "bytes": 81116
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M20.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M20-frontier-research/M20.02-graph-multimodal/notes.fa.md": "5a7d6584ea47d58258b33e9970366905cc8c4c10f3e3adf2ca1a44e91f27905b",
+        "modules/M20-frontier-research/M20.02-graph-multimodal/references.md": "f84938429bb4495ede98bea3f71daf9189a21b2e2dfffe80e48bc178e25fae9e",
+        "modules/M20-frontier-research/M20.02-graph-multimodal/slides/lecture.json": "4a2fbc2c3961c632d736abfdc3608e93cf580ad56fdd6f8b02a8667276f5c1e8"
+      },
+      "files": {
+        "modules/M20-frontier-research/M20.02-graph-multimodal/notes.fa.pdf": {
+          "sha256": "94aa9ab164dfc273bdc28b4ba76b55465ae7c9903d370552e9f436a22d076fef",
+          "bytes": 81970
+        },
+        "modules/M20-frontier-research/M20.02-graph-multimodal/slides/lecture.pptx": {
+          "sha256": "e973abed42b53e0db0538ffbe590a8f3ca59855eda5927ab8dd85c09d9825148",
+          "bytes": 34812
+        },
+        "modules/M20-frontier-research/M20.02-graph-multimodal/slides/lecture.pdf": {
+          "sha256": "5209cb4400f552413d1783b2291b3451c2d71d592cf4163bba9d506e12429316",
+          "bytes": 81437
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M20.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M20-frontier-research/M20.03-compute-verification/notes.fa.md": "ea13def52011c0b75951716f4a19f68c57b48c596bfe4ef594122bfe93f0a8dc",
+        "modules/M20-frontier-research/M20.03-compute-verification/references.md": "1315790b4037a027ea9951a3f2d0e0eaffac9903245576bd4ee029bcfc7873a4",
+        "modules/M20-frontier-research/M20.03-compute-verification/slides/lecture.json": "9aca34dad39525c9b66704cd1ad170159bc0391a1c41ca0ff36793246a703b1c"
+      },
+      "files": {
+        "modules/M20-frontier-research/M20.03-compute-verification/notes.fa.pdf": {
+          "sha256": "76f2ce761a8fd32ed30726c0b763363dad8c28a0152440d918df1ab0be411b4a",
+          "bytes": 80938
+        },
+        "modules/M20-frontier-research/M20.03-compute-verification/slides/lecture.pptx": {
+          "sha256": "f22d6ef125d33978243e168d9a95e9322fd846f3c37aea4823e95f612d0b2dd6",
+          "bytes": 34802
+        },
+        "modules/M20-frontier-research/M20.03-compute-verification/slides/lecture.pdf": {
+          "sha256": "9fc3b24ab0533d2ef6390329077494fae5df6b7c3dad6d6f91688d444d5af182",
+          "bytes": 81600
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M20.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M20-frontier-research/M20.04-memory-adaptation/notes.fa.md": "82334a31b8b04453d0f1b459fb8427f814e2c09e7788d35c3bf2a17b66da77d0",
+        "modules/M20-frontier-research/M20.04-memory-adaptation/references.md": "afa661895125c0f2e4760ff4709cbfc735ae043c7470a85a1711d3cd275189d3",
+        "modules/M20-frontier-research/M20.04-memory-adaptation/slides/lecture.json": "3745c2b57884f594481800b4c5d47cb2b0cfaa4e0837dc55a2367072a5b53f9c"
+      },
+      "files": {
+        "modules/M20-frontier-research/M20.04-memory-adaptation/notes.fa.pdf": {
+          "sha256": "01077f7809012dbdbd81c78c6a8247b9328abaf6599e859ebda9e664f3673c5c",
+          "bytes": 80459
+        },
+        "modules/M20-frontier-research/M20.04-memory-adaptation/slides/lecture.pptx": {
+          "sha256": "80b98a7ef613c588aeed28d0868fb3c5dbe1e96843ca3f4300a1df1bc21e3000",
+          "bytes": 34791
+        },
+        "modules/M20-frontier-research/M20.04-memory-adaptation/slides/lecture.pdf": {
+          "sha256": "081ddce384168730a5d0676ff0aea92de4fad58e464c03f1d014c3e19c338cf4",
+          "bytes": 80703
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M20.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M20-frontier-research/M20.05-bounded-horizon/notes.fa.md": "fed5a43a9e5975af289484a88581acfd3728d1ce097df9af27c1bab3f936df9c",
+        "modules/M20-frontier-research/M20.05-bounded-horizon/references.md": "268a63ce3847406dde89e7d458c920d235e4d459272a63d153b5e7274de5adbf",
+        "modules/M20-frontier-research/M20.05-bounded-horizon/slides/lecture.json": "77dee37dae604b80535c710108f6c233acaf73a8e26dd21aec5f16b9c9ba17ea"
+      },
+      "files": {
+        "modules/M20-frontier-research/M20.05-bounded-horizon/notes.fa.pdf": {
+          "sha256": "072851b188c150af0b1152c6739e75e196a155d707c2ec12ef5201ca8ba290ea",
+          "bytes": 80852
+        },
+        "modules/M20-frontier-research/M20.05-bounded-horizon/slides/lecture.pptx": {
+          "sha256": "5d8e865a42c3d89ee59e5c2a56f312923875d335022e67fb50267df099325c90",
+          "bytes": 34807
+        },
+        "modules/M20-frontier-research/M20.05-bounded-horizon/slides/lecture.pdf": {
+          "sha256": "a375efb07632e089b90be19fb06cf61a47d2b552db6d4365cbc6904dc8d6c80d",
+          "bytes": 81542
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M20.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M20-frontier-research/M20.06-research-evidence/notes.fa.md": "9102bcc2f98c300e11e92b9e8e80dc2c01ba39da092c3392aaf3d2b2a1970a99",
+        "modules/M20-frontier-research/M20.06-research-evidence/references.md": "1161a26dc6ab88f96d1064f3a4d1d4a6f440e6f6de687059d46a731fbc136843",
+        "modules/M20-frontier-research/M20.06-research-evidence/slides/lecture.json": "8cb8ca4a6a71f8ff0ab78e99a55c75f0ee52b9feb64db2614ae123fe3ea43998"
+      },
+      "files": {
+        "modules/M20-frontier-research/M20.06-research-evidence/notes.fa.pdf": {
+          "sha256": "3677949774ef3d2a61d308855a6b99cd8fee83de4f44f2bc2f421ed90bee998b",
+          "bytes": 80546
+        },
+        "modules/M20-frontier-research/M20.06-research-evidence/slides/lecture.pptx": {
+          "sha256": "930feff66630614f741d480bc3c54b59300f6379b99e3ad1689e7008fb3c38e0",
+          "bytes": 34800
+        },
+        "modules/M20-frontier-research/M20.06-research-evidence/slides/lecture.pdf": {
+          "sha256": "d7ee3af376ca7526154b5cf76aec5a9d7fcd87f1557df3cc0a469a7467e41d2c",
+          "bytes": 82655
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    }
+  ]
+}
