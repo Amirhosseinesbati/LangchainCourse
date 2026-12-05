@@ -326,6 +326,20 @@ def handout(notes, references, unit, out, slides=None):
     doc.save(out)
 
 
+def convert_pdfs(documents, tmp, batch_size=20):
+    """Bound each LibreOffice process and verify all conversions before staging."""
+    for start in range(0, len(documents), batch_size):
+        batch = documents[start:start + batch_size]
+        profile = (tmp / f"lo-profile-{start}").as_uri()
+        subprocess.run(["libreoffice", f"-env:UserInstallation={profile}",
+                        "--headless", "--convert-to", "pdf", "--outdir", str(tmp),
+                        *map(str, batch)], check=True, timeout=180)
+        # LibreOffice can return zero even when it did not write every file.
+        missing = [doc.name for doc in batch if not doc.with_suffix(".pdf").is_file()]
+        if missing:
+            raise RuntimeError(f"LibreOffice did not produce PDFs for: {', '.join(missing)}")
+
+
 def validate_pdf(path, expected=None, render_dir=None):
     info = subprocess.check_output(["pdfinfo", str(path)], text=True)
     match = re.search(r"^Pages:\s+(\d+)", info, re.M)
@@ -388,9 +402,7 @@ def main():
                 if archive.testzip() is not None:
                     raise ValueError(f"Corrupt PPTX: {uid}")
             sources.append((unit, uid, notes, refs, slides, note_doc, deck, len(data["slides"])))
-        subprocess.run(["libreoffice", f"-env:UserInstallation={ (tmp/'lo-profile').as_uri() }",
-                        "--headless", "--convert-to", "pdf", "--outdir", str(tmp),
-                        *[str(p) for item in sources for p in (item[5], item[6])]], check=True)
+        convert_pdfs([p for item in sources for p in (item[5], item[6])], tmp)
         for unit, uid, notes, refs, slides, note_doc, deck, slide_count in sources:
             note_pdf, slide_pdf = note_doc.with_suffix(".pdf"), deck.with_suffix(".pdf")
             note_pages = validate_pdf(note_pdf, render_dir=render_dir)
