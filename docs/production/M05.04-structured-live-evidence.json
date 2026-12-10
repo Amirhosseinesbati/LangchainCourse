@@ -1,0 +1,18 @@
+{
+  "date_utc": "2026-12-10T15:28:28.507425+00:00",
+  "notebook": "modules/M05-tools-integrations/M05.04-manual-loop/notebooks/lab.ipynb",
+  "notebook_sha256": "8d67759690d67bd269d03905b88281c15a7d7a420c7acf0c201b1cd751ffa3a6",
+  "base_commit": "31692ab5a0a5034ea7f4fcdd3f32a8cade6c29fe",
+  "pr": 3,
+  "model": "gpt-4.1-mini",
+  "offline_cells": "passed",
+  "max_attempts": 3,
+  "minimum_gap_seconds": 65,
+  "automatic_retries": 0,
+  "status": "verified",
+  "validated_fixture_fields": {
+    "quantity": 3,
+    "return_days": 14
+  },
+  "requests": 3
+}
