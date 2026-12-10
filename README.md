@@ -2,6 +2,12 @@
 
 [راهنمای فارسی مدرس: ترتیب خواندن و اجرای ۱۴۹ درس](docs/production/instructor-review.fa.md) · [معیار پذیرش](docs/standards/course-definition-of-done.md). این نسخه برای بازبینی است، نه ضبط یا انتشار. یادداشت‌های تاریخی بازطراحی پایین‌تر آمده‌اند.
 
+# شروع مطالعه در شاخهٔ بازطراحی دوره
+
+[شروع سریع دستیار سفارش](modules/M01-python-engineering/M01.01-introduction/notebooks/first-assistant.ipynb) · [مسیر مطالعه](docs/learning-paths.md) · [برنامه و نوت‌بوک‌های ۱۴۹ درس](docs/detailed-plans/README.md) · [محیط‌های قفل‌شده](environments/README.md)
+
+وضعیت‌های تولید در ادامه سابقهٔ دوره را ثبت می‌کنند. نسخهٔ بازطراحی و آزمون‌های قابل بازتولید در [گزارش این شاخه](docs/production/curriculum-refactor.md) آمده‌اند.
+
 # بازسازی Modern Editorial — v4
 
 جهت طراحی اول با تأیید مالک انتخاب شد. [استاندارد بصری جدید](docs/standards/visual-design-v4.md)؛ [گزارش بازسازی](docs/production/editorial-v4-status.md). نام ارائه‌دهنده فقط در بخش فنی. تولید M06 تا رفع ایرادهای محتوایی M01–M05 متوقف است. خروجی‌های پیشین هنوز نهایی نیستند؛ اجرای جدید رسانه‌ها باید در Git تأیید شود.

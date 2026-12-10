@@ -1,0 +1,1668 @@
+{
+  "executed_on": "2026-12-10",
+  "mode": "offline",
+  "platform": "Windows",
+  "method": "NotebookClient with a fresh Jupyter kernel and a separate empty temporary working directory per notebook",
+  "hash_method": "sha256 normalizes CRLF to LF for Git portability. workspace_sha256 reflects the original Windows file bytes.",
+  "base_commit": "dc2a5a80d77e9a904fc3e301bf3c0bb062936648",
+  "total": 150,
+  "passed": 150,
+  "excluded_external_cells": 93,
+  "projects": {
+    "total": 2,
+    "passed": 2,
+    "excluded_external_cells": 2,
+    "kernel": "course-check",
+    "runner_python": "3.12.13",
+    "results": [
+      {
+        "path": "modules/M06-indexing/project/notebooks/lab.ipynb",
+        "sha256": "39c10334e65d526dead3c70d44cd5fe0635b9bcf1b90534541f0d8949b8b8904",
+        "excluded_external_cells": [
+          "c8"
+        ],
+        "status": "passed",
+        "workspace_sha256": "2391fe557930b4ed8a253e48191606a2d93a76563f173ffb16786aec9a14224a"
+      },
+      {
+        "path": "modules/M07-rag-engineering/project/notebooks/lab.ipynb",
+        "sha256": "24dc9a178ab0482f4affcccb5c830dcfbb4582e343ed9dbc8a46e2b167faef45",
+        "excluded_external_cells": [
+          "c8"
+        ],
+        "status": "passed",
+        "workspace_sha256": "c41d564e40c68e406323a7124989b6287ee2aaaa721903afc6e9518fec04186e"
+      }
+    ]
+  },
+  "initial_failures": [
+    {
+      "module": "M14",
+      "path": "modules/M14-agent-protocols/M14.02-mcp-python/notebooks/lab.ipynb",
+      "initial_workspace_sha256": "40ecb101c38efc1f9c2224d2519ec79a2ffb3732e2d645071bf834bccd7d17a0",
+      "diagnosis": "Windows ipykernel stderr raised io.UnsupportedOperation during stdio subprocess creation.",
+      "change": "Pass a temporary file handle to MCP stdio_client as errlog."
+    },
+    {
+      "module": "M15",
+      "path": "modules/M15-agentic-product/M15.05-streamlit-streaming/notebooks/lab.ipynb",
+      "initial_workspace_sha256": "04b301c557dbaa86bddbdf93f75c1fa9d183ecdb26d92b351ffe5b5cde51d725",
+      "diagnosis": "Parallel AppTest execution exceeded Streamlit's three-second default timeout on the successful button click.",
+      "change": "Confirmed all six M15 labs passed in isolation and set an explicit 15-second default per AppTest instance."
+    }
+  ],
+  "modules": [
+    {
+      "module": "M01",
+      "passed": 7,
+      "total": 7,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M02",
+      "passed": 8,
+      "total": 8,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M03",
+      "passed": 7,
+      "total": 7,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M04",
+      "passed": 7,
+      "total": 7,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M05",
+      "passed": 6,
+      "total": 6,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M06",
+      "passed": 8,
+      "total": 8,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M07",
+      "passed": 9,
+      "total": 9,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M08",
+      "passed": 8,
+      "total": 8,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M09",
+      "passed": 7,
+      "total": 7,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M10",
+      "passed": 8,
+      "total": 8,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M11",
+      "passed": 8,
+      "total": 8,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M12",
+      "passed": 7,
+      "total": 7,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M13",
+      "passed": 8,
+      "total": 8,
+      "kernel": "curriculum-m13",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/m13/agent.lock.txt",
+          "sha256": "bbe7b8c16e24553607e175b4d09dfecfcb5ac48d4fc7d10f9246e96f2e98d1a5"
+        }
+      ]
+    },
+    {
+      "module": "M14",
+      "passed": 5,
+      "total": 5,
+      "kernel": "curriculum-m14",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/m14/protocols.lock.txt",
+          "sha256": "ee71c1a9134836d9e46af519fe1c528ca08b954cc8cbb61b921414325ba94438"
+        }
+      ]
+    },
+    {
+      "module": "M15",
+      "passed": 6,
+      "total": 6,
+      "kernel": "curriculum-m15",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/m15/ui.lock.txt",
+          "sha256": "75ac425dcf45ac0f266e8867d10d1b88ca07d192cd7f7eff26b58d6ea100714c"
+        }
+      ]
+    },
+    {
+      "module": "M16",
+      "passed": 8,
+      "total": 8,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M17",
+      "passed": 6,
+      "total": 6,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M18",
+      "passed": 7,
+      "total": 7,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M19",
+      "passed": 8,
+      "total": 8,
+      "kernel": "curriculum-m19",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        },
+        {
+          "path": "environments/m19/service.lock.txt",
+          "sha256": "4bb21cc01ae9fb1c0efec85061a1b8fe189ba619f7f47315df7066c1e12cb64a"
+        }
+      ]
+    },
+    {
+      "module": "M20",
+      "passed": 6,
+      "total": 6,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    },
+    {
+      "module": "M21",
+      "passed": 6,
+      "total": 6,
+      "kernel": "course-check",
+      "runner_python": "3.12.13",
+      "locks": [
+        {
+          "path": "environments/foundation.lock.txt",
+          "sha256": "c5c5ce2043820a301db4a5eb1763d35e2e92af333d0f2d5af886f11a8b49d024"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "module": "M01",
+      "path": "modules/M01-python-engineering/M01.01-introduction/notebooks/first-assistant.ipynb",
+      "sha256": "44ca0e19c90346c81e259b00472f730ddb614b8d0c74a1bc7fc23e1013f542f8",
+      "excluded_external_cells": [
+        "first-assistant-12"
+      ],
+      "status": "passed",
+      "workspace_sha256": "a6316aa29bbbc7bbfeae0869ebce5ec5e2f422c2724c87ee84863afafba13585"
+    },
+    {
+      "module": "M01",
+      "path": "modules/M01-python-engineering/M01.01-introduction/notebooks/lab.ipynb",
+      "sha256": "baf7ee85f5279b04f7f83acfed12322a7f63d9c5665c865feed03b85b8497725",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "da220eb911cacdf4d281d61f4cdc2984bd86c1ac806ae9a84e2ff29e21eeb425"
+    },
+    {
+      "module": "M01",
+      "path": "modules/M01-python-engineering/M01.02-python-fundamentals/notebooks/lab.ipynb",
+      "sha256": "5a5ca6500db47f39e96e8213cafe253f6597c6b1e4c2d839470b581b2e7f4437",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "9f81f8add67691c545bbfd0a276896d89657efede64c65dab604540f9d62de2e"
+    },
+    {
+      "module": "M01",
+      "path": "modules/M01-python-engineering/M01.03-advanced-python-design/notebooks/lab.ipynb",
+      "sha256": "4389ad6ff2a90ec9dc444e0485fe1f17343c175222110086106be440432d6966",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "8187e1cb04010253724c68710f36eaf0fa63b92824a20bf1d9d1c693867ed48c"
+    },
+    {
+      "module": "M01",
+      "path": "modules/M01-python-engineering/M01.04-typing-validation/notebooks/lab.ipynb",
+      "sha256": "9612aea52a61b78004335229ef15a51cde5d502029fd29203e9bb27a64662f55",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "fce39d0ace1d383ad6f1df3a537560d703e800a0df45531baa5f4f50e8187cf5"
+    },
+    {
+      "module": "M01",
+      "path": "modules/M01-python-engineering/M01.05-async-api-engineering/notebooks/lab.ipynb",
+      "sha256": "3a3f38285975f86e0f0c09bf1a853add0963fadee921e8149e8b49538c5a8157",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "80b528aa3d0b2adbe19783f9f9907a37dcb4cbfd15a153d3ce875912c564f974"
+    },
+    {
+      "module": "M01",
+      "path": "modules/M01-python-engineering/M01.06-development-workflow/notebooks/lab.ipynb",
+      "sha256": "ab4d492df4325785b989ab1495a64dd5cf5364ad47e9b6db2a04b56fa5bcb0c1",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "c853228e6f92a497370aea94e4f90d3c0e8e31545997679525a046a0d12131c8"
+    },
+    {
+      "module": "M02",
+      "path": "modules/M02-llm-foundations/M02.01-ai-foundations/notebooks/lab.ipynb",
+      "sha256": "fde0b41944cc376f7f0efbe1cbedbcac9058ef802d8ef6f3f0d3008f55f3a826",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "b37d0cfb980acb27d7cb16b96afdf8d3995f9fee2c924f7b7a7e0c2f02e072f1"
+    },
+    {
+      "module": "M02",
+      "path": "modules/M02-llm-foundations/M02.02-math-foundations/notebooks/lab.ipynb",
+      "sha256": "29f103b4d2ef2d3caad0b54814900ca67dc4d3a4bd507257d7fb19674dc1fd2e",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "fbfa9000c2dabb0fb73ea4bc71a012557b8ba5397b47be5da26c8a5b611ddebf"
+    },
+    {
+      "module": "M02",
+      "path": "modules/M02-llm-foundations/M02.03-tokenization/notebooks/lab.ipynb",
+      "sha256": "cabdcd5e9efc4ab81633b52d57a1e31679750597cf4b890dd0733e6230fbc65b",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "fa9c1e4edd40d2c896bb6e943431bb17381d80fe5aeb891dd7892188adac528c"
+    },
+    {
+      "module": "M02",
+      "path": "modules/M02-llm-foundations/M02.04-language-modeling/notebooks/lab.ipynb",
+      "sha256": "adcd078eed30e52f6d934d4c2b53e5caf09f18c32ed7bae70071b8c8a471bded",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "2eacfe18d92ea846c4697d602dbc868583087437a5e6580f389a4c4956cd11ab"
+    },
+    {
+      "module": "M02",
+      "path": "modules/M02-llm-foundations/M02.05-transformer-attention/notebooks/lab.ipynb",
+      "sha256": "f8eb05bcee6b42a385e5da76261a1ac7baccd96bf7cc180a2d32f5be61639aad",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "7267751d12407e5cac1c664cf34467b36c2264354b562349e62218e8486cacf6"
+    },
+    {
+      "module": "M02",
+      "path": "modules/M02-llm-foundations/M02.06-training-alignment/notebooks/lab.ipynb",
+      "sha256": "d03d3cfb90ee039a3c546a146c873d1e4eade7c6d140c84ab902b5144917a1e5",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "1b3d92533a7eaafe6550598d08e1ad553893dc21f22fd963b1b7d7c2bc965862"
+    },
+    {
+      "module": "M02",
+      "path": "modules/M02-llm-foundations/M02.07-inference-sampling/notebooks/lab.ipynb",
+      "sha256": "5c5442a01169b89cb108a81c5cb1f7bcba4621c7d4a25802fc44cdfe438e49cc",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "36decdcefdd15253945891aa0edef9f616cab523bcf7818f8e457bc1a09bb0fc"
+    },
+    {
+      "module": "M02",
+      "path": "modules/M02-llm-foundations/M02.08-reasoning-multimodal/notebooks/lab.ipynb",
+      "sha256": "75d2813d5b21c41fa79a1f03922df3a09ae6900307ecd020ea812aba00ef19d5",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "6a7f7f88af2b1f6dd72e98f311e98b1ed6a7a8cfc298bd914da35d894e935fc3"
+    },
+    {
+      "module": "M03",
+      "path": "modules/M03-prompt-engineering/M03.01-direct-api/notebooks/lab.ipynb",
+      "sha256": "17612b241df39717a196b5217785fa9d1c533c58d457f3f3d767216cce828e5a",
+      "excluded_external_cells": [
+        "setup",
+        "example-1",
+        "chat-inspect",
+        "example-2",
+        "responses-inspect",
+        "cleanup"
+      ],
+      "status": "passed",
+      "workspace_sha256": "9f9ec90015aed91803e56b65949582edfdd2fc9b3d52596d992b80687cae27e9"
+    },
+    {
+      "module": "M03",
+      "path": "modules/M03-prompt-engineering/M03.02-messages-trust/notebooks/lab.ipynb",
+      "sha256": "ba97a16deb3458a333a87a7293efad714df9d74aa0ac8e590aabe6a8701e1781",
+      "excluded_external_cells": [
+        "setup",
+        "example-1",
+        "cleanup"
+      ],
+      "status": "passed",
+      "workspace_sha256": "bd8642104d752b871d0c6cbc0d8b7d3e68b7df196c4cf20a8f10450867054c72"
+    },
+    {
+      "module": "M03",
+      "path": "modules/M03-prompt-engineering/M03.03-few-shot/notebooks/lab.ipynb",
+      "sha256": "a9611ce6516e7bda5384da6a7c0c785b11492938f8aa4d9f3699ae1655718aec",
+      "excluded_external_cells": [
+        "setup",
+        "example-2",
+        "cleanup"
+      ],
+      "status": "passed",
+      "workspace_sha256": "e34988371c0f0c6dd5e405f497e7bcbb89b4a1af9bb477dfce5ff8eabf9363d1"
+    },
+    {
+      "module": "M03",
+      "path": "modules/M03-prompt-engineering/M03.04-decomposition/notebooks/lab.ipynb",
+      "sha256": "db35c36a51c85d4d28065b2e337b2e52d435213f2a92e7f255f90d5601ed156f",
+      "excluded_external_cells": [
+        "setup",
+        "example-1",
+        "example-2",
+        "cleanup"
+      ],
+      "status": "passed",
+      "workspace_sha256": "cbb68f6df80a2342bfb0870f2408eaf935aea90a0d586c3601ac4502e9b767f3"
+    },
+    {
+      "module": "M03",
+      "path": "modules/M03-prompt-engineering/M03.05-structured-output/notebooks/lab.ipynb",
+      "sha256": "cfa0d760622cdcd5ccdc8c89641f31f05919418bc49c78acc50d36d2803471cd",
+      "excluded_external_cells": [
+        "setup",
+        "example-2",
+        "cleanup"
+      ],
+      "status": "passed",
+      "workspace_sha256": "3d4b5b240a639bab85aea57640979d71f3d7107a9fe5bce79b9a6951fb54772c"
+    },
+    {
+      "module": "M03",
+      "path": "modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb",
+      "sha256": "9e08fef5fee9a6ee6fa0ad2e9ef44fc9cb5f5e6ec39c7dac6215bf899495c46a",
+      "excluded_external_cells": [
+        "setup",
+        "example-2",
+        "example-3",
+        "cleanup"
+      ],
+      "status": "passed",
+      "workspace_sha256": "f5889c5b380526dccae6d1f95090525d93f72882ba1eb2731d6928b601fd3523"
+    },
+    {
+      "module": "M03",
+      "path": "modules/M03-prompt-engineering/M03.07-model-selection/notebooks/lab.ipynb",
+      "sha256": "ef3349f534cacf468e764093fc503d891dfcb6d2b748adb2a61bddd456fda920",
+      "excluded_external_cells": [
+        "setup",
+        "example-1",
+        "cleanup"
+      ],
+      "status": "passed",
+      "workspace_sha256": "d85c30cc55cacdf1474dc8829a4fd3a15e036355c127114de695c28b5a22929e"
+    },
+    {
+      "module": "M04",
+      "path": "modules/M04-langchain-core/M04.01-ecosystem-agent/notebooks/lab.ipynb",
+      "sha256": "8f0d6fef4213aaf34f16807ce5f6ddad52e74589713b4188bcc65343b3e60065",
+      "excluded_external_cells": [
+        "setup",
+        "example-2",
+        "example-3"
+      ],
+      "status": "passed",
+      "workspace_sha256": "2f93ffa543b8847e1cc5bf8b6ac2d63b7c72429d2bab4aafeb6b3e183472b0e2"
+    },
+    {
+      "module": "M04",
+      "path": "modules/M04-langchain-core/M04.02-chat-models/notebooks/lab.ipynb",
+      "sha256": "f61a8c8a0e236715334018d4d6f4fa5cc2da15f8478fd48484dece43c6a83125",
+      "excluded_external_cells": [
+        "create-model",
+        "first-request",
+        "inspect",
+        "factory",
+        "experiment"
+      ],
+      "status": "passed",
+      "workspace_sha256": "91884bb359fc6816600ac11cbb4c5a221621bea91ac43791387483c19ab4c209"
+    },
+    {
+      "module": "M04",
+      "path": "modules/M04-langchain-core/M04.03-messages-content/notebooks/lab.ipynb",
+      "sha256": "b47f52d9783764fbda3980e07b45af7be197877501a9be56f5970786ade84f21",
+      "excluded_external_cells": [
+        "setup",
+        "example-1",
+        "example-2"
+      ],
+      "status": "passed",
+      "workspace_sha256": "d364b51e6e72da6480dc7e2acb9e8089d6afe06726bc72bb7a837ac270955a47"
+    },
+    {
+      "module": "M04",
+      "path": "modules/M04-langchain-core/M04.04-prompts-parsers/notebooks/lab.ipynb",
+      "sha256": "25746ffbf1f9e468821d8ac8b8e857dd28162f3acbde11a74c60c67baad367bd",
+      "excluded_external_cells": [
+        "setup",
+        "example-1",
+        "example-3"
+      ],
+      "status": "passed",
+      "workspace_sha256": "2ab7d9daf1ddc0520e8732feee78c0242282c2b8c4248600bf53471aeecc5502"
+    },
+    {
+      "module": "M04",
+      "path": "modules/M04-langchain-core/M04.05-runnable-interface/notebooks/lab.ipynb",
+      "sha256": "69fc0af7d9f00ccc1f043ab4c450e1876195a6f4599da2f1016be7ec8ad36aad",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "7a978ea257b1b925d9436ac891a301e038f8605eaf6faa9dfc47df6943557ee6"
+    },
+    {
+      "module": "M04",
+      "path": "modules/M04-langchain-core/M04.06-lcel-composition/notebooks/lab.ipynb",
+      "sha256": "0344685206b7e318e6814acf4d99f9efeed0d94445a0214af7f16854b8815802",
+      "excluded_external_cells": [
+        "real-setup",
+        "real-lab"
+      ],
+      "status": "passed",
+      "workspace_sha256": "40a4894ede0c86c70243bb1996b2702c2d4d62cebaf2d6d9946cbdd3a26d4781"
+    },
+    {
+      "module": "M04",
+      "path": "modules/M04-langchain-core/M04.07-execution-resilience/notebooks/lab.ipynb",
+      "sha256": "8f1c591e9bfc46bb19bf8f0494f497466cd5864185af99a39628102f1cb1d5d4",
+      "excluded_external_cells": [
+        "real-setup",
+        "real-lab"
+      ],
+      "status": "passed",
+      "workspace_sha256": "07454fd4e849ee3b27c7315cf43e3bae0ef7540e49e2153078d1617783dc3d39"
+    },
+    {
+      "module": "M05",
+      "path": "modules/M05-tools-integrations/M05.01-calling-execution/notebooks/lab.ipynb",
+      "sha256": "52cfed929f0a6c00fc8fd2b9621bb3e0062ba986a74c510bb21cec6d423c1410",
+      "excluded_external_cells": [
+        "setup",
+        "example-1",
+        "example-2"
+      ],
+      "status": "passed",
+      "workspace_sha256": "7732e38e888519d39420812e569b65f563d7a63c3eadbf6a49b779781ec0ceda"
+    },
+    {
+      "module": "M05",
+      "path": "modules/M05-tools-integrations/M05.02-typed-tool/notebooks/lab.ipynb",
+      "sha256": "2a194ccb2d6c10a29ca2f4dcbcb72efd4b516ac2de0f5958b4dbb34f85095a5c",
+      "excluded_external_cells": [
+        "real-setup",
+        "real-lab"
+      ],
+      "status": "passed",
+      "workspace_sha256": "ad81e1b229229a43b7ef4083cc830080bac29e6b1f19e40c770819fa256ee26d"
+    },
+    {
+      "module": "M05",
+      "path": "modules/M05-tools-integrations/M05.03-schema-toolmessage/notebooks/lab.ipynb",
+      "sha256": "58e038f9e3b17afbb4450b62e218fdbe0bb4b212b919c024ff17d86f81943d1f",
+      "excluded_external_cells": [
+        "setup",
+        "example-1",
+        "example-2"
+      ],
+      "status": "passed",
+      "workspace_sha256": "d7846c2558376e7ea51928847f01391d0fc3852b79c336070c6bc8527c05bc32"
+    },
+    {
+      "module": "M05",
+      "path": "modules/M05-tools-integrations/M05.04-manual-loop/notebooks/lab.ipynb",
+      "sha256": "a19fbbb4b4dd6429e4390c532ec298b674898b369995e2f37b4e1a931594494d",
+      "excluded_external_cells": [
+        "setup",
+        "example-2"
+      ],
+      "status": "passed",
+      "workspace_sha256": "6de2a1d5be862d2ca3ed237afc9d45884ae5aa2d4c8446a54c1966b447d44b2e"
+    },
+    {
+      "module": "M05",
+      "path": "modules/M05-tools-integrations/M05.05-integrations/notebooks/lab.ipynb",
+      "sha256": "c20e0415293852011a5cb59e5ccb369a10dea0cdc50115c4ca6d42b71453a5b4",
+      "excluded_external_cells": [
+        "web-live"
+      ],
+      "status": "passed",
+      "workspace_sha256": "573adb77068e5bc4367745e518fe30f2d0d02893f1e646c57f96f1c32cdd590f"
+    },
+    {
+      "module": "M05",
+      "path": "modules/M05-tools-integrations/M05.06-dynamic-permissions/notebooks/lab.ipynb",
+      "sha256": "3d75850a4652103e4772d38f3d062bbdec960707d9487abfab2ee835baa796a0",
+      "excluded_external_cells": [
+        "real-setup",
+        "real-lab"
+      ],
+      "status": "passed",
+      "workspace_sha256": "3057e005844e733b3c3937f35769f47deae73a88301d742c25f5cb323e00087f"
+    },
+    {
+      "module": "M06",
+      "path": "modules/M06-indexing/M06.01-ir-knowledge-pipeline/notebooks/lab.ipynb",
+      "sha256": "97aae76cb8354220a3e6674bc13c56ae9049b5cff5a5d5645db0f2957228a85b",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "87486fb15b1ec361eb10b7a1b6562f899e70f49b8ee010a28ab865f949928d3c"
+    },
+    {
+      "module": "M06",
+      "path": "modules/M06-indexing/M06.02-document-parsing/notebooks/lab.ipynb",
+      "sha256": "508b3213bbf7404cb530e23feff737e789774e80236bb4a8bc19e29ed4f44fb4",
+      "excluded_external_cells": [
+        "c6",
+        "c9",
+        "m06-persian-ocr-real"
+      ],
+      "status": "passed",
+      "workspace_sha256": "4d18e597528f3b17aad1fa6c6ab32246d2a2ac29842a969c856de0a1b3e62820"
+    },
+    {
+      "module": "M06",
+      "path": "modules/M06-indexing/M06.03-chunking-metadata/notebooks/lab.ipynb",
+      "sha256": "3a401aceb9c9d3323eea850118b4785f220c9496aa21d2812d86a2b9bd64b83a",
+      "excluded_external_cells": [
+        "c8"
+      ],
+      "status": "passed",
+      "workspace_sha256": "a200faceda44ebfe4a989d3b6771d9c73c7244615a6b796ead62b9539c576ef8"
+    },
+    {
+      "module": "M06",
+      "path": "modules/M06-indexing/M06.04-embedding-models/notebooks/lab.ipynb",
+      "sha256": "b9ee509a3571259931ca1bea44b1dc93421c56ad1b03cffd968f5c788f33bafc",
+      "excluded_external_cells": [
+        "c8",
+        "c10"
+      ],
+      "status": "passed",
+      "workspace_sha256": "e2e60109b177424e12207f1ee8faa0a2ee5244c4a1d13912b33877e047992b1a"
+    },
+    {
+      "module": "M06",
+      "path": "modules/M06-indexing/M06.05-vector-search/notebooks/lab.ipynb",
+      "sha256": "759caf6d73e0ea3a99672e151eb8852d331f95b1329b0bd6dd435cd61f461195",
+      "excluded_external_cells": [
+        "c8",
+        "c9"
+      ],
+      "status": "passed",
+      "workspace_sha256": "e49df5593b561bc92a073500e085f2634a6acdc4ad447239015aca77b2fb6583"
+    },
+    {
+      "module": "M06",
+      "path": "modules/M06-indexing/M06.06-vector-databases/notebooks/lab.ipynb",
+      "sha256": "3ceee7883fa83832a957ac59f5f5cfccd265fc1ed1b90465f3c5043e7a73b996",
+      "excluded_external_cells": [
+        "c6",
+        "c8",
+        "c10",
+        "c12"
+      ],
+      "status": "passed",
+      "workspace_sha256": "0390baa95e65618ba34bb5f6ca256f66d548ccd83c8a947a6866b090e1fad71a"
+    },
+    {
+      "module": "M06",
+      "path": "modules/M06-indexing/M06.07-incremental-indexing/notebooks/lab.ipynb",
+      "sha256": "3ab4b42ec873281a6acd696e13c88bba0f7412549e3b2bfed11a4a1b424a928e",
+      "excluded_external_cells": [
+        "c8",
+        "c10"
+      ],
+      "status": "passed",
+      "workspace_sha256": "869de8ebf2c93caa68d9e06bc7e2a40058f055c3277dfc611ad03a9f8043d8d7"
+    },
+    {
+      "module": "M06",
+      "path": "modules/M06-indexing/M06.08-advanced-indexing/notebooks/lab.ipynb",
+      "sha256": "84c3f7a2f03f4970c1cc7d4e82e012c72ca5ad65168fdabed2095c18fcdec83d",
+      "excluded_external_cells": [
+        "c8",
+        "c10",
+        "c12"
+      ],
+      "status": "passed",
+      "workspace_sha256": "48f675e627bc652ba3133ba421f10617b00785b14368053e20d7b06d8924bb69"
+    },
+    {
+      "module": "M07",
+      "path": "modules/M07-rag-engineering/M07.01-two-step-rag/notebooks/lab.ipynb",
+      "sha256": "9158e67c01c72e2a7e8394cc8275dbc0254d049421b0d212f4efa3b4306b731d",
+      "excluded_external_cells": [
+        "c8",
+        "c9"
+      ],
+      "status": "passed",
+      "workspace_sha256": "2a6d48a2ff237a8e6577c16503cd6904d85c7658cae022d6c25443217fa30842"
+    },
+    {
+      "module": "M07",
+      "path": "modules/M07-rag-engineering/M07.02-hybrid-mmr/notebooks/lab.ipynb",
+      "sha256": "8d54cd90e6133aae6bb6567c0fc61a14289bd0c4767cb51a107fa71915db3c94",
+      "excluded_external_cells": [
+        "c8"
+      ],
+      "status": "passed",
+      "workspace_sha256": "425ebb6719215f6ababc234438e47191c26f62d9e298eddc7014b837e0a894ac"
+    },
+    {
+      "module": "M07",
+      "path": "modules/M07-rag-engineering/M07.03-query-transformation/notebooks/lab.ipynb",
+      "sha256": "1aad0b219f06134b0713fc4cd08fcf5ccf1dfe99ab64a0b31b4bb41434a1d164",
+      "excluded_external_cells": [
+        "c8"
+      ],
+      "status": "passed",
+      "workspace_sha256": "65c59db9c054b59d3cd02a4dc485603e326018780091bc53e3d237ec716ea7bf"
+    },
+    {
+      "module": "M07",
+      "path": "modules/M07-rag-engineering/M07.04-hyde-fusion/notebooks/lab.ipynb",
+      "sha256": "8afe7fa27a818da751680b63e232cffa2acba19787630ec8bea32e5972ce3610",
+      "excluded_external_cells": [
+        "c8"
+      ],
+      "status": "passed",
+      "workspace_sha256": "3d6f6dee898a9aa639795f315a9b53e380e19385ef5b8b525f1bed85d8ebee78"
+    },
+    {
+      "module": "M07",
+      "path": "modules/M07-rag-engineering/M07.05-reranking/notebooks/lab.ipynb",
+      "sha256": "bed1309014fdd10b560a4cf855c7cb29969236a9f81c7155bf1e4271fd2f2d66",
+      "excluded_external_cells": [
+        "c8",
+        "c10"
+      ],
+      "status": "passed",
+      "workspace_sha256": "9642398d17108791aabc572a9f3197e00d22d01ead086dabeac73c30450e71d4"
+    },
+    {
+      "module": "M07",
+      "path": "modules/M07-rag-engineering/M07.06-routing-sql/notebooks/lab.ipynb",
+      "sha256": "779354768b6441b629b663f4dad442e018600fbc5bc85a9ec99c2af292d8a4cc",
+      "excluded_external_cells": [
+        "c8",
+        "c10"
+      ],
+      "status": "passed",
+      "workspace_sha256": "4aeeecee82e109434b2a377dd73c73924bec568e0bfa546e6d73eb67456be6a8"
+    },
+    {
+      "module": "M07",
+      "path": "modules/M07-rag-engineering/M07.07-context-citations/notebooks/lab.ipynb",
+      "sha256": "b24ee6f0557f65b4a40fc4f109efee45caa1240aaa9f6c023679794afaf0d06e",
+      "excluded_external_cells": [
+        "c8"
+      ],
+      "status": "passed",
+      "workspace_sha256": "a86d3f557e790a1122c7eff6eae36434f3457da1ba07ee9410ec09414c989edf"
+    },
+    {
+      "module": "M07",
+      "path": "modules/M07-rag-engineering/M07.08-advanced-rag/notebooks/lab.ipynb",
+      "sha256": "db2d47157e8c708cac290b24609409a4a47ddb528e2e85be9c15b2040cb3da21",
+      "excluded_external_cells": [
+        "c8",
+        "c10",
+        "live-corrective-real"
+      ],
+      "status": "passed",
+      "workspace_sha256": "dea88977b3cef4a6547dba5e71244187fd4690fb901fa46f0939f737a88a1c84"
+    },
+    {
+      "module": "M07",
+      "path": "modules/M07-rag-engineering/M07.09-evaluation-freshness/notebooks/lab.ipynb",
+      "sha256": "0ce0ccc82a18177b013be85b068d36e763330fc7a1f405314fe2295064a0e9e1",
+      "excluded_external_cells": [
+        "c8"
+      ],
+      "status": "passed",
+      "workspace_sha256": "9c510679532dc2c5d553690b1351bdfcdc669829465a4e10dcc6e6be0f203dd5"
+    },
+    {
+      "module": "M08",
+      "path": "modules/M08-langgraph/M08.01-state-machines/notebooks/lab.ipynb",
+      "sha256": "b2a0ea9912542ca9b2dc930d83a07c474f2ff1929930114f56c64f747d43d5ee",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "3d56e00837d0e940f97b03c9e563e41ec5d58e4157b3f838123314355866debf"
+    },
+    {
+      "module": "M08",
+      "path": "modules/M08-langgraph/M08.02-stategraph/notebooks/lab.ipynb",
+      "sha256": "756d7434b9b656c6aad6663b0b0ea0b794d5cafa80f140ae28ad92bcbd16da5b",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "ca2359ad8def2106af844fea4aa503dbb3e4f42aad1471845321b17a377291d0"
+    },
+    {
+      "module": "M08",
+      "path": "modules/M08-langgraph/M08.03-reducers/notebooks/lab.ipynb",
+      "sha256": "b8107fad47f0440bd79ab774e3d78cd426bdf31802a80fd11a7049dfb07071ec",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "3f1b78c161932e0eb48c9972c0451393477175a494676098f53c47774ee98de9"
+    },
+    {
+      "module": "M08",
+      "path": "modules/M08-langgraph/M08.04-routing-parallel/notebooks/lab.ipynb",
+      "sha256": "ce2492fa568533333d130bd2e9de607bfdd172e16e8512f08d3d01b36960c3e7",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "3a32eb3d28e38c51bdbbaf85ee2625ea5659ba07478236039474a8e52c1f377d"
+    },
+    {
+      "module": "M08",
+      "path": "modules/M08-langgraph/M08.05-functional/notebooks/lab.ipynb",
+      "sha256": "bda153639b36f537e3a157be0c21865ecebf04e6ecd95ebfce46a5523e4c1a76",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "d0bd0b49a6b064d2e77d21523a7de79caf63b3b3851587bc59b4578ad56af0be"
+    },
+    {
+      "module": "M08",
+      "path": "modules/M08-langgraph/M08.06-persistence/notebooks/lab.ipynb",
+      "sha256": "cfaaf8b058d0b3004073d727a16ab9431e0b3e415323b3abbee8190b572c2740",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "ed0af55b30634855c5d7183e566d606e390ed6107b738339ab50e8d0f8252ada"
+    },
+    {
+      "module": "M08",
+      "path": "modules/M08-langgraph/M08.07-resume/notebooks/lab.ipynb",
+      "sha256": "c77f1225f8b1cf04ccf36dbe214d14ad0552962c96c621074684e26b4cc695fe",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "9c6148b8838010d21833b2fc9c4e2ab078fb035caa2018501b0897b295ea084d"
+    },
+    {
+      "module": "M08",
+      "path": "modules/M08-langgraph/M08.08-subgraphs/notebooks/lab.ipynb",
+      "sha256": "7b9d7ffd3446aeb2a5a322bdd524cfe5b692709c69d0ae86148b95433d0e873e",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "6cab46cf51bae3dd2b878fa8d2c844ef0c12a0d053e8afd0311df88767227de4"
+    },
+    {
+      "module": "M09",
+      "path": "modules/M09-memory-context/M09.01-state-context/notebooks/lab.ipynb",
+      "sha256": "b0f7659769249ae45b5a9a18cdda59af66e571157890b0b8c18d39b322a1ccf7",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "aa5d9b2440ee332af02123bb3bc6fed0da52db288e5fa156a00bd308340aa5fa"
+    },
+    {
+      "module": "M09",
+      "path": "modules/M09-memory-context/M09.02-short-term/notebooks/lab.ipynb",
+      "sha256": "0fcb9c137ed0bb69594f65e3cfe018abde94f274e6f3bb328780cb06b5fd9257",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "d3e48774754227e6b628162e244418e7eec9ac112cc5b392e9a9b561ec34b69b"
+    },
+    {
+      "module": "M09",
+      "path": "modules/M09-memory-context/M09.03-long-term/notebooks/lab.ipynb",
+      "sha256": "f9ba902820e940b6151489b5d8312dc5a5fa7612e0af460bea1af4e2edfd46d4",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "58ef87c95ce63847c8a207dacc3f9b676e5b661113568aae14aeef9c5687421d"
+    },
+    {
+      "module": "M09",
+      "path": "modules/M09-memory-context/M09.04-compression/notebooks/lab.ipynb",
+      "sha256": "88ed317e002305bb5efbc44b6f646f07518b634fe001920e65597fbe74cc4c9b",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "9f1b7f40d78c967fceb64bca98d77293f829769dee6cc7e3eacdb20bc7e944e4"
+    },
+    {
+      "module": "M09",
+      "path": "modules/M09-memory-context/M09.05-consolidation/notebooks/lab.ipynb",
+      "sha256": "0fa391e9b3d7709b81b0e7414d879e1e49bf9174dc96b080b77f37a3f6d246b4",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "22787672b2abee46d16f8d087f49a034e337ecf9f5d67a4987e866200cc42ae3"
+    },
+    {
+      "module": "M09",
+      "path": "modules/M09-memory-context/M09.06-selection/notebooks/lab.ipynb",
+      "sha256": "a3e7d1fb6f0cf2b28b510aa8ae33134f2bffb03876a93c3cf0810a3e752abb3f",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "03f2e7a6be3169b47b8fd12c04c12dc889220ac7633335839aa065295b5400f9"
+    },
+    {
+      "module": "M09",
+      "path": "modules/M09-memory-context/M09.07-privacy-eval/notebooks/lab.ipynb",
+      "sha256": "250db4ba9defb69a79f0e9acf6ea5d24220fc56241938a336da017b97d265dd7",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "7c211c52292f1a594b8963a5b7b271085a18784d5ffa51de68b707876e781aa8"
+    },
+    {
+      "module": "M10",
+      "path": "modules/M10-agent-patterns/M10.01-autonomy/notebooks/lab.ipynb",
+      "sha256": "6187d760b4a68f505e92b3f96596cf761b5826ed4f10f037bcf69acc0b1af63a",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "e94d0749902fa5db9f345ec48144d37ace00ce8a19a9f132353ceb6cd8a9db04"
+    },
+    {
+      "module": "M10",
+      "path": "modules/M10-agent-patterns/M10.02-call-chain-router/notebooks/lab.ipynb",
+      "sha256": "801755a3dfe2114021463d8ca4b498e2eaceeb07e6682703ef009fd07bada716",
+      "excluded_external_cells": [
+        "live-provider"
+      ],
+      "status": "passed",
+      "workspace_sha256": "ba279d0bc7135af58c72198a5ec23846777d66cfc2969d12bac9a0fe030a3421"
+    },
+    {
+      "module": "M10",
+      "path": "modules/M10-agent-patterns/M10.03-workers/notebooks/lab.ipynb",
+      "sha256": "db23e1152345fcc91ec91ef5d984fd1ac34c9da10e1114c024a001a50825c654",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "9b8b43724e73617806a3babd2afe5e68117e8430419edd8b6bdaddd3e4b4e0d3"
+    },
+    {
+      "module": "M10",
+      "path": "modules/M10-agent-patterns/M10.04-plan-do/notebooks/lab.ipynb",
+      "sha256": "39fcb4d4acd3231738f3b3977025857fedd397aa25962c65ad238b6ea5d2757b",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "56ed5d3810f42070735af3d9e328d827dff454944d85352a5caf3f3bb4c50822"
+    },
+    {
+      "module": "M10",
+      "path": "modules/M10-agent-patterns/M10.05-react-tool-first/notebooks/lab.ipynb",
+      "sha256": "c487b3ac718391e1a2f97bdfd0413be199e8e0da434b6ff947cceda21bc40edd",
+      "excluded_external_cells": [
+        "live-provider"
+      ],
+      "status": "passed",
+      "workspace_sha256": "5c00f824ca8987bc382015b3136e22a0f793488e7f9104da9395e85dd48c3f25"
+    },
+    {
+      "module": "M10",
+      "path": "modules/M10-agent-patterns/M10.06-replanning/notebooks/lab.ipynb",
+      "sha256": "611cd325520417d606fff36ccd14c80ca809eae0445300dc53c89878f601e2b7",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "7e05baf632b815580f53f34be8f9b4d5173dae96b8f1c2c96b4ab096e07aca1d"
+    },
+    {
+      "module": "M10",
+      "path": "modules/M10-agent-patterns/M10.07-reflection/notebooks/lab.ipynb",
+      "sha256": "115f6043ec7b6c058575740ace604d01f79440be4d93170a279d712de10ab392",
+      "excluded_external_cells": [
+        "live-provider"
+      ],
+      "status": "passed",
+      "workspace_sha256": "54729ec9953235bc65fffa42fa65150019d9e373a8295e6a613d3591c512765a"
+    },
+    {
+      "module": "M10",
+      "path": "modules/M10-agent-patterns/M10.08-bounded-search/notebooks/lab.ipynb",
+      "sha256": "1a9144550b4f21a9cd0ecd610fc53599b3dd22d46617e7fda348aea3936576f9",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "eeeba8d1c8a3624d74e8e4ff78e7be159e4ade27fcf44622363dcd1e0e10dc94"
+    },
+    {
+      "module": "M11",
+      "path": "modules/M11-agent-middleware/M11.01-harness/notebooks/lab.ipynb",
+      "sha256": "6a2ac2b22f6a11ae814d96c6468445adac0f96e6de134a7ad879106041088251",
+      "excluded_external_cells": [
+        "7634aff88ee7"
+      ],
+      "status": "passed",
+      "workspace_sha256": "eacdd308e376cbac091087d76a2fdbed4fec883a329f4bc64ab5d2f33e4e7e40"
+    },
+    {
+      "module": "M11",
+      "path": "modules/M11-agent-middleware/M11.02-state-context-runtime/notebooks/lab.ipynb",
+      "sha256": "524bb8a71341779e7fa69a28c0bbad830eebe7b180fc4716b914a355bcc53994",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "07a1e75b4bdc5b2ac2c8fdbd7180f20329cb787c764d624b7c579cd500af66b1"
+    },
+    {
+      "module": "M11",
+      "path": "modules/M11-agent-middleware/M11.03-lifecycle-hooks/notebooks/lab.ipynb",
+      "sha256": "4dd5025aceb9dd8dd949dd82646371c95e558a73e24ace6e6e687af0810ef9b0",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "6875b1a9bcf7056dbb34b7ba6dde1869d82a30d6e7ba79d58e3bc2d4abc8df29"
+    },
+    {
+      "module": "M11",
+      "path": "modules/M11-agent-middleware/M11.04-model-tool-wrappers/notebooks/lab.ipynb",
+      "sha256": "f13f59129b16f67356fc4d312b3bfa685f2fa0bcb14c268cc97e5f79503b91f9",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "46c94119fce15f6c8d8c4283874fb4d729e6741d1a57a13b01c0f42f0c52dedb"
+    },
+    {
+      "module": "M11",
+      "path": "modules/M11-agent-middleware/M11.05-dynamic-policy/notebooks/lab.ipynb",
+      "sha256": "86a0f844f531a29a57de5fa90fc59e387f6e530531a50439c3f6fefee1324b6e",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "735fde7b71a09c00fa6ba39b25032652ef908fb543ad5249c0403b72f87e88b5"
+    },
+    {
+      "module": "M11",
+      "path": "modules/M11-agent-middleware/M11.06-structured-output/notebooks/lab.ipynb",
+      "sha256": "c440fe61c95d6391355e4cc14f6e30545658e350c8a066d9c76e9e15ba5e3fa3",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "e901ada4429c991d82cce32fed959986cc61a382ed5939f4ebcb3f7eeaffa274"
+    },
+    {
+      "module": "M11",
+      "path": "modules/M11-agent-middleware/M11.07-retries-fallbacks-limits/notebooks/lab.ipynb",
+      "sha256": "0a8d6ce44fda3fa07c95ccbff10e4f9d15eb2489ed13db65b83e5de1336c0efb",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "c18b7589b16fb1b2aefefe92bf11bcac2296772c0337222502c2ddd6584b8384"
+    },
+    {
+      "module": "M11",
+      "path": "modules/M11-agent-middleware/M11.08-hitl-stream-steer/notebooks/lab.ipynb",
+      "sha256": "89c7d981e19df2ca4371379b132f65109a3423905533de6efb1a9da3db879ddd",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "702fb504c162f01435899a1a7f318a605793418671a3b25337f4289378f9a717"
+    },
+    {
+      "module": "M12",
+      "path": "modules/M12-multi-agent/M12.01-why-multi-agent/notebooks/lab.ipynb",
+      "sha256": "c3bdc1f5e74bd6a2d45023571a899093de829e7f1f1e45584669fa4bf4a97d30",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "a54cd83db7217a3aaec792639347e2cc7d48beae5cea8c4b5ba04498f92d051f"
+    },
+    {
+      "module": "M12",
+      "path": "modules/M12-multi-agent/M12.02-supervisor-hierarchy/notebooks/lab.ipynb",
+      "sha256": "fbb5ff92a31f7f1efc17b718dfc4e5b3266cf3a3faae6a108078cc7d105faffa",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "b3cafd7825d3ca2d47bad187e11d6c612a94834e88af0ab334a3231112f043dd"
+    },
+    {
+      "module": "M12",
+      "path": "modules/M12-multi-agent/M12.03-context-isolation/notebooks/lab.ipynb",
+      "sha256": "8470a8c38618f99d934675272c483a188ca1a4963c55bafb13388cfaabceee35",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "d2fa86fc7960436d3577865408b3cecaa86f147ae3d749ddec9e2d1687576960"
+    },
+    {
+      "module": "M12",
+      "path": "modules/M12-multi-agent/M12.04-handoff-router-skills/notebooks/lab.ipynb",
+      "sha256": "0a153796e77db1ab6f20c634ad08d2f81fcea28f3a50046e9516660e6f0a5385",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "12f1c1ea1fee1327eeb86744cf5cf0e99c1ebabdc6f8a80f9db86de236ddfc61"
+    },
+    {
+      "module": "M12",
+      "path": "modules/M12-multi-agent/M12.05-async-coordination/notebooks/lab.ipynb",
+      "sha256": "154d53fc6942cb7ea3c03ecfca9a894182a9113414773f851556e05dcd4f5cf3",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "846f113a30873a00ef805f00b5c442ded9d8b3622f3dfa6b6a6dc51b67c58b73"
+    },
+    {
+      "module": "M12",
+      "path": "modules/M12-multi-agent/M12.06-shared-state-failures/notebooks/lab.ipynb",
+      "sha256": "2b76b07498542c878b73b1fd02df1aea10c87184cc09299d617950e825163afd",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "393c72a861892d5cb9ce6d7529df9f59ab68b736367726b1df0860e209684094"
+    },
+    {
+      "module": "M12",
+      "path": "modules/M12-multi-agent/M12.07-multi-agent-evaluation/notebooks/lab.ipynb",
+      "sha256": "10faf44e33c2ecfeed86db7d1735091b8ca0b7bd7dc1bd1ef59b78e3cfb6bd4b",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "ed16cb99134500a3aaa9bdeaf48bee83b5672d909a836d1f4c45080279d89266"
+    },
+    {
+      "module": "M13",
+      "path": "modules/M13-deep-agents/M13.01-harness/notebooks/lab.ipynb",
+      "sha256": "56cbb01acba466d03368dac9907f96eb40d6a7ba9ce794b2ef5bc0e64d8e94f9",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "a3f5f2bef27ffbce85f9ccd5e244ec004ef91547287942e8d040ad68e488b97b"
+    },
+    {
+      "module": "M13",
+      "path": "modules/M13-deep-agents/M13.02-planning-checkpoint/notebooks/lab.ipynb",
+      "sha256": "b9313482cfaf2a0079c817a847bd962554112b1dc0c5d7e6810fa183956aab35",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "2a8b7c8de7f0036f7cfb81f0608269e034fb0b47fc2dfd9ee56faf8f0af47299"
+    },
+    {
+      "module": "M13",
+      "path": "modules/M13-deep-agents/M13.03-backends-offloading/notebooks/lab.ipynb",
+      "sha256": "1c8162783a07135b5ece0a12dc2b76d36c33f4e8a3ec3e761bdaedea891ee1b1",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "6005235b9cdd83b6d56982cd1ed68ec857453eb6998a4375059060040414c904"
+    },
+    {
+      "module": "M13",
+      "path": "modules/M13-deep-agents/M13.04-sandbox-interpreter/notebooks/lab.ipynb",
+      "sha256": "5edcc74f8f2e138fc4fef3e7fa67fbdc9787e7a487ad9b2781d593676de0873f",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "17c4fa8aac6d594f30170e8985b51b52a3e35b0cd0d6ef18698a6d1a1090e517"
+    },
+    {
+      "module": "M13",
+      "path": "modules/M13-deep-agents/M13.05-skills-memory-profiles/notebooks/lab.ipynb",
+      "sha256": "faba851284832341416e98948802eea266b86765132b760ae570ed836e85731e",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "0136e1fbab24008583a0eddeee49af00a23c4eed23e332a26f40101c7870a9ac"
+    },
+    {
+      "module": "M13",
+      "path": "modules/M13-deep-agents/M13.06-subagents/notebooks/lab.ipynb",
+      "sha256": "205c51c45f7ee8c2e29a903bc0e8a8899e64f24d6cd227722d67f46f2998538a",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "492e747f8a6272af0d63cc56ccba70cc754eccdbcfa20e0ee607a6381148e722"
+    },
+    {
+      "module": "M13",
+      "path": "modules/M13-deep-agents/M13.07-steering-recovery/notebooks/lab.ipynb",
+      "sha256": "ad3f1c7cd0b348f720568d08d1db6b6f44fb7c45ab12bd627e6d0f39848b4ac3",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "972cf8c3625476fde0bdd9c3d1cc0166872a4a28d2c9cb5f7966f8280d87fa08"
+    },
+    {
+      "module": "M13",
+      "path": "modules/M13-deep-agents/M13.08-deep-research-deployment/notebooks/lab.ipynb",
+      "sha256": "0b14eb655c0649cea6a0ceada3aa27f2e0e1eca48176a009770cf567e3011132",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "fdf05f3b3ea4713790166cf52ff367feaf2e9f9089795aeeb18fd1e83ba0b261"
+    },
+    {
+      "module": "M14",
+      "path": "modules/M14-agent-protocols/M14.01-mcp-primitives/notebooks/lab.ipynb",
+      "sha256": "c876139470478fcf71d2503b95e44fa1bbb1f5135d36adc8390e0a129a7bb076",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "c8277c2260e4f06c6f90cf2234ec936ffff9e8d2d336e2765b6329748d0bfc7e"
+    },
+    {
+      "module": "M14",
+      "path": "modules/M14-agent-protocols/M14.02-mcp-python/notebooks/lab.ipynb",
+      "sha256": "399dcd172717515b938eb929f4e69d52a8fae5c80f92b6bdfa4f43a9d87fbe4e",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "e719a97cd8ce75852cb82eed8e7f323c4d45c11a9892a7a5b8e81112dbae2b9c"
+    },
+    {
+      "module": "M14",
+      "path": "modules/M14-agent-protocols/M14.03-transport-auth/notebooks/lab.ipynb",
+      "sha256": "78eaf3e4c2ee0fb3d902f9b4d3ad065af1c038e61a92dae6982b530e60c64f71",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "65382bf725eae759f74fef9992601e08ec4333fd028911948e58360d3095529a"
+    },
+    {
+      "module": "M14",
+      "path": "modules/M14-agent-protocols/M14.04-a2a-cards-tasks/notebooks/lab.ipynb",
+      "sha256": "cdba4b67fe3f38e07174f50a6cd6b8d4e76a3410c1284b315dabbbc7f56afec5",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "6046b49f197b3ac76a897ccf256a66eaaa4a43ef09429a37fb5c4f3cec7d86d4"
+    },
+    {
+      "module": "M14",
+      "path": "modules/M14-agent-protocols/M14.05-ag-ui-acp/notebooks/lab.ipynb",
+      "sha256": "5a5f12e5d51ab4f98c234aa3671d2a6df2849b0b7b507c8425a541af5696e625",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "28b28a8d12db4a16a6e1ea33ce6c92cabecbb80c667bab218fa8626520d3e648"
+    },
+    {
+      "module": "M15",
+      "path": "modules/M15-agentic-product/M15.01-mvp-metrics/notebooks/lab.ipynb",
+      "sha256": "07807c6abf5a5502c842c6f93aaa3ed16f043c57c2eceeac39ec0c3982e51862",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "346809b8a0e924fb32a5c239867494d16c9a20938093f3219155deea0ae44b65"
+    },
+    {
+      "module": "M15",
+      "path": "modules/M15-agentic-product/M15.02-chat-copilot/notebooks/lab.ipynb",
+      "sha256": "3d532962c9a694610624832e5e69c53bff508975006675e141b891ae899c408a",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "780f40ac49825b87ef12fd9dc3d859d11046b5f033a5181b40dd432695c2ffe5"
+    },
+    {
+      "module": "M15",
+      "path": "modules/M15-agentic-product/M15.03-editing-undo/notebooks/lab.ipynb",
+      "sha256": "93ff274df9f4af29a1936c82e0933f5f3e3a26b8c97c301ada7841908dab204d",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "58cdc65b95af5cc15d5d0c028c99ee2e117ba8dc616d6458c5f69286ef930ec9"
+    },
+    {
+      "module": "M15",
+      "path": "modules/M15-agentic-product/M15.04-ambient-jobs/notebooks/lab.ipynb",
+      "sha256": "ccabebb3d38bbcbefba18c0094e646dd58f322f8cd5482d94ef68a0c56ed7415",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "6848c086cdd112938b91905b263c646f943b0bbc23fac5866ff719f0a863d1f8"
+    },
+    {
+      "module": "M15",
+      "path": "modules/M15-agentic-product/M15.05-streamlit-streaming/notebooks/lab.ipynb",
+      "sha256": "e61b6dcd65bc65ae261798f6c9b48eca7b426ffe8510a00fdd20b8434dffed5a",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "1f9c50b4654297ff05c18ca615d9eeaa662f2fd01677e6173374de783f80d192"
+    },
+    {
+      "module": "M15",
+      "path": "modules/M15-agentic-product/M15.06-trust-feedback/notebooks/lab.ipynb",
+      "sha256": "4910b6d2e5549adb8ca8cc270fddf19a577fe1db4ce495c715360490d6ab0d55",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "e26b50251a9f79b10b626a42a97df83596b1a272f7142a237630b1ea6055bba9"
+    },
+    {
+      "module": "M16",
+      "path": "modules/M16-evaluation/M16.01-test-layers/notebooks/lab.ipynb",
+      "sha256": "1bd580d4f2fa80fffc298b8a478412643b2bcac623f5d622a375fcccb2789cd6",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "1d210ff162d0bdb0a96adae946b39c160b29577594a765f0da3e35eec5c86653"
+    },
+    {
+      "module": "M16",
+      "path": "modules/M16-evaluation/M16.02-dataset-leakage/notebooks/lab.ipynb",
+      "sha256": "a8342fd48df2ec0963f1df738e7b8a4160addf2be81cc4027573dcaaccfc2825",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "049eb74fd3e5a90ebb3b49b240975a5b99ade74b5b7f2c5c748824906674ba61"
+    },
+    {
+      "module": "M16",
+      "path": "modules/M16-evaluation/M16.03-human-evaluators/notebooks/lab.ipynb",
+      "sha256": "dd6826f95e03e3b9a56d473264d056c2ad82c6636a61562c35700398ded444f4",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "ef14d720aca882b145ab2c3d42518b410a332947a2d1f6a39d6a348439f19fdf"
+    },
+    {
+      "module": "M16",
+      "path": "modules/M16-evaluation/M16.04-judge-calibration/notebooks/lab.ipynb",
+      "sha256": "fd4aa634bf15685363379def143305fa47c8ad299f5eb1a7b72f12e1ed8ba797",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "09f700642e4dfbfd030d34e109089719f00740a4f2fe77198b67abc92290916f"
+    },
+    {
+      "module": "M16",
+      "path": "modules/M16-evaluation/M16.05-groundedness/notebooks/lab.ipynb",
+      "sha256": "75b2cf55d8e87f7b40dae60aaa1eeba9cb0e638a72844374e188308de3dbff67",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "b538efccc952613af7e0c7601d8be567dde51d2c70482949366ae64fb6b833db"
+    },
+    {
+      "module": "M16",
+      "path": "modules/M16-evaluation/M16.06-trajectory-evaluation/notebooks/lab.ipynb",
+      "sha256": "c9050ec4dbafeb7141e7ecf011bd2cf1220e3dabf1b4e6cac924e383d010aa52",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "a2bb2340a656b6a41b645fa6c598f944b0512ad157aa0485bef4af28b701e59f"
+    },
+    {
+      "module": "M16",
+      "path": "modules/M16-evaluation/M16.07-langsmith-experiments/notebooks/lab.ipynb",
+      "sha256": "a6b8e7a0c6de503133f4d1573d35ec14c408572be734afdb238590af57f54db1",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "96853c33615a9504cb8cf80b8f349961eb62a9b863472160dadee0a8a35f689a"
+    },
+    {
+      "module": "M16",
+      "path": "modules/M16-evaluation/M16.08-paired-regression/notebooks/lab.ipynb",
+      "sha256": "5d8355275e621741c2ddd7784321c5ab0f80e25ac8cd281108557da2ccb347d4",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "d1392da4a7c67b69d9e746ea5da89aa3e86cd3f22a02bba05fa3b0a2ff6ef3ba"
+    },
+    {
+      "module": "M17",
+      "path": "modules/M17-agentops/M17.01-signals-correlation/notebooks/lab.ipynb",
+      "sha256": "f37cc7a7b8d1888f9448b273974b355747d8c64b0042e0ea948bdb48d8c4af56",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "35950caf2f58b94afecd82aba4c4e56151aca9c939b779abea7c5b9949dd46fa"
+    },
+    {
+      "module": "M17",
+      "path": "modules/M17-agentops/M17.02-langsmith-local/notebooks/lab.ipynb",
+      "sha256": "43bc15a8adcf9041a1927d59bbaad5a717cf736a34bf790b4098bba6646a9770",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "0e0bb5a994faa76dc7445a30c0e9e206862fd95ddf39be0145005a5f655c7fc4"
+    },
+    {
+      "module": "M17",
+      "path": "modules/M17-agentops/M17.03-latency-and-cost/notebooks/lab.ipynb",
+      "sha256": "1bcec28cf387be740604ec0e6259d98ab41f5fc714a6ae6edd630fdbc28791cb",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "93a7d317f09acf3ef1cd91437e8f7abfb9bce7f639fa14aed96b7cecb9700462"
+    },
+    {
+      "module": "M17",
+      "path": "modules/M17-agentops/M17.04-slo-incident/notebooks/lab.ipynb",
+      "sha256": "3c1c0daf9661bcbeb31f0a1d171b442baa344880840ad3300a19cf949a555280",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "853d68a7990440ec52c99addf979b8a949bd2a128565536f55df00317b8dac0f"
+    },
+    {
+      "module": "M17",
+      "path": "modules/M17-agentops/M17.05-feedback-regression/notebooks/lab.ipynb",
+      "sha256": "a96bf7fe80ec7b2f9f228ca6e46cbac3cc34f3698e1ba0cabe84536de4b0e428",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "eb2bfe0b8ba85987b4d2cf033d42a186191030062945ce865afef333a839e408"
+    },
+    {
+      "module": "M17",
+      "path": "modules/M17-agentops/M17.06-prompt-promotion/notebooks/lab.ipynb",
+      "sha256": "e74078321aef32e540eccbb474fa609e2be981b5b6448885ab056e8b8be67549",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "343dcbb679c67fa90b67e03eb908ce03fb3eab0975ec2d5028258f0b5a412194"
+    },
+    {
+      "module": "M18",
+      "path": "modules/M18-security/M18.01-trust-boundaries/notebooks/lab.ipynb",
+      "sha256": "a7ce947f1c6658798929ac32cc0272f1673a2434aac721cce38f530e66ead21c",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "19c7e15502aeca65c3d5b3d862cbe828384898f234c9dd27ff4b0d2433e71316"
+    },
+    {
+      "module": "M18",
+      "path": "modules/M18-security/M18.02-untrusted-data/notebooks/lab.ipynb",
+      "sha256": "f87ce4121005fb31ac75ed6a419033cc34bbf6a95449b509281c67a6913430a6",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "fc41db89e6f36588831891275039813ff6ce6fbf515bf18cee457f69204007a6"
+    },
+    {
+      "module": "M18",
+      "path": "modules/M18-security/M18.03-roles-and-scope/notebooks/lab.ipynb",
+      "sha256": "ae85ff2f8faf3df615933c8bdc9ec25ac6e201d624c12360e81e47e1e3dcd71c",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "7baf8ec03de57fa56ddb615d7c5dbf7903052dfdba9cfd957abde26ab0b45af9"
+    },
+    {
+      "module": "M18",
+      "path": "modules/M18-security/M18.04-tool-approval/notebooks/lab.ipynb",
+      "sha256": "20cc65f58dd89bf26cd1b2c9c81c7e3b7e88823479a1011f83e84257317ff560",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "cf3b98e689b9d56ee069de9342a29300e0d64babf0bf88f6c37d17725393322a"
+    },
+    {
+      "module": "M18",
+      "path": "modules/M18-security/M18.05-privacy-retention/notebooks/lab.ipynb",
+      "sha256": "d53348fbd3e114e9e7a7c3f37bc7fe9e3ba8046ce157a969c9f3a4dbadbbd4b7",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "218b2ebb6cb5f45b71c8a26da15dace2f8f21429c23343c8e65b9791ef15e221"
+    },
+    {
+      "module": "M18",
+      "path": "modules/M18-security/M18.06-gateway-audit/notebooks/lab.ipynb",
+      "sha256": "420aeea132f1ff4f271d25d75db5648e3a66bcbb680b4f8c62447b325f22d1d2",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "1ad399b526ebea2c7c985cc24f9b120b980f8490da3045947d56080ee064112c"
+    },
+    {
+      "module": "M18",
+      "path": "modules/M18-security/M18.07-defensive-integrity/notebooks/lab.ipynb",
+      "sha256": "84597297e0ba7a4e6e559404ef3c21ab029fcf580087a5e84af656d7f525418a",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "9e85a411227b19051500f8933c95e8fe8c1c06f62154b28db32cd1881385ca8a"
+    },
+    {
+      "module": "M19",
+      "path": "modules/M19-deployment/M19.01-fastapi-contract/notebooks/lab.ipynb",
+      "sha256": "ba7cf3e164f7e5311141d9c8842c7056a0b9eb3bcebeeebc85807ecd702ba836",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "45294fa26d5773c5f98905ca643eda134770d0499db515d6932a77c644613abe"
+    },
+    {
+      "module": "M19",
+      "path": "modules/M19-deployment/M19.02-docker-boundaries/notebooks/lab.ipynb",
+      "sha256": "e0ebcfbeb433f5a06bb150269ce651f2acdd4ce689efe8c9192eabbbe2b757d4",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "2fe9f6b6ed9b5dad555321664a834375487ff9d79747f3b07cfeeafc1b9a299c"
+    },
+    {
+      "module": "M19",
+      "path": "modules/M19-deployment/M19.03-state-and-cache/notebooks/lab.ipynb",
+      "sha256": "3df4f21664ea1a01307047545285ce4e875b34c6ccac507045522657d46c8854",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "21c5a70c982ff63b7caf9d962b11bf567bc2c91bc71f355db759216bbf908635"
+    },
+    {
+      "module": "M19",
+      "path": "modules/M19-deployment/M19.04-workers-idempotency/notebooks/lab.ipynb",
+      "sha256": "9ce499e03a94f9778f451c3c5dc9c038de8679c8cbc115597c2cd187b1decf96",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "75fb46170f5f50a51a49556d099afec91ea0967377d5dc9ee4f04bb072bb7257"
+    },
+    {
+      "module": "M19",
+      "path": "modules/M19-deployment/M19.05-agent-server-contract/notebooks/lab.ipynb",
+      "sha256": "7267b994f04f97c79fb3a8016c45491b02ce16dea4463aa6923b17ee3ab6ddb8",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "46d299dbc82b4a1f1deaf4e4b6e033203b3ade8d11621d1a071aefc2150c3418"
+    },
+    {
+      "module": "M19",
+      "path": "modules/M19-deployment/M19.06-deployment-rollbacks/notebooks/lab.ipynb",
+      "sha256": "71c91694d53a6b684949bc004db7626edfe457a46cdcaa1eb963cfb32b16c0e9",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "aa253a942de1d1167db9f62e34b1bcb68ee7b896b3004257779208903f625439"
+    },
+    {
+      "module": "M19",
+      "path": "modules/M19-deployment/M19.07-bounded-load/notebooks/lab.ipynb",
+      "sha256": "ee39ec04da818bad4eb11078e5d79f92721e9ee7a1b4dec658105c83dbcf36d5",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "bbb9411ed45353f09f1aa1e31e37ff0e0f5d168ca13d8023f14457097e379ba4"
+    },
+    {
+      "module": "M19",
+      "path": "modules/M19-deployment/M19.08-restore-evidence/notebooks/lab.ipynb",
+      "sha256": "c018f1a97f7f42000bace2c0321e67507e23cb6a0632abcf127f06f6f0d62963",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "5db3c5c884fd7a0e5c9eea2ff520cfed5200f13a9d15eb0cec37047126eaed59"
+    },
+    {
+      "module": "M20",
+      "path": "modules/M20-frontier-research/M20.01-paper-reproduction/notebooks/lab.ipynb",
+      "sha256": "3ff71c4390a7ecc36e3a4ff7a0f15ab2a848eac99e77748618568f2f18199541",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "f161db2e65aae4122c1486a6e78711d588fe5ddf73edd994793c84ebc3dffa43"
+    },
+    {
+      "module": "M20",
+      "path": "modules/M20-frontier-research/M20.02-graph-multimodal/notebooks/lab.ipynb",
+      "sha256": "993754f60e9843fa4edd4ec46ef16b6a32d205ef3b752f6217486c7b29a3307c",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "aa9354c72ab3083c266d197e4d035b6644de05600e0568812a53235090cf5d80"
+    },
+    {
+      "module": "M20",
+      "path": "modules/M20-frontier-research/M20.03-compute-verification/notebooks/lab.ipynb",
+      "sha256": "7a3320182f7309da0cbd161b3026e72310904a4bafbbb1be6c121ef3e5a271ab",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "d9ff0777c2a9ea110cd5df8460271b5f21ec53cd2b3311aab3ce8fab37e8f5bf"
+    },
+    {
+      "module": "M20",
+      "path": "modules/M20-frontier-research/M20.04-memory-adaptation/notebooks/lab.ipynb",
+      "sha256": "495f14202091e7f3fbd6b227b2f28ca64ac5a183ea1158555bc11a1e6dc8817c",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "9bdb614977b08551564d83f4c5fb4fd84febf2c4fa8ebed75c2c8b4f51278251"
+    },
+    {
+      "module": "M20",
+      "path": "modules/M20-frontier-research/M20.05-bounded-horizon/notebooks/lab.ipynb",
+      "sha256": "ca1a8574b857de9559c1cfb00e9a928415d90cd8c611976491543a6764ad8b55",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "b67e05c798dcadcfdfe07e9d2ddd8162dce41e1071178f48e7ae30637b76dfac"
+    },
+    {
+      "module": "M20",
+      "path": "modules/M20-frontier-research/M20.06-research-evidence/notebooks/lab.ipynb",
+      "sha256": "f79ee0fd08c6d81e05eb25070e43bd8aad1aee4a530932cab72dfda4b98b7350",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "81c857a7a2c8977546c61e3f1cc01ca515055d51cae2f1bb103b7784cf007535"
+    },
+    {
+      "module": "M21",
+      "path": "modules/M21-capstone/M21.01-architecture-acceptance/notebooks/lab.ipynb",
+      "sha256": "4400aa6abf8108069312f84662c83c5e6e158c92e0df4574b8575cf3cbc2c6bb",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "4e1d50ccf8342136809aa1da1db4aa1b8594bfc496e3d1bd7ad185ab900a8d6e"
+    },
+    {
+      "module": "M21",
+      "path": "modules/M21-capstone/M21.02-knowledge-service/notebooks/lab.ipynb",
+      "sha256": "1162b6fd38dc8e59fe37e8907719c63aa855ac94b1136ef314b623296abf6206",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "f91179089452294d10324c58a3beb9f94d268fff90c6de440dac4545cd7b0d4f"
+    },
+    {
+      "module": "M21",
+      "path": "modules/M21-capstone/M21.03-runtime-and-memory/notebooks/lab.ipynb",
+      "sha256": "6ad183e4599859545ddff604f18c1d7b461bfb83396fb7998471049e56e16199",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "09ca8aef0a352bb83d5f02adc24b98fbc47ec0c66d89c5e50233d5b5e9cdf19c"
+    },
+    {
+      "module": "M21",
+      "path": "modules/M21-capstone/M21.04-bounded-workers/notebooks/lab.ipynb",
+      "sha256": "e2406daf82438355640173304a047c4694d3f14fadb189a69b45e66294b99d8c",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "1e070079c54c724cf9e38055b17c9e2b94e38bfb6fa736a67b86b46cd9e7ddc6"
+    },
+    {
+      "module": "M21",
+      "path": "modules/M21-capstone/M21.05-eval-observability/notebooks/lab.ipynb",
+      "sha256": "954a71aebf1315e14da1dbb9ce73b5d4c4a270767885a6330fb36fb05205bf1c",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "02fe607a2b985f69fb5b461d2187de53f1fdcf80e3769d9ab35e40da93d12b1f"
+    },
+    {
+      "module": "M21",
+      "path": "modules/M21-capstone/M21.06-release-rehearsal/notebooks/lab.ipynb",
+      "sha256": "aa0262baad9af9d26d39221e33b40baa4eb3b75a8294de6faaa8810e062b1294",
+      "excluded_external_cells": [],
+      "status": "passed",
+      "workspace_sha256": "5dd51f560aa67dc21fb11e8034358c73327d4d907d7c0dfc87958fecef35c47a"
+    }
+  ]
+}

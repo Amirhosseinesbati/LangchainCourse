@@ -1,4 +1,5 @@
 """M09 independent labs and durable, scoped preference behavior."""
+from contextlib import closing
 import json
 from pathlib import Path
 import sqlite3
@@ -42,7 +43,7 @@ class MemoryContextTests(unittest.TestCase):
         self.record(self.b,"tone","formal")
         self.assertEqual(PreferenceStore(self.path).get(self.a,"tone").value,"friendly")
         self.store.forget(self.a,"tone",expected=2)
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db:
             rows=db.execute("SELECT tenant,value FROM history").fetchall()
         self.assertEqual(rows,[("trial","formal")])
         self.assertIsNone(self.store.get(self.a,"tone"))
@@ -67,6 +68,6 @@ class MemoryContextTests(unittest.TestCase):
                 nb=json.loads((lessons[0]/"notebooks/lab.ipynb").read_text(encoding="utf-8"))
                 source="\n\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"]=="code")
                 with TemporaryDirectory() as work:
-                    proc=subprocess.run([sys.executable,"-I","-c",source+"\nassert offline_checks_passed\n"],
-                                        cwd=work,capture_output=True,text=True,timeout=30)
+                    proc=subprocess.run([sys.executable,"-I","-X","utf8","-c",source+"\nassert offline_checks_passed\n"],
+                                        cwd=work,capture_output=True,encoding="utf-8",timeout=30)
                 self.assertEqual(proc.returncode,0,proc.stderr)

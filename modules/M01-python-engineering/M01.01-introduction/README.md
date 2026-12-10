@@ -13,3 +13,7 @@
 [جزوه PDF](notes.fa.pdf) · [PowerPoint قابل ویرایش](slides/lecture.pptx) · [PDF اسلاید](slides/lecture.pdf) · [نوت‌بوک مستقل](notebooks/lab.ipynb)
 
 منابع قابل ویرایش: [جزوه Markdown](notes.fa.md) و [منبع اسلاید](slides/lecture.json). همه فایل‌ها پیش‌نویس تا بازبینی کل دوره. نوت‌بوک نیاز به import از shared یا اجرای نوت‌بوک دیگری ندارد؛ وابستگی‌های نصب‌شده در ابتدای آن مشخص‌اند.
+
+## شروع سریع دستیار سفارش
+
+[نوت‌بوک شروع سریع](notebooks/first-assistant.ipynb) · یک پیام مدل، ابزار خواندنی، پاسخ مستند و دو آزمون کوچک. برای این مسیر قفل SDK دوره را نصب کنید.

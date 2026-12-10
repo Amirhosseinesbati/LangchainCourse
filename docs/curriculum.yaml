@@ -1,5 +1,5 @@
 {
-  "version": "1.0-draft",
+  "version": "1.1-refactor-draft",
   "language": "Python",
   "unit_count": 149,
   "modules": [
@@ -14,34 +14,59 @@
         {
           "id": "M01.01",
           "title": "معرفی دوره و محیط توسعه",
-          "status": "pilot_draft"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M01-python-engineering/M01.01-introduction/notebooks/lab.ipynb",
+          "prerequisites": []
         },
         {
           "id": "M01.02",
           "title": "Python مقدماتی و ساختارهای داده",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M01-python-engineering/M01.02-python-fundamentals/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.01"
+          ]
         },
         {
           "id": "M01.03",
           "title": "Python پیشرفته، OOP و اصول طراحی",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M01-python-engineering/M01.03-advanced-python-design/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02"
+          ]
         },
         {
           "id": "M01.04",
           "title": "Typing، Pydantic و JSON Schema",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M01-python-engineering/M01.04-typing-validation/notebooks/lab.ipynb",
+          "prerequisites": []
         },
         {
           "id": "M01.05",
           "title": "Asyncio، Concurrency، HTTP و API",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M01-python-engineering/M01.05-async-api-engineering/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.04"
+          ]
         },
         {
           "id": "M01.06",
           "title": "Git، وابستگی‌ها، pytest و Debugging",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M01-python-engineering/M01.06-development-workflow/notebooks/lab.ipynb",
+          "prerequisites": []
         }
-      ]
+      ],
+      "study_entry": []
     },
     {
       "id": "M02",
@@ -56,43 +81,91 @@
         {
           "id": "M02.01",
           "title": "تاریخچه AI و مدل‌های بنیادی",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M02-llm-foundations/M02.01-ai-foundations/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02"
+          ]
         },
         {
           "id": "M02.02",
           "title": "جبر خطی، احتمال و بهینه‌سازی",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M02-llm-foundations/M02.02-math-foundations/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M02.01"
+          ]
         },
         {
           "id": "M02.03",
           "title": "Tokenization و BPE",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M02-llm-foundations/M02.03-tokenization/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02"
+          ]
         },
         {
           "id": "M02.04",
           "title": "Language Modeling و Autoregressive Generation",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M02-llm-foundations/M02.04-language-modeling/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M02.03"
+          ]
         },
         {
           "id": "M02.05",
           "title": "Transformer و Attention",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M02-llm-foundations/M02.05-transformer-attention/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M02.04"
+          ]
         },
         {
           "id": "M02.06",
           "title": "Pretraining، SFT، RLHF و DPO",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M02-llm-foundations/M02.06-training-alignment/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M02.05"
+          ]
         },
         {
           "id": "M02.07",
           "title": "Inference، Sampling، KV Cache و Quantization",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M02-llm-foundations/M02.07-inference-sampling/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M02.06"
+          ]
         },
         {
           "id": "M02.08",
           "title": "Reasoning، Multimodality و محدودیت‌ها",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M02-llm-foundations/M02.08-reasoning-multimodal/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M02.07"
+          ]
         }
+      ],
+      "study_entry": [
+        "M01.02"
       ]
     },
     {
@@ -109,38 +182,81 @@
         {
           "id": "M03.01",
           "title": "API مستقیم مدل‌ها",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M03-prompt-engineering/M03.01-direct-api/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02"
+          ]
         },
         {
           "id": "M03.02",
           "title": "پیام‌ها و نقش‌ها",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M03-prompt-engineering/M03.02-messages-trust/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M03.01"
+          ]
         },
         {
           "id": "M03.03",
           "title": "Zero-shot و Few-shot",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M03-prompt-engineering/M03.03-few-shot/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M03.02"
+          ]
         },
         {
           "id": "M03.04",
           "title": "Decomposition و Self-consistency",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M03-prompt-engineering/M03.04-decomposition/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M03.03"
+          ]
         },
         {
           "id": "M03.05",
           "title": "Structured Output و Constrained Generation",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M03-prompt-engineering/M03.05-structured-output/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02"
+          ]
         },
         {
           "id": "M03.06",
           "title": "Prompt Evaluation و Versioning",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M03.05"
+          ]
         },
         {
           "id": "M03.07",
           "title": "انتخاب مدل، هزینه و کیفیت",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M03-prompt-engineering/M03.07-model-selection/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M03.06"
+          ]
         }
+      ],
+      "study_entry": [
+        "M01.02"
       ]
     },
     {
@@ -157,38 +273,82 @@
         {
           "id": "M04.01",
           "title": "معماری اکوسیستم و اولین ایجنت ساده",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M04-langchain-core/M04.01-ecosystem-agent/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.01"
+          ]
         },
         {
           "id": "M04.02",
           "title": "Chat Models و init_chat_model",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M04-langchain-core/M04.02-chat-models/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.01",
+            "M04.01"
+          ]
         },
         {
           "id": "M04.03",
           "title": "Messages و Content Blocks",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M04-langchain-core/M04.03-messages-content/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.01",
+            "M04.02"
+          ]
         },
         {
           "id": "M04.04",
           "title": "Prompts، Parsers و Structured Output",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M04-langchain-core/M04.04-prompts-parsers/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.01",
+            "M04.03"
+          ]
         },
         {
           "id": "M04.05",
           "title": "Runnable Interface",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M04-langchain-core/M04.05-runnable-interface/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.01",
+            "M04.04"
+          ]
         },
         {
           "id": "M04.06",
           "title": "LCEL، Composition و Branching",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M04-langchain-core/M04.06-lcel-composition/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.01",
+            "M04.05"
+          ]
         },
         {
           "id": "M04.07",
           "title": "Streaming، Async، Batch، Retry و Fallback",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M04-langchain-core/M04.07-execution-resilience/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.01",
+            "M04.06"
+          ]
         }
+      ],
+      "study_entry": [
+        "M03.01"
       ]
     },
     {
@@ -204,33 +364,71 @@
         {
           "id": "M05.01",
           "title": "Tool Calling در برابر اجرای واقعی",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M05-tools-integrations/M05.01-calling-execution/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01"
+          ]
         },
         {
           "id": "M05.02",
           "title": "ساخت ابزار Python و @tool",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M05-tools-integrations/M05.02-typed-tool/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M05.01"
+          ]
         },
         {
           "id": "M05.03",
           "title": "Tool Schema و ToolMessage",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M05-tools-integrations/M05.03-schema-toolmessage/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M05.02"
+          ]
         },
         {
           "id": "M05.04",
           "title": "حلقه دستی Model–Tool و مدیریت خطا",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M05-tools-integrations/M05.04-manual-loop/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M05.03"
+          ]
         },
         {
           "id": "M05.05",
           "title": "Web، API، SQL و Files",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M05-tools-integrations/M05.05-integrations/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M05.04"
+          ]
         },
         {
           "id": "M05.06",
           "title": "Dynamic Tools و Permissions",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M05-tools-integrations/M05.06-dynamic-permissions/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M05.05"
+          ]
         }
+      ],
+      "study_entry": [
+        "M04.01"
       ]
     },
     {
@@ -247,43 +445,90 @@
         {
           "id": "M06.01",
           "title": "Information Retrieval و Knowledge Pipeline",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M06-indexing/M06.01-ir-knowledge-pipeline/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02"
+          ]
         },
         {
           "id": "M06.02",
           "title": "Parsing، OCR، PDF و جداول",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M06-indexing/M06.02-document-parsing/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M06.01"
+          ]
         },
         {
           "id": "M06.03",
           "title": "Chunking و Metadata",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M06-indexing/M06.03-chunking-metadata/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02"
+          ]
         },
         {
           "id": "M06.04",
           "title": "Sparse/Dense Embeddings و Contrastive Learning",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M06-indexing/M06.04-embedding-models/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M06.03"
+          ]
         },
         {
           "id": "M06.05",
           "title": "Similarity و Vector Search از پایه",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M06-indexing/M06.05-vector-search/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02"
+          ]
         },
         {
           "id": "M06.06",
           "title": "Vector Stores، HNSW و IVF",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M06-indexing/M06.06-vector-databases/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M06.05"
+          ]
         },
         {
           "id": "M06.07",
           "title": "Incremental Indexing و Deduplication",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M06-indexing/M06.07-incremental-indexing/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02"
+          ]
         },
         {
           "id": "M06.08",
           "title": "Multi-vector، Parent-child، RAPTOR و ColBERT",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M06-indexing/M06.08-advanced-indexing/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M01.02",
+            "M06.07"
+          ]
         }
+      ],
+      "study_entry": [
+        "M01.02"
       ]
     },
     {
@@ -300,48 +545,104 @@
         {
           "id": "M07.01",
           "title": "2-Step RAG و پاسخ مستند",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M07-rag-engineering/M07.01-two-step-rag/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M06.01"
+          ]
         },
         {
           "id": "M07.02",
           "title": "BM25، Dense، Hybrid و MMR",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M07-rag-engineering/M07.02-hybrid-mmr/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M06.01",
+            "M07.01"
+          ]
         },
         {
           "id": "M07.03",
           "title": "Query Rewriting، Multi-query و Decomposition",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M07-rag-engineering/M07.03-query-transformation/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M06.01",
+            "M07.02"
+          ]
         },
         {
           "id": "M07.04",
           "title": "HyDE، RAG-Fusion و RRF",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M07-rag-engineering/M07.04-hyde-fusion/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M06.01",
+            "M07.03"
+          ]
         },
         {
           "id": "M07.05",
           "title": "Reranking و Late Interaction",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M07-rag-engineering/M07.05-reranking/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M06.01",
+            "M07.04"
+          ]
         },
         {
           "id": "M07.06",
           "title": "Routing، Metadata Filtering و Text-to-SQL",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M07-rag-engineering/M07.06-routing-sql/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M06.01",
+            "M07.05"
+          ]
         },
         {
           "id": "M07.07",
           "title": "Context Compression، Citations و Abstention",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M07-rag-engineering/M07.07-context-citations/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M06.01",
+            "M07.06"
+          ]
         },
         {
           "id": "M07.08",
           "title": "Corrective، Adaptive، Agentic، Graph و Multimodal RAG",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M07-rag-engineering/M07.08-advanced-rag/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M06.01",
+            "M07.07"
+          ]
         },
         {
           "id": "M07.09",
           "title": "Evaluation، Benchmarking و Freshness",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M07-rag-engineering/M07.09-evaluation-freshness/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M06.01",
+            "M07.08"
+          ]
         }
+      ],
+      "study_entry": [
+        "M06.01"
       ]
     },
     {
@@ -358,43 +659,91 @@
         {
           "id": "M08.01",
           "title": "Graph Theory و State Machines",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M08-langgraph/M08.01-state-machines/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03"
+          ]
         },
         {
           "id": "M08.02",
           "title": "StateGraph، Nodes و Edges",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M08-langgraph/M08.02-stategraph/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.01"
+          ]
         },
         {
           "id": "M08.03",
           "title": "Reducers و Channels",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M08-langgraph/M08.03-reducers/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03",
+            "M08.02"
+          ]
         },
         {
           "id": "M08.04",
           "title": "Conditional Edges، Command، Send و Parallel",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M08-langgraph/M08.04-routing-parallel/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03",
+            "M08.03"
+          ]
         },
         {
           "id": "M08.05",
           "title": "Pregel، Supersteps و Functional API",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M08-langgraph/M08.05-functional/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03",
+            "M08.04"
+          ]
         },
         {
           "id": "M08.06",
           "title": "Persistence، Threads، Checkpointers و Stores",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M08-langgraph/M08.06-persistence/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.02"
+          ]
         },
         {
           "id": "M08.07",
           "title": "Streaming، Interrupts، Resume، Time Travel و Fault Tolerance",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M08-langgraph/M08.07-resume/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03",
+            "M08.06"
+          ]
         },
         {
           "id": "M08.08",
           "title": "Subgraphs، State Migration، Studio و Testing",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M08-langgraph/M08.08-subgraphs/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03",
+            "M08.07"
+          ]
         }
+      ],
+      "study_entry": [
+        "M05.03"
       ]
     },
     {
@@ -411,38 +760,82 @@
         {
           "id": "M09.01",
           "title": "Context، State و Memory",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M09-memory-context/M09.01-state-context/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06"
+          ]
         },
         {
           "id": "M09.02",
           "title": "Short-term Memory",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M09-memory-context/M09.02-short-term/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M09.01",
+            "M08.06"
+          ]
         },
         {
           "id": "M09.03",
           "title": "Long-term، Semantic، Episodic و Procedural Memory",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M09-memory-context/M09.03-long-term/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M09.02"
+          ]
         },
         {
           "id": "M09.04",
           "title": "Trimming، Summarization و Compression",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M09-memory-context/M09.04-compression/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M09.03"
+          ]
         },
         {
           "id": "M09.05",
           "title": "Storage، Retrieval، Update و Consolidation",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M09-memory-context/M09.05-consolidation/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M09.04"
+          ]
         },
         {
           "id": "M09.06",
           "title": "Context Engineering، Offloading و Token Budget",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M09-memory-context/M09.06-selection/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M09.05"
+          ]
         },
         {
           "id": "M09.07",
           "title": "Evaluation، Privacy، Forgetting و Poisoning",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M09-memory-context/M09.07-privacy-eval/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M09.06"
+          ]
         }
+      ],
+      "study_entry": [
+        "M08.06"
       ]
     },
     {
@@ -459,43 +852,102 @@
         {
           "id": "M10.01",
           "title": "Autonomy و Reliability",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M10-agent-patterns/M10.01-autonomy/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.02",
+            "M05.02"
+          ]
         },
         {
           "id": "M10.02",
           "title": "LLM Call، Chain و Router",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M10-agent-patterns/M10.02-call-chain-router/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.02",
+            "M05.02",
+            "M10.01"
+          ]
         },
         {
           "id": "M10.03",
           "title": "Chaining، Parallelization و Orchestrator-Workers",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M10-agent-patterns/M10.03-workers/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.02",
+            "M05.02",
+            "M10.02"
+          ]
         },
         {
           "id": "M10.04",
           "title": "Agent Loop و Plan-Do از پایه",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M10-agent-patterns/M10.04-plan-do/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.02",
+            "M05.02",
+            "M10.03"
+          ]
         },
         {
           "id": "M10.05",
           "title": "ReAct، Always-call-tool-first و Agentic RAG",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M10-agent-patterns/M10.05-react-tool-first/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.02",
+            "M05.02",
+            "M10.04"
+          ]
         },
         {
           "id": "M10.06",
           "title": "Plan-and-Execute، Replanning و Decomposition",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M10-agent-patterns/M10.06-replanning/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.02",
+            "M05.02",
+            "M10.05"
+          ]
         },
         {
           "id": "M10.07",
           "title": "Reflection، Reflexion و Evaluator-Optimizer",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M10-agent-patterns/M10.07-reflection/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.02",
+            "M05.02",
+            "M10.06"
+          ]
         },
         {
           "id": "M10.08",
           "title": "Search-based Planning و Termination",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M10-agent-patterns/M10.08-bounded-search/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.02",
+            "M05.02",
+            "M10.07"
+          ]
         }
+      ],
+      "study_entry": [
+        "M08.02",
+        "M05.02"
       ]
     },
     {
@@ -512,43 +964,102 @@
         {
           "id": "M11.01",
           "title": "create_agent و Harness",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M11-agent-middleware/M11.01-harness/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M08.02"
+          ]
         },
         {
           "id": "M11.02",
           "title": "AgentState، Context Schema و Runtime",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M11-agent-middleware/M11.02-state-context-runtime/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M08.02",
+            "M11.01"
+          ]
         },
         {
           "id": "M11.03",
           "title": "Lifecycle Hooks و Middleware",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M11-agent-middleware/M11.03-lifecycle-hooks/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M08.02",
+            "M11.02"
+          ]
         },
         {
           "id": "M11.04",
           "title": "Model/Tool Wrappers و Custom Middleware",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M11-agent-middleware/M11.04-model-tool-wrappers/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M08.02",
+            "M11.03"
+          ]
         },
         {
           "id": "M11.05",
           "title": "Dynamic Prompts، Model Routing و Dynamic Tools",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M11-agent-middleware/M11.05-dynamic-policy/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M08.02",
+            "M11.04"
+          ]
         },
         {
           "id": "M11.06",
           "title": "Structured Output Strategies",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M11-agent-middleware/M11.06-structured-output/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M08.02",
+            "M11.05"
+          ]
         },
         {
           "id": "M11.07",
           "title": "Retries، Fallbacks، Limits و Guardrails",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M11-agent-middleware/M11.07-retries-fallbacks-limits/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M08.02",
+            "M11.06"
+          ]
         },
         {
           "id": "M11.08",
           "title": "HITL، Streaming و Steering",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M11-agent-middleware/M11.08-hitl-stream-steer/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M04.01",
+            "M08.02",
+            "M11.07"
+          ]
         }
+      ],
+      "study_entry": [
+        "M04.01",
+        "M08.02"
       ]
     },
     {
@@ -567,38 +1078,82 @@
         {
           "id": "M12.01",
           "title": "چرا Multi-Agent؟",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M12-multi-agent/M12.01-why-multi-agent/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02"
+          ]
         },
         {
           "id": "M12.02",
           "title": "Supervisor، Hierarchical و Manager-Worker",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M12-multi-agent/M12.02-supervisor-hierarchy/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M12.01"
+          ]
         },
         {
           "id": "M12.03",
           "title": "Subagents، Delegation و Context Isolation",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M12-multi-agent/M12.03-context-isolation/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M12.02"
+          ]
         },
         {
           "id": "M12.04",
           "title": "Handoffs، Router و Skills",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M12-multi-agent/M12.04-handoff-router-skills/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M12.03"
+          ]
         },
         {
           "id": "M12.05",
           "title": "Parallel و Async Coordination",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M12-multi-agent/M12.05-async-coordination/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M12.04"
+          ]
         },
         {
           "id": "M12.06",
           "title": "Shared State، Communication و Failure Modes",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M12-multi-agent/M12.06-shared-state-failures/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M12.05"
+          ]
         },
         {
           "id": "M12.07",
           "title": "Multi-agent Evaluation و Single-agent Baseline",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M12-multi-agent/M12.07-multi-agent-evaluation/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M12.06"
+          ]
         }
+      ],
+      "study_entry": [
+        "M10.02"
       ]
     },
     {
@@ -617,43 +1172,102 @@
         {
           "id": "M13.01",
           "title": "Deep Agents SDK و create_deep_agent",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M13-deep-agents/M13.01-harness/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M11.01",
+            "M09.02"
+          ]
         },
         {
           "id": "M13.02",
           "title": "Planning و Long-horizon Execution",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M13-deep-agents/M13.02-planning-checkpoint/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M11.01",
+            "M09.02",
+            "M13.01"
+          ]
         },
         {
           "id": "M13.03",
           "title": "Filesystem، Backends و Context Offloading",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M13-deep-agents/M13.03-backends-offloading/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M11.01",
+            "M09.02",
+            "M13.02"
+          ]
         },
         {
           "id": "M13.04",
           "title": "Sandboxes، Interpreters و Browser Use",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M13-deep-agents/M13.04-sandbox-interpreter/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M11.01",
+            "M09.02",
+            "M13.03"
+          ]
         },
         {
           "id": "M13.05",
           "title": "Skills، Memory، Profiles، Retrieval و OpenWiki",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M13-deep-agents/M13.05-skills-memory-profiles/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M11.01",
+            "M09.02",
+            "M13.04"
+          ]
         },
         {
           "id": "M13.06",
           "title": "Static، Dynamic و Async Subagents",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M13-deep-agents/M13.06-subagents/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M11.01",
+            "M09.02",
+            "M13.05"
+          ]
         },
         {
           "id": "M13.07",
           "title": "Steering، Rubrics، Middleware و Recovery",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M13-deep-agents/M13.07-steering-recovery/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M11.01",
+            "M09.02",
+            "M13.06"
+          ]
         },
         {
           "id": "M13.08",
           "title": "Deep Research، Managed و Self-hosted",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M13-deep-agents/M13.08-deep-research-deployment/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M11.01",
+            "M09.02",
+            "M13.07"
+          ]
         }
+      ],
+      "study_entry": [
+        "M11.01",
+        "M09.02"
       ]
     },
     {
@@ -670,28 +1284,60 @@
         {
           "id": "M14.01",
           "title": "MCP Architecture، Tools، Resources و Prompts",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M14-agent-protocols/M14.01-mcp-primitives/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03"
+          ]
         },
         {
           "id": "M14.02",
           "title": "MCP Server و Client در Python",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M14-agent-protocols/M14.02-mcp-python/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03",
+            "M14.01"
+          ]
         },
         {
           "id": "M14.03",
           "title": "Transport، Sessions، Auth و Security",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M14-agent-protocols/M14.03-transport-auth/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03",
+            "M14.02"
+          ]
         },
         {
           "id": "M14.04",
           "title": "A2A، Agent Cards و Tasks",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M14-agent-protocols/M14.04-a2a-cards-tasks/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03",
+            "M14.03"
+          ]
         },
         {
           "id": "M14.05",
           "title": "ACP، AG-UI و Adapters",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M14-agent-protocols/M14.05-ag-ui-acp/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.03",
+            "M14.04"
+          ]
         }
+      ],
+      "study_entry": [
+        "M05.03"
       ]
     },
     {
@@ -708,33 +1354,71 @@
         {
           "id": "M15.01",
           "title": "Problem، MVP و Success Metrics",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M15-agentic-product/M15.01-mvp-metrics/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02"
+          ]
         },
         {
           "id": "M15.02",
           "title": "Chatbots و Copilots",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M15-agentic-product/M15.02-chat-copilot/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M15.01"
+          ]
         },
         {
           "id": "M15.03",
           "title": "Collaborative Editing، Artifacts و Undo",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M15-agentic-product/M15.03-editing-undo/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M15.02"
+          ]
         },
         {
           "id": "M15.04",
           "title": "Ambient Agents، Triggers و Jobs",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M15-agentic-product/M15.04-ambient-jobs/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M15.03"
+          ]
         },
         {
           "id": "M15.05",
           "title": "Python UI، Streaming، Streamlit/Gradio",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M15-agentic-product/M15.05-streamlit-streaming/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M15.04"
+          ]
         },
         {
           "id": "M15.06",
           "title": "Trust، Feedback و Product Evaluation",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M15-agentic-product/M15.06-trust-feedback/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M10.02",
+            "M15.05"
+          ]
         }
+      ],
+      "study_entry": [
+        "M10.02"
       ]
     },
     {
@@ -750,43 +1434,101 @@
         {
           "id": "M16.01",
           "title": "Unit، Integration و E2E",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M16-evaluation/M16.01-test-layers/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.06",
+            "M07.01"
+          ]
         },
         {
           "id": "M16.02",
           "title": "Datasets، Ground Truth، Annotation و Leakage",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M16-evaluation/M16.02-dataset-leakage/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.06",
+            "M07.01",
+            "M16.01"
+          ]
         },
         {
           "id": "M16.03",
           "title": "Code-based و Human Evaluators",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M16-evaluation/M16.03-human-evaluators/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.06",
+            "M07.01",
+            "M16.02"
+          ]
         },
         {
           "id": "M16.04",
           "title": "LLM Judge، Calibration و Pairwise",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M16-evaluation/M16.04-judge-calibration/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.06",
+            "M07.01",
+            "M16.03"
+          ]
         },
         {
           "id": "M16.05",
           "title": "RAG Evaluation و Groundedness",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M16-evaluation/M16.05-groundedness/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.06",
+            "M07.01"
+          ]
         },
         {
           "id": "M16.06",
           "title": "Agent Trajectories و Tool Calls",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M16-evaluation/M16.06-trajectory-evaluation/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.06",
+            "M07.01",
+            "M16.05"
+          ]
         },
         {
           "id": "M16.07",
           "title": "LangSmith Experiments و Online/Offline Evals",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M16-evaluation/M16.07-langsmith-experiments/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.06",
+            "M07.01",
+            "M16.06"
+          ]
         },
         {
           "id": "M16.08",
           "title": "Regression، Ablation و Confidence Intervals",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M16-evaluation/M16.08-paired-regression/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M03.06",
+            "M07.01",
+            "M16.07"
+          ]
         }
+      ],
+      "study_entry": [
+        "M03.06",
+        "M07.01"
       ]
     },
     {
@@ -803,33 +1545,70 @@
         {
           "id": "M17.01",
           "title": "Logs، Metrics، Traces و Spans",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M17-agentops/M17.01-signals-correlation/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M16.01"
+          ]
         },
         {
           "id": "M17.02",
           "title": "LangSmith Tracing، Tags و Debugging",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M17-agentops/M17.02-langsmith-local/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M16.01",
+            "M17.01"
+          ]
         },
         {
           "id": "M17.03",
           "title": "Latency، Throughput، Tokens و Cost",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M17-agentops/M17.03-latency-and-cost/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M16.01"
+          ]
         },
         {
           "id": "M17.04",
           "title": "Dashboards، Alerts، SLI/SLO و Incidents",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M17-agentops/M17.04-slo-incident/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M16.01",
+            "M17.03"
+          ]
         },
         {
           "id": "M17.05",
           "title": "Feedback، Failure Mining و Regression Data",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M17-agentops/M17.05-feedback-regression/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M16.01",
+            "M17.04"
+          ]
         },
         {
           "id": "M17.06",
           "title": "Continuous Improvement و Engine",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M17-agentops/M17.06-prompt-promotion/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M16.01",
+            "M17.05"
+          ]
         }
+      ],
+      "study_entry": [
+        "M16.01"
       ]
     },
     {
@@ -845,38 +1624,82 @@
         {
           "id": "M18.01",
           "title": "Threat Modeling و Trust Boundaries",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M18-security/M18.01-trust-boundaries/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.02"
+          ]
         },
         {
           "id": "M18.02",
           "title": "Prompt Injection، Leakage و Excessive Agency",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M18-security/M18.02-untrusted-data/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.02",
+            "M18.01"
+          ]
         },
         {
           "id": "M18.03",
           "title": "Auth، RBAC و Least Privilege",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M18-security/M18.03-roles-and-scope/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.02",
+            "M18.02"
+          ]
         },
         {
           "id": "M18.04",
           "title": "Sandboxing، Tool Permissions و Approvals",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M18-security/M18.04-tool-approval/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.02",
+            "M18.03"
+          ]
         },
         {
           "id": "M18.05",
           "title": "PII، Isolation، Retention و Secrets",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M18-security/M18.05-privacy-retention/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.02",
+            "M18.04"
+          ]
         },
         {
           "id": "M18.06",
           "title": "Model/Tool Gateway و Audit Trails",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M18-security/M18.06-gateway-audit/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.02",
+            "M18.05"
+          ]
         },
         {
           "id": "M18.07",
           "title": "Defensive Red Teaming و Supply Chain",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M18-security/M18.07-defensive-integrity/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M05.02",
+            "M18.06"
+          ]
         }
+      ],
+      "study_entry": [
+        "M05.02"
       ]
     },
     {
@@ -895,43 +1718,111 @@
         {
           "id": "M19.01",
           "title": "FastAPI Backend",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M19-deployment/M19.01-fastapi-contract/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M16.01",
+            "M18.03"
+          ]
         },
         {
           "id": "M19.02",
           "title": "Linux، Docker و Networking",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M19-deployment/M19.02-docker-boundaries/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.01"
+          ]
         },
         {
           "id": "M19.03",
           "title": "PostgreSQL، Redis و Persistent State",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M19-deployment/M19.03-state-and-cache/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.02"
+          ]
         },
         {
           "id": "M19.04",
           "title": "Workers، Queues، Retry و Idempotency",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M19-deployment/M19.04-workers-idempotency/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.03"
+          ]
         },
         {
           "id": "M19.05",
           "title": "Agent Server، Assistants، Threads، Runs و Scheduling",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M19-deployment/M19.05-agent-server-contract/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.04"
+          ]
         },
         {
           "id": "M19.06",
           "title": "Local، LangSmith و Self-hosted Deployment",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M19-deployment/M19.06-deployment-rollbacks/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.05"
+          ]
         },
         {
           "id": "M19.07",
           "title": "Scaling، Caching، Limits و Backpressure",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M19-deployment/M19.07-bounded-load/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.06"
+          ]
         },
         {
           "id": "M19.08",
           "title": "CI/CD، Rollback، Backup و Recovery",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M19-deployment/M19.08-restore-evidence/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.07"
+          ]
         }
+      ],
+      "study_entry": [
+        "M08.06",
+        "M16.01",
+        "M18.03"
       ]
     },
     {
@@ -950,33 +1841,77 @@
         {
           "id": "M20.01",
           "title": "مطالعه و نقد و بازتولید مقاله",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "research",
+          "notebook": "modules/M20-frontier-research/M20.01-paper-reproduction/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M16.01"
+          ]
         },
         {
           "id": "M20.02",
           "title": "Advanced Retrieval، GraphRAG و Multimodal",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "research",
+          "notebook": "modules/M20-frontier-research/M20.02-graph-multimodal/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M16.01",
+            "M20.01"
+          ]
         },
         {
           "id": "M20.03",
           "title": "Reasoning، Test-time Compute و Verification",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "research",
+          "notebook": "modules/M20-frontier-research/M20.03-compute-verification/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M16.01",
+            "M20.02"
+          ]
         },
         {
           "id": "M20.04",
           "title": "Agent Learning و Memory Adaptation",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "research",
+          "notebook": "modules/M20-frontier-research/M20.04-memory-adaptation/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M16.01",
+            "M20.03"
+          ]
         },
         {
           "id": "M20.05",
           "title": "Long-horizon، Multi-agent و Computer-use Research",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "research",
+          "notebook": "modules/M20-frontier-research/M20.05-bounded-horizon/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M16.01",
+            "M20.04"
+          ]
         },
         {
           "id": "M20.06",
           "title": "Benchmarks، Ablation و گزارش پژوهشی",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "research",
+          "notebook": "modules/M20-frontier-research/M20.06-research-evidence/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M16.01",
+            "M20.05"
+          ]
         }
+      ],
+      "study_entry": [
+        "M07.01",
+        "M16.01"
       ]
     },
     {
@@ -999,34 +1934,100 @@
         {
           "id": "M21.01",
           "title": "Requirements، Architecture و Acceptance Criteria",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M21-capstone/M21.01-architecture-acceptance/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.01"
+          ]
         },
         {
           "id": "M21.02",
           "title": "Core Service، Knowledge Layer و RAG",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M21-capstone/M21.02-knowledge-service/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.01",
+            "M21.01"
+          ]
         },
         {
           "id": "M21.03",
           "title": "Memory، Agent Runtime و Tools",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M21-capstone/M21.03-runtime-and-memory/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.01",
+            "M21.02"
+          ]
         },
         {
           "id": "M21.04",
           "title": "Multi-agent، Deep Agents و Access Control",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "advanced",
+          "notebook": "modules/M21-capstone/M21.04-bounded-workers/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.01",
+            "M21.03"
+          ]
         },
         {
           "id": "M21.05",
           "title": "Evaluation، Observability و Security Tests",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M21-capstone/M21.05-eval-observability/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.01"
+          ]
         },
         {
           "id": "M21.06",
           "title": "Deployment، Load Testing، Docs و Release",
-          "status": "planned"
+          "status": "refactor_draft",
+          "track": "core",
+          "notebook": "modules/M21-capstone/M21.06-release-rehearsal/notebooks/lab.ipynb",
+          "prerequisites": [
+            "M07.01",
+            "M08.06",
+            "M16.01",
+            "M18.03",
+            "M19.01",
+            "M21.05"
+          ]
         }
+      ],
+      "study_entry": [
+        "M07.01",
+        "M08.06",
+        "M16.01",
+        "M18.03",
+        "M19.01"
       ]
     }
-  ]
+  ],
+  "first_lab": "modules/M01-python-engineering/M01.01-introduction/notebooks/first-assistant.ipynb"
 }
