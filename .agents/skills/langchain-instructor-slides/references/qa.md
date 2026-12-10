@@ -1,0 +1,6 @@
+# PowerPoint acceptance
+
+- Open the actual editable PowerPoint file. Verify content on every slide in presentation-size rendering, including Persian shaping, direction, mixed punctuation, crop, contrast, code legibility and figure labels. Check accessibility in PowerPoint or the available compatible authoring app: title, reading order, meaningful alt text and non-color signals. Check fonts on the intended teaching setup where possible.
+- Locate speaker notes by slide, including after any reorder. Prefer Presenter View and sample presentation transitions. For automated package inspection, follow each slide's notesSlide relationship and confirm nonempty text in a notes body placeholder, excluding inherited slide image, footer and slide number. A notes master or notes part count alone is insufficient. Verify Persian text survives save and reopen.
+- Check time totals against the brief. Rehearse a demo and its fallback within authorized limits; verify transitions, exercise debriefs, and full-screen behavior of any animation or external link that is part of the teaching flow.
+- Record deck/source paths, slide and verified note counts, viewer, render coverage and rehearsal scope. If PowerPoint or its notes view is unavailable, name the alternative and mark app-specific behavior as pending.
