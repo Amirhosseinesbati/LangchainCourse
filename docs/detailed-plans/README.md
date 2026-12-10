@@ -1,194 +1,217 @@
-# Detailed lesson plans — draft
+# برنامهٔ ۱۴۹ درس
 
-149 unit plans aligned with curriculum IDs; each includes a distinct outcome, practical task, assessment, proposed prerequisites, segments and artifact checklist. Module-level source URLs are candidates, not current verified references for individual lessons. Exact source sections, additional cross-module prerequisites, video splits, timing and depth labels need review. No educational materials are claimed complete.
+هر درس با مسئله‌ای قابل مشاهده، نمونهٔ مستقل و تمرینی که رفتار نمونه را تغییر می‌دهد پیوند خورده است. پیش‌نیازهای زیر مفهومی‌اند. برای مسیر اصلی از شروع سریع وارد شوید.
+
+[مسیر یادگیری](../learning-paths.md) · [دادهٔ ساختاریافته](lesson-plans.json) · [ممیزی درس‌به‌درس](../audit/curriculum-refactor.md)
 
 ## M01 — Python & Software Engineering
-- **M01.01** معرفی دوره و محیط توسعه: تفکیک مدل، harness، runtime و ابزار؛ آزمایش: نصب محیط و اجرای doctor بدون کلید؛ معیار: نقشه اجزای دستیار سفارش و خروج موفق doctor
-- **M01.02** Python مقدماتی و ساختارهای داده: نوشتن تابع و پردازش list/dict و JSON؛ آزمایش: تبدیل داده ساختگی سفارش‌ها به JSON؛ معیار: سه ورودی معتبر و یک ورودی نامعتبر
-- **M01.03** Python پیشرفته، OOP و اصول طراحی: تفکیک مسئولیت با composition و مدیریت exception؛ آزمایش: بازطراحی پردازشگر سند به کلاس‌های کوچک؛ معیار: جایگزینی یک وابستگی بدون تغییر منطق
-- **M01.04** Typing، Pydantic و JSON Schema: توصیف قرارداد داده با typing و schema؛ آزمایش: اعتبارسنجی رکورد مشتری با Pydantic؛ معیار: رد فیلد ناقص و نوع نادرست
-- **M01.05** Asyncio، Concurrency، HTTP و API: تفاوت concurrency و parallelism و کنترل timeout؛ آزمایش: اجرای درخواست‌های شبیه‌سازی‌شده async؛ معیار: محدودیت همزمانی و لغو وظیفه
-- **M01.06** Git، وابستگی‌ها، pytest و Debugging: بازسازی محیط و تغییر کنترل‌شده Git؛ آزمایش: ساخت پروژه کوچک با lock و تست؛ معیار: clone تمیز و اجرای تست بدون کلید
+
+- [M01.01](../../modules/M01-python-engineering/M01.01-introduction/lesson-plan.md) · **اصلی** · چطور بفهمیم دستیار سفارش یک کار را واقعاً انجام داده است؟ [نوت‌بوک](../../modules/M01-python-engineering/M01.01-introduction/notebooks/lab.ipynb)
+- [M01.02](../../modules/M01-python-engineering/M01.02-python-fundamentals/lesson-plan.md) · **اصلی** · چطور سفارش‌های متنی را به داده‌ای تبدیل کنیم که ابزار بتواند بخواند؟ [نوت‌بوک](../../modules/M01-python-engineering/M01.02-python-fundamentals/notebooks/lab.ipynb)
+- [M01.03](../../modules/M01-python-engineering/M01.03-advanced-python-design/lesson-plan.md) · **پیشرفته** · چه وقت افزودن یک کلاس خوانایی پردازش را بهتر می‌کند؟ [نوت‌بوک](../../modules/M01-python-engineering/M01.03-advanced-python-design/notebooks/lab.ipynb)
+- [M01.04](../../modules/M01-python-engineering/M01.04-typing-validation/lesson-plan.md) · **اصلی** · چطور قبل از فراخوانی ابزار یک سفارش ناقص را رد کنیم؟ [نوت‌بوک](../../modules/M01-python-engineering/M01.04-typing-validation/notebooks/lab.ipynb)
+- [M01.05](../../modules/M01-python-engineering/M01.05-async-api-engineering/lesson-plan.md) · **پیشرفته** · در پاسخ به چند پرسش مستقل کجا باید منتظر بمانیم؟ [نوت‌بوک](../../modules/M01-python-engineering/M01.05-async-api-engineering/notebooks/lab.ipynb)
+- [M01.06](../../modules/M01-python-engineering/M01.06-development-workflow/lesson-plan.md) · **اصلی** · اگر هم‌گروهی همین مثال را اجرا کند چطور همان رفتار را بررسی می‌کند؟ [نوت‌بوک](../../modules/M01-python-engineering/M01.06-development-workflow/notebooks/lab.ipynb)
 
 ## M02 — LLM & Generative AI Foundations
-- **M02.01** تاریخچه AI و مدل‌های بنیادی: تمایز ML، NLP، مدل بنیادی و مدل مولد؛ آزمایش: طبقه‌بندی نمونه مسائل واقعی؛ معیار: انتخاب رویکرد مناسب برای سه مسئله
-- **M02.02** جبر خطی، احتمال و بهینه‌سازی: محاسبه softmax و شباهت و زیان؛ آزمایش: نوت‌بوک NumPy با مثال دستی؛ معیار: تطابق عددی با محاسبه مرجع
-- **M02.03** Tokenization و BPE: تشریح تبدیل متن به توکن و BPE؛ آزمایش: مقایسه توکن‌های فارسی و انگلیسی؛ معیار: گزارش تعداد و محدودیت هر tokenizer
-- **M02.04** Language Modeling و Autoregressive Generation: محاسبه احتمال دنباله و پیش‌بینی توکن؛ آزمایش: ساخت مدل bigram کوچک؛ معیار: توزیع احتمال نرمال و مقایسه نمونه
-- **M02.05** Transformer و Attention: توضیح Q/K/V، masking و attention؛ آزمایش: پیاده‌سازی attention کوچک PyTorch؛ معیار: تطابق شکل tensor و آزمون causal mask
-- **M02.06** Pretraining، SFT، RLHF و DPO: تمایز اهداف pretraining و SFT و preference learning؛ آزمایش: تحلیل داده و lossهای نمونه؛ معیار: انتخاب روش برای مسئله مشخص با دلیل
-- **M02.07** Inference، Sampling، KV Cache و Quantization: تحلیل sampling و هزینه KV cache؛ آزمایش: مقایسه greedy، temperature و top-p؛ معیار: جدول تکرارپذیر کیفیت/سرعت و تنظیمات
-- **M02.08** Reasoning، Multimodality و محدودیت‌ها: تشخیص محدودیت reasoning و multimodality؛ آزمایش: آزمون چند سؤال و ورودی تصویر مجاز؛ معیار: گزارش خطا بدون تعمیم از نمونه کوچک
+
+- [M02.01](../../modules/M02-llm-foundations/M02.01-ai-foundations/lesson-plan.md) · **اصلی** · برای دسته‌بندی درخواست، تولید متن و جست‌وجو همیشه به مدل مولد نیاز داریم؟ [نوت‌بوک](../../modules/M02-llm-foundations/M02.01-ai-foundations/notebooks/lab.ipynb)
+- [M02.02](../../modules/M02-llm-foundations/M02.02-math-foundations/lesson-plan.md) · **پیشرفته** · مدل چطور امتیاز خام را به احتمال یا رتبه تبدیل می‌کند؟ [نوت‌بوک](../../modules/M02-llm-foundations/M02.02-math-foundations/notebooks/lab.ipynb)
+- [M02.03](../../modules/M02-llm-foundations/M02.03-tokenization/lesson-plan.md) · **اصلی** · چرا طول متن فارسی و انگلیسی برای بودجهٔ مدل کافی نیست؟ [نوت‌بوک](../../modules/M02-llm-foundations/M02.03-tokenization/notebooks/lab.ipynb)
+- [M02.04](../../modules/M02-llm-foundations/M02.04-language-modeling/lesson-plan.md) · **اصلی** · مدل کوچک چه زمانی پس از دیدن یک واژه به گزینهٔ اشتباه می‌رسد؟ [نوت‌بوک](../../modules/M02-llm-foundations/M02.04-language-modeling/notebooks/lab.ipynb)
+- [M02.05](../../modules/M02-llm-foundations/M02.05-transformer-attention/lesson-plan.md) · **پیشرفته** · مدل هنگام پیش‌بینی چرا نباید توکن بعدی را ببیند؟ [نوت‌بوک](../../modules/M02-llm-foundations/M02.05-transformer-attention/notebooks/lab.ipynb)
+- [M02.06](../../modules/M02-llm-foundations/M02.06-training-alignment/lesson-plan.md) · **پیشرفته** · اگر مدل قالب پاسخ را رعایت کند اما پاسخ ترجیحی را انتخاب نکند چه داده‌ای لازم داریم؟ [نوت‌بوک](../../modules/M02-llm-foundations/M02.06-training-alignment/notebooks/lab.ipynb)
+- [M02.07](../../modules/M02-llm-foundations/M02.07-inference-sampling/lesson-plan.md) · **پیشرفته** · چرا verbosity و تنوع و هزینه با یک تنظیم کنترل نمی‌شوند؟ [نوت‌بوک](../../modules/M02-llm-foundations/M02.07-inference-sampling/notebooks/lab.ipynb)
+- [M02.08](../../modules/M02-llm-foundations/M02.08-reasoning-multimodal/lesson-plan.md) · **پیشرفته** · برای تشخیص اینکه مدل نمودار را درست خوانده چه مرجع مستقلی داریم؟ [نوت‌بوک](../../modules/M02-llm-foundations/M02.08-reasoning-multimodal/notebooks/lab.ipynb)
 
 ## M03 — LLM Interaction & Prompt Engineering
-- **M03.01** API مستقیم مدل‌ها: فراخوانی مستقیم مدل با قرارداد provider؛ آزمایش: کلاینت با fake response و API اختیاری؛ معیار: مدیریت خطا و عدم افشای کلید
-- **M03.02** پیام‌ها و نقش‌ها: تفکیک نقش پیام و داده نامطمئن؛ آزمایش: آزمایش پیام‌های متناقض در sandbox؛ معیار: توضیح مرز اعتماد و نتیجه
-- **M03.03** Zero-shot و Few-shot: ساخت prompt پایه و few-shot؛ آزمایش: مقایسه روی مجموعه طبقه‌بندی ثابت؛ معیار: جدول accuracy و مثال شکست
-- **M03.04** Decomposition و Self-consistency: تفکیک مسئله و تجمیع پاسخ‌های مستقل؛ آزمایش: مقایسه direct و decomposition؛ معیار: اندازه‌گیری موفقیت و هزینه
-- **M03.05** Structured Output و Constrained Generation: ساخت خروجی معتبر مطابق schema؛ آزمایش: استخراج اطلاعات فاکتور ساختگی؛ معیار: رد JSON نامعتبر و فیلد اضافه طبق قرارداد
-- **M03.06** Prompt Evaluation و Versioning: طراحی dataset و version prompt؛ آزمایش: ثبت دو نسخه و اجرای regression؛ معیار: نتایج روی holdout بدون leakage
-- **M03.07** انتخاب مدل، هزینه و کیفیت: انتخاب مدل با معیار کیفیت و بودجه؛ آزمایش: ماتریس مقایسه دو مدل یا fake fixture؛ معیار: تصمیم مستدل و گزارش عدم قطعیت
+
+- [M03.01](../../modules/M03-prompt-engineering/M03.01-direct-api/lesson-plan.md) · **اصلی** · برای نخستین درخواست API چه اجزایی از پاسخ باید بررسی شوند؟ [نوت‌بوک](../../modules/M03-prompt-engineering/M03.01-direct-api/notebooks/lab.ipynb)
+- [M03.02](../../modules/M03-prompt-engineering/M03.02-messages-trust/lesson-plan.md) · **اصلی** · اگر سند بازیابی‌شده به دستیار دستور بدهد کدام بخش قرارداد معتبر است؟ [نوت‌بوک](../../modules/M03-prompt-engineering/M03.02-messages-trust/notebooks/lab.ipynb)
+- [M03.03](../../modules/M03-prompt-engineering/M03.03-few-shot/lesson-plan.md) · **اصلی** · آیا یک مثال خوب به طبقه‌بندی پیام‌های جدید کمک می‌کند؟ [نوت‌بوک](../../modules/M03-prompt-engineering/M03.03-few-shot/notebooks/lab.ipynb)
+- [M03.04](../../modules/M03-prompt-engineering/M03.04-decomposition/lesson-plan.md) · **پیشرفته** · چه زمانی شکستن پرسش به مراحل ارزش هزینهٔ بیشتر دارد؟ [نوت‌بوک](../../modules/M03-prompt-engineering/M03.04-decomposition/notebooks/lab.ipynb)
+- [M03.05](../../modules/M03-prompt-engineering/M03.05-structured-output/lesson-plan.md) · **اصلی** · چطور پاسخ جالب اما خارج از قرارداد را تشخیص دهیم؟ [نوت‌بوک](../../modules/M03-prompt-engineering/M03.05-structured-output/notebooks/lab.ipynb)
+- [M03.06](../../modules/M03-prompt-engineering/M03.06-prompt-evaluation/lesson-plan.md) · **اصلی** · چگونه پس از اصلاح prompt بفهمیم روی نمونه‌های جدید افت نکرده؟ [نوت‌بوک](../../modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb)
+- [M03.07](../../modules/M03-prompt-engineering/M03.07-model-selection/lesson-plan.md) · **پیشرفته** · برای یک تصمیم واقعی چه سطح کیفیتی به ازای چه هزینه‌ای کافی است؟ [نوت‌بوک](../../modules/M03-prompt-engineering/M03.07-model-selection/notebooks/lab.ipynb)
 
 ## M04 — LangChain Core
-- **M04.01** معماری اکوسیستم و اولین ایجنت ساده: ترسیم معماری پکیج‌ها و ساخت agent ساده؛ آزمایش: اجرای نمونه offline یا fake model؛ معیار: تفکیک runtime از مدل و ابزار
-- **M04.02** Chat Models و init_chat_model: استفاده از interface مشترک مدل؛ آزمایش: تعویض provider adapter؛ معیار: ثبات قرارداد پیام در دو پیاده‌سازی
-- **M04.03** Messages و Content Blocks: تفسیر پیام و content block؛ آزمایش: ساخت پیام متنی و چندوجهی ساختگی؛ معیار: اعتبارسنجی metadata و نوع block
-- **M04.04** Prompts، Parsers و Structured Output: ساخت قالب reusable و structured output؛ آزمایش: pipeline استخراج رزومه ساختگی؛ معیار: schema معتبر و handling خطا
-- **M04.05** Runnable Interface: مقایسه invoke، batch و stream؛ آزمایش: اجرای runnable روی چند ورودی؛ معیار: خروجی‌های هم‌معنا و ترتیب مورد انتظار
-- **M04.06** LCEL، Composition و Branching: ترکیب sequence، parallel و branch؛ آزمایش: router برای دو نوع سند؛ معیار: مسیر صحیح و عدم اجرای شاخه بی‌ربط
-- **M04.07** Streaming، Async، Batch، Retry و Fallback: کنترل retry و fallback و callback؛ آزمایش: تزریق خطای موقت در fake model؛ معیار: حد تلاش و trace قابل بررسی
+
+- [M04.01](../../modules/M04-langchain-core/M04.01-ecosystem-agent/lesson-plan.md) · **اصلی** · کدام جزء درخواست ابزار را می‌سازد و کدام جزء آن را می‌فرستد؟ [نوت‌بوک](../../modules/M04-langchain-core/M04.01-ecosystem-agent/notebooks/lab.ipynb)
+- [M04.02](../../modules/M04-langchain-core/M04.02-chat-models/lesson-plan.md) · **اصلی** · چطور مدل را عوض کنیم و قرارداد پیام را حفظ کنیم؟ [نوت‌بوک](../../modules/M04-langchain-core/M04.02-chat-models/notebooks/lab.ipynb)
+- [M04.03](../../modules/M04-langchain-core/M04.03-messages-content/lesson-plan.md) · **اصلی** · برای پاسخ به سؤال دربارهٔ نمودار چه داده‌ای باید داخل پیام باشد؟ [نوت‌بوک](../../modules/M04-langchain-core/M04.03-messages-content/notebooks/lab.ipynb)
+- [M04.04](../../modules/M04-langchain-core/M04.04-prompts-parsers/lesson-plan.md) · **اصلی** · چطور متن رزومه را به فیلدهای قابل بررسی تبدیل کنیم؟ [نوت‌بوک](../../modules/M04-langchain-core/M04.04-prompts-parsers/notebooks/lab.ipynb)
+- [M04.05](../../modules/M04-langchain-core/M04.05-runnable-interface/lesson-plan.md) · **پیشرفته** · برای چند ورودی مستقل invoke، batch یا stream کدام مشاهده را آسان‌تر می‌کند؟ [نوت‌بوک](../../modules/M04-langchain-core/M04.05-runnable-interface/notebooks/lab.ipynb)
+- [M04.06](../../modules/M04-langchain-core/M04.06-lcel-composition/lesson-plan.md) · **پیشرفته** · برای دو نوع سند چرا فقط شاخهٔ مرتبط باید اجرا شود؟ [نوت‌بوک](../../modules/M04-langchain-core/M04.06-lcel-composition/notebooks/lab.ipynb)
+- [M04.07](../../modules/M04-langchain-core/M04.07-execution-resilience/lesson-plan.md) · **پیشرفته** · اگر مدل خطای موقت دهد چه زمانی ادامه و چه زمانی توقف کنیم؟ [نوت‌بوک](../../modules/M04-langchain-core/M04.07-execution-resilience/notebooks/lab.ipynb)
 
 ## M05 — Tools & Integrations
-- **M05.01** Tool Calling در برابر اجرای واقعی: تفکیک درخواست tool call از اثر خارجی؛ آزمایش: نمایش پیام ابزار ساختگی؛ معیار: عدم اعلام موفقیت قبل از نتیجه واقعی
-- **M05.02** ساخت ابزار Python و @tool: تعریف ابزار typed با description؛ آزمایش: ابزار محاسبه و جستجوی محلی؛ معیار: ورودی نامعتبر رد شود
-- **M05.03** Tool Schema و ToolMessage: همبستگی tool_call_id و ToolMessage؛ آزمایش: پردازش دو فراخوانی همزمان؛ معیار: هر پاسخ به شناسه درست متصل شود
-- **M05.04** حلقه دستی Model–Tool و مدیریت خطا: پیاده‌سازی حلقه محدود Model–Tool؛ آزمایش: fake model با مسیر خطا و پایان؛ معیار: توقف قطعی در بودجه گام
-- **M05.05** Web، API، SQL و Files: اتصال API، SQL و فایل با مرز دسترسی؛ آزمایش: ابزار SQLite فقط‌خواندنی و فایل fixture؛ معیار: عدم نوشتن و عدم خروج از مسیر مجاز
-- **M05.06** Dynamic Tools و Permissions: انتخاب ابزار مناسب و مجوز اجرا؛ آزمایش: رتبه‌بندی ابزار و gate تأیید؛ معیار: ابزار نوشتنی بدون مجوز اجرا نشود
+
+- [M05.01](../../modules/M05-tools-integrations/M05.01-calling-execution/lesson-plan.md) · **اصلی** · آیا دیدن tool call یعنی عملیات واقعاً انجام شده است؟ [نوت‌بوک](../../modules/M05-tools-integrations/M05.01-calling-execution/notebooks/lab.ipynb)
+- [M05.02](../../modules/M05-tools-integrations/M05.02-typed-tool/lesson-plan.md) · **اصلی** · چطور قرارداد ابزار از ورود دادهٔ نامعتبر جلوگیری کند؟ [نوت‌بوک](../../modules/M05-tools-integrations/M05.02-typed-tool/notebooks/lab.ipynb)
+- [M05.03](../../modules/M05-tools-integrations/M05.03-schema-toolmessage/lesson-plan.md) · **اصلی** · اگر دو ابزار پاسخ دهند چطور هر پاسخ به درخواست خودش وصل می‌شود؟ [نوت‌بوک](../../modules/M05-tools-integrations/M05.03-schema-toolmessage/notebooks/lab.ipynb)
+- [M05.04](../../modules/M05-tools-integrations/M05.04-manual-loop/lesson-plan.md) · **پیشرفته** · وقتی ابزار خطا می‌دهد حلقه در چه وضعیتی باید تمام شود؟ [نوت‌بوک](../../modules/M05-tools-integrations/M05.04-manual-loop/notebooks/lab.ipynb)
+- [M05.05](../../modules/M05-tools-integrations/M05.05-integrations/lesson-plan.md) · **پیشرفته** · چطور جست‌وجو روی فایل و SQL به دادهٔ مجاز محدود بماند؟ [نوت‌بوک](../../modules/M05-tools-integrations/M05.05-integrations/notebooks/lab.ipynb)
+- [M05.06](../../modules/M05-tools-integrations/M05.06-dynamic-permissions/lesson-plan.md) · **پیشرفته** · چه کسی تصمیم می‌گیرد ابزار نوشتنی در دسترس باشد؟ [نوت‌بوک](../../modules/M05-tools-integrations/M05.06-dynamic-permissions/notebooks/lab.ipynb)
 
 ## M06 — Document Ingestion & Indexing
-- **M06.01** Information Retrieval و Knowledge Pipeline: توضیح pipeline ingestion تا retrieval؛ آزمایش: طراحی جریان داده سند تا پاسخ؛ معیار: تفکیک index از query time
-- **M06.02** Parsing، OCR، PDF و جداول: استخراج متن و حفظ provenance؛ آزمایش: پردازش PDF و HTML مجاز و جدول نمونه؛ معیار: ثبت صفحه و خطای استخراج
-- **M06.03** Chunking و Metadata: انتخاب chunking و metadata؛ آزمایش: مقایسه chunkهای ثابت و ساختاری؛ معیار: عدم گم شدن منبع و اندازه‌گیری پوشش
-- **M06.04** Sparse/Dense Embeddings و Contrastive Learning: تمایز sparse، dense و هدف contrastive؛ آزمایش: مقایسه embedding روی جفت متن؛ معیار: رتبه مناسب و تحلیل خطاهای فارسی
-- **M06.05** Similarity و Vector Search از پایه: محاسبه cosine و dot product و nearest neighbor؛ آزمایش: موتور جستجوی NumPy؛ معیار: تطابق top-k با مرجع brute force
-- **M06.06** Vector Stores، HNSW و IVF: مقایسه exact و ANN و vector stores؛ آزمایش: آزمایش FAISS و یک backend پایدار؛ معیار: recall/latency با داده و سخت‌افزار ثبت‌شده
-- **M06.07** Incremental Indexing و Deduplication: مدیریت ID و حذف سند و تغییر محتوا؛ آزمایش: بازایندکس dataset کوچک؛ معیار: عدم duplicate و حذف رکورد منسوخ
-- **M06.08** Multi-vector، Parent-child، RAPTOR و ColBERT: توضیح parent-child و tree retrieval و late interaction؛ آزمایش: مقایسه multi-vector و baseline؛ معیار: ثبت کیفیت و هزینه، RAPTOR/ColBERT پژوهشی
+
+- [M06.01](../../modules/M06-indexing/M06.01-ir-knowledge-pipeline/lesson-plan.md) · **اصلی** · چرا برای هر پرسش دوباره همهٔ اسناد را نمی‌خوانیم؟ [نوت‌بوک](../../modules/M06-indexing/M06.01-ir-knowledge-pipeline/notebooks/lab.ipynb)
+- [M06.02](../../modules/M06-indexing/M06.02-document-parsing/lesson-plan.md) · **پیشرفته** · چطور متن استخراج‌شده را به صفحهٔ اصلی برگردانیم؟ [نوت‌بوک](../../modules/M06-indexing/M06.02-document-parsing/notebooks/lab.ipynb)
+- [M06.03](../../modules/M06-indexing/M06.03-chunking-metadata/lesson-plan.md) · **اصلی** · آیا نویسه‌بری ثابت عبارت مرجع را از وسط جدا می‌کند؟ [نوت‌بوک](../../modules/M06-indexing/M06.03-chunking-metadata/notebooks/lab.ipynb)
+- [M06.04](../../modules/M06-indexing/M06.04-embedding-models/lesson-plan.md) · **پیشرفته** · چرا جست‌وجوی واژه‌ای «پس‌دادن» را کنار «مرجوعی» نمی‌گذارد؟ [نوت‌بوک](../../modules/M06-indexing/M06.04-embedding-models/notebooks/lab.ipynb)
+- [M06.05](../../modules/M06-indexing/M06.05-vector-search/lesson-plan.md) · **اصلی** · چرا طول بردار می‌تواند رتبهٔ dot product را منحرف کند؟ [نوت‌بوک](../../modules/M06-indexing/M06.05-vector-search/notebooks/lab.ipynb)
+- [M06.06](../../modules/M06-indexing/M06.06-vector-databases/lesson-plan.md) · **پیشرفته** · اگر فهرست نزدیک‌ترین‌ها را فقط در یک خوشه جست‌وجو کنیم چه از دست می‌رود؟ [نوت‌بوک](../../modules/M06-indexing/M06.06-vector-databases/notebooks/lab.ipynb)
+- [M06.07](../../modules/M06-indexing/M06.07-incremental-indexing/lesson-plan.md) · **اصلی** · چطور سند تغییرکرده را به‌روزرسانی و سند حذف‌شده را هم حذف کنیم؟ [نوت‌بوک](../../modules/M06-indexing/M06.07-incremental-indexing/notebooks/lab.ipynb)
+- [M06.08](../../modules/M06-indexing/M06.08-advanced-indexing/lesson-plan.md) · **پیشرفته** · چطور یک تکهٔ کوتاه را جست‌وجو کنیم و زمینهٔ کامل آن را تحویل دهیم؟ [نوت‌بوک](../../modules/M06-indexing/M06.08-advanced-indexing/notebooks/lab.ipynb)
 
 ## M07 — Advanced RAG Engineering
-- **M07.01** 2-Step RAG و پاسخ مستند: ساخت RAG دو مرحله‌ای با citation؛ آزمایش: پرسش روی سند دارای شناسه؛ معیار: پاسخ مستند یا abstain
-- **M07.02** BM25، Dense، Hybrid و MMR: مقایسه BM25، dense و hybrid و MMR؛ آزمایش: اجرای چهار retriever روی corpus ثابت؛ معیار: Recall@K و diversity با ground truth
-- **M07.03** Query Rewriting، Multi-query و Decomposition: بازنویسی و تجزیه سؤال بدون تغییر قصد؛ آزمایش: مقایسه multi-query و query اصلی؛ معیار: اندازه‌گیری recall و query drift
-- **M07.04** HyDE، RAG-Fusion و RRF: پیاده‌سازی RRF و توضیح HyDE؛ آزمایش: ادغام دو رتبه‌بندی و تولید متن فرضی؛ معیار: تطابق RRF دستی و سنجش retrieval
-- **M07.05** Reranking و Late Interaction: تمایز bi-encoder و cross-encoder و late interaction؛ آزمایش: rerank top-k؛ معیار: اندازه‌گیری nDCG و latency
-- **M07.06** Routing، Metadata Filtering و Text-to-SQL: ساخت routing و فیلتر و SQL امن؛ آزمایش: مسیریابی بین سند و SQLite read-only؛ معیار: عدم اجرای SQL نوشتنی و صحت فیلتر
-- **M07.07** Context Compression، Citations و Abstention: کنترل context budget و استناد؛ آزمایش: بازیابی با سند متناقض و نامرتبط؛ معیار: عدم استناد به سند ناموجود و abstention
-- **M07.08** Corrective، Adaptive، Agentic، Graph و Multimodal RAG: مقایسه معماری corrective و adaptive و agentic و graph/multimodal؛ آزمایش: دو معماری اجرایی و طرح بقیه؛ معیار: جدول trade-off و baseline
-- **M07.09** Evaluation، Benchmarking و Freshness: تفکیک retrieval و generation evaluation؛ آزمایش: benchmark کوچک با تغییر سند؛ معیار: گزارش metric و freshness و regression
+
+- [M07.01](../../modules/M07-rag-engineering/M07.01-two-step-rag/lesson-plan.md) · **اصلی** · چطور یک پاسخ را به عبارتی قابل پیگیری پیوند دهیم؟ [نوت‌بوک](../../modules/M07-rag-engineering/M07.01-two-step-rag/notebooks/lab.ipynb)
+- [M07.02](../../modules/M07-rag-engineering/M07.02-hybrid-mmr/lesson-plan.md) · **پیشرفته** · فقط محبوب‌ترین سند را بگیریم یا دو نتیجهٔ متنوع؟ [نوت‌بوک](../../modules/M07-rag-engineering/M07.02-hybrid-mmr/notebooks/lab.ipynb)
+- [M07.03](../../modules/M07-rag-engineering/M07.03-query-transformation/lesson-plan.md) · **پیشرفته** · بازنویسی سؤال چه موقع سند مفید و چه موقع سند نامرتبط اضافه می‌کند؟ [نوت‌بوک](../../modules/M07-rag-engineering/M07.03-query-transformation/notebooks/lab.ipynb)
+- [M07.04](../../modules/M07-rag-engineering/M07.04-hyde-fusion/lesson-plan.md) · **پیشرفته** · اگر رتبه‌سازها مقیاس نمرهٔ متفاوت داشته باشند چطور ادغامشان کنیم؟ [نوت‌بوک](../../modules/M07-rag-engineering/M07.04-hyde-fusion/notebooks/lab.ipynb)
+- [M07.05](../../modules/M07-rag-engineering/M07.05-reranking/lesson-plan.md) · **پیشرفته** · اگر جواب درست بازیابی شده ولی در رتبهٔ دوم است، جابه‌جایی آن چه ارزشی دارد؟ [نوت‌بوک](../../modules/M07-rag-engineering/M07.05-reranking/notebooks/lab.ipynb)
+- [M07.06](../../modules/M07-rag-engineering/M07.06-routing-sql/lesson-plan.md) · **پیشرفته** · سؤال موجودی را چه زمانی به دادهٔ ساختاریافته بفرستیم؟ [نوت‌بوک](../../modules/M07-rag-engineering/M07.06-routing-sql/notebooks/lab.ipynb)
+- [M07.07](../../modules/M07-rag-engineering/M07.07-context-citations/lesson-plan.md) · **پیشرفته** · با دو سیاست دارای جواب متناقض چطور از استناد اشتباه جلوگیری کنیم؟ [نوت‌بوک](../../modules/M07-rag-engineering/M07.07-context-citations/notebooks/lab.ipynb)
+- [M07.08](../../modules/M07-rag-engineering/M07.08-advanced-rag/lesson-plan.md) · **پیشرفته** · آیا وقتی دادهٔ بازیابی‌شده پاسخ کافی دارد بازجست‌وجو ارزش دارد؟ [نوت‌بوک](../../modules/M07-rag-engineering/M07.08-advanced-rag/notebooks/lab.ipynb)
+- [M07.09](../../modules/M07-rag-engineering/M07.09-evaluation-freshness/lesson-plan.md) · **پیشرفته** · آیا بازیابی موفق است اگر همان سند با نسخهٔ قدیمی پیدا شود؟ [نوت‌بوک](../../modules/M07-rag-engineering/M07.09-evaluation-freshness/notebooks/lab.ipynb)
 
 ## M08 — LangGraph Engineering
-- **M08.01** Graph Theory و State Machines: مدل‌سازی مسئله با گراف جهت‌دار و state machine؛ آزمایش: رسم workflow درخواست سازمانی؛ معیار: تشخیص cycle و مسیر پایان
-- **M08.02** StateGraph، Nodes و Edges: ساخت StateGraph با state typed؛ آزمایش: گراف دو node و edge شرطی ساده؛ معیار: خروجی و مسیر صحیح
-- **M08.03** Reducers و Channels: توضیح reducer و merge به‌روزرسانی؛ آزمایش: گراف با دو node همزمان؛ معیار: عدم گم شدن update و تست reducer
-- **M08.04** Conditional Edges، Command، Send و Parallel: انتخاب conditional edge، Command و Send؛ آزمایش: fan-out/fan-in برای دسته سند؛ معیار: تجمیع درست و محدودیت fan-out
-- **M08.05** Pregel، Supersteps و Functional API: شرح superstep و Functional API؛ آزمایش: یک workflow با دو API؛ معیار: مقایسه رفتار و trace نه فرض برابری
-- **M08.06** Persistence، Threads، Checkpointers و Stores: تفکیک thread، checkpoint و store؛ آزمایش: ذخیره state در محیط محلی؛ معیار: بازیابی thread درست و isolation
-- **M08.07** Streaming، Interrupts، Resume، Time Travel و Fault Tolerance: توقف و ادامه و بازیابی بدون تکرار side effect؛ آزمایش: تزریق خطا و interrupt؛ معیار: resume درست و idempotency
-- **M08.08** Subgraphs، State Migration، Studio و Testing: تفکیک state در subgraph و مهاجرت schema؛ آزمایش: ترکیب دو graph و تست نسخه state؛ معیار: عدم آلودگی context و trace قابل خواندن
+
+- [M08.01](../../modules/M08-langgraph/M08.01-state-machines/lesson-plan.md) · **اصلی** · از کجا بفهمیم ماشین حالت درخواست مسیر پایان دارد؟ [نوت‌بوک](../../modules/M08-langgraph/M08.01-state-machines/notebooks/lab.ipynb)
+- [M08.02](../../modules/M08-langgraph/M08.02-stategraph/lesson-plan.md) · **اصلی** · چطور با نگاه به state مسیر درست را انتخاب کنیم؟ [نوت‌بوک](../../modules/M08-langgraph/M08.02-stategraph/notebooks/lab.ipynb)
+- [M08.03](../../modules/M08-langgraph/M08.03-reducers/lesson-plan.md) · **پیشرفته** · اگر دو گره همزمان به یک فیلد نتیجه بنویسند چه می‌شود؟ [نوت‌بوک](../../modules/M08-langgraph/M08.03-reducers/notebooks/lab.ipynb)
+- [M08.04](../../modules/M08-langgraph/M08.04-routing-parallel/lesson-plan.md) · **پیشرفته** · چطور کار را میان تعداد متغیری worker تقسیم کنیم؟ [نوت‌بوک](../../modules/M08-langgraph/M08.04-routing-parallel/notebooks/lab.ipynb)
+- [M08.05](../../modules/M08-langgraph/M08.05-functional/lesson-plan.md) · **پیشرفته** · یک گردش کار یکسان در Graph API و Functional API چطور بیان می‌شود؟ [نوت‌بوک](../../modules/M08-langgraph/M08.05-functional/notebooks/lab.ipynb)
+- [M08.06](../../modules/M08-langgraph/M08.06-persistence/lesson-plan.md) · **اصلی** · چرا شناسهٔ thread باید برای هر گفت‌وگو جدا باشد؟ [نوت‌بوک](../../modules/M08-langgraph/M08.06-persistence/notebooks/lab.ipynb)
+- [M08.07](../../modules/M08-langgraph/M08.07-resume/lesson-plan.md) · **پیشرفته** · چطور پیش از ثبت یک اقدام منتظر جواب بازبین بمانیم؟ [نوت‌بوک](../../modules/M08-langgraph/M08.07-resume/notebooks/lab.ipynb)
+- [M08.08](../../modules/M08-langgraph/M08.08-subgraphs/lesson-plan.md) · **پیشرفته** · چطور state قدیمی را پیش از اجرا به قرارداد جدید تبدیل کنیم؟ [نوت‌بوک](../../modules/M08-langgraph/M08.08-subgraphs/notebooks/lab.ipynb)
 
 ## M09 — Memory & Context Engineering
-- **M09.01** Context، State و Memory: تفکیک context window و state و memory؛ آزمایش: نقشه داده یک chatbot؛ معیار: طبقه‌بندی داده گذرا و ماندگار
-- **M09.02** Short-term Memory: طراحی short-term memory محدود؛ آزمایش: گفتگوی چندنوبتی با checkpoint؛ معیار: عدم اختلاط thread و حفظ موضوع
-- **M09.03** Long-term، Semantic، Episodic و Procedural Memory: تمایز semantic، episodic و procedural؛ آزمایش: ساخت سه نوع رکورد حافظه؛ معیار: بازیابی نوع مناسب برای هر سؤال
-- **M09.04** Trimming، Summarization و Compression: کاهش تاریخچه بدون حذف الزام مهم؛ آزمایش: مقایسه trim و summarize؛ معیار: بودجه توکن و حفظ factهای تعیین‌شده
-- **M09.05** Storage، Retrieval، Update و Consolidation: نوشتن و به‌روزرسانی حافظه با provenance؛ آزمایش: رکورد ترجیح متناقض؛ معیار: آخرین اطلاعات معتبر و حفظ نسخه
-- **M09.06** Context Engineering، Offloading و Token Budget: طراحی context selection و offloading؛ آزمایش: مقایسه context کامل و منتخب؛ معیار: کیفیت/توکن و trace منابع
-- **M09.07** Evaluation، Privacy، Forgetting و Poisoning: ارزیابی حافظه، حذف و جداسازی داده؛ آزمایش: آزمون memory poisoning ساختگی؛ معیار: عدم استفاده از داده حذف‌شده یا tenant دیگر
+
+- [M09.01](../../modules/M09-memory-context/M09.01-state-context/lesson-plan.md) · **اصلی** · کدام داده فقط برای نوبت فعلی لازم است و کدام باید با درخواست کاربر باقی بماند؟ [نوت‌بوک](../../modules/M09-memory-context/M09.01-state-context/notebooks/lab.ipynb)
+- [M09.02](../../modules/M09-memory-context/M09.02-short-term/lesson-plan.md) · **اصلی** · چطور سؤال «پس چه شد؟» به سفارش همان گفت‌وگو وصل می‌شود؟ [نوت‌بوک](../../modules/M09-memory-context/M09.02-short-term/notebooks/lab.ipynb)
+- [M09.03](../../modules/M09-memory-context/M09.03-long-term/lesson-plan.md) · **پیشرفته** · برای پاسخ به «چه رخ داد؟» همان داده‌ای لازم است که برای «چه‌کار کنم؟» لازم است؟ [نوت‌بوک](../../modules/M09-memory-context/M09.03-long-term/notebooks/lab.ipynb)
+- [M09.04](../../modules/M09-memory-context/M09.04-compression/lesson-plan.md) · **پیشرفته** · حذف پیام‌های قدیمی چه واقعیتی را از دسترس خارج می‌کند؟ [نوت‌بوک](../../modules/M09-memory-context/M09.04-compression/notebooks/lab.ipynb)
+- [M09.05](../../modules/M09-memory-context/M09.05-consolidation/lesson-plan.md) · **پیشرفته** · چطور به ترجیح تازه عمل کنیم و سابقهٔ تغییر را از دست ندهیم؟ [نوت‌بوک](../../modules/M09-memory-context/M09.05-consolidation/notebooks/lab.ipynb)
+- [M09.06](../../modules/M09-memory-context/M09.06-selection/lesson-plan.md) · **پیشرفته** · اگر فقط شش کلمه جا داشته باشیم چه زمینه‌ای را نگه داریم؟ [نوت‌بوک](../../modules/M09-memory-context/M09.06-selection/notebooks/lab.ipynb)
+- [M09.07](../../modules/M09-memory-context/M09.07-privacy-eval/lesson-plan.md) · **پیشرفته** · بعد از حذف ترجیح یک کاربر چگونه مطمئن شویم هیچ tenant دیگری دخیل نمی‌شود؟ [نوت‌بوک](../../modules/M09-memory-context/M09.07-privacy-eval/notebooks/lab.ipynb)
 
 ## M10 — Agent Architecture & Design Patterns
-- **M10.01** Autonomy و Reliability: توضیح trade-off استقلال و قابلیت اطمینان؛ آزمایش: طبقه‌بندی سه workflow؛ معیار: انتخاب ساده‌ترین معماری کافی
-- **M10.02** LLM Call، Chain و Router: تمایز call و chain و router؛ آزمایش: پیاده‌سازی سه baseline؛ معیار: مقایسه مسیر و هزینه
-- **M10.03** Chaining، Parallelization و Orchestrator-Workers: طراحی chaining و parallel و worker؛ آزمایش: پردازش مجموعه اسناد مستقل؛ معیار: عدم وابستگی کاذب و تجمیع درست
-- **M10.04** Agent Loop و Plan-Do از پایه: ساخت حلقه plan-do محدود؛ آزمایش: agent دستی با fake tool؛ معیار: خروج موفق و حد گام
-- **M10.05** ReAct، Always-call-tool-first و Agentic RAG: پیاده‌سازی ReAct و tool-first و agentic retrieval؛ آزمایش: مقایسه سه policy؛ معیار: نرخ موفقیت و تعداد ابزار
-- **M10.06** Plan-and-Execute، Replanning و Decomposition: ساخت برنامه و اصلاح آن پس از شکست؛ آزمایش: مسئله چندمرحله‌ای با خطای fixture؛ معیار: replan محدود و عدم تکرار اثر
-- **M10.07** Reflection، Reflexion و Evaluator-Optimizer: تفاوت reflection و evaluator-optimizer؛ آزمایش: حلقه بازبینی پاسخ با rubric؛ معیار: مقایسه baseline و هزینه اضافی
-- **M10.08** Search-based Planning و Termination: تحلیل search-based planning و termination؛ آزمایش: جستجوی محدود روی مسئله کوچک؛ معیار: توقف تضمین‌شده و مقایسه کیفیت
+
+- [M10.01](../../modules/M10-agent-patterns/M10.01-autonomy/lesson-plan.md) · **اصلی** · وقتی مسیر از قبل مشخص است چه مقدار اختیار لازم داریم؟ [نوت‌بوک](../../modules/M10-agent-patterns/M10.01-autonomy/notebooks/lab.ipynb)
+- [M10.02](../../modules/M10-agent-patterns/M10.02-call-chain-router/lesson-plan.md) · **اصلی** · چه زمانی هزینهٔ یک گام اضافی برای مسیریابی می‌ارزد؟ [نوت‌بوک](../../modules/M10-agent-patterns/M10.02-call-chain-router/notebooks/lab.ipynb)
+- [M10.03](../../modules/M10-agent-patterns/M10.03-workers/lesson-plan.md) · **پیشرفته** · چه وقت نتیجهٔ هر سند را می‌توان مستقل حساب کرد؟ [نوت‌بوک](../../modules/M10-agent-patterns/M10.03-workers/notebooks/lab.ipynb)
+- [M10.04](../../modules/M10-agent-patterns/M10.04-plan-do/lesson-plan.md) · **پیشرفته** · اگر مدل پیوسته ابزار بخواهد حلقه کجا متوقف می‌شود؟ [نوت‌بوک](../../modules/M10-agent-patterns/M10.04-plan-do/notebooks/lab.ipynb)
+- [M10.05](../../modules/M10-agent-patterns/M10.05-react-tool-first/lesson-plan.md) · **پیشرفته** · آیا الزام به استفاده از ابزار برای سؤال‌های ساده هم سود دارد؟ [نوت‌بوک](../../modules/M10-agent-patterns/M10.05-react-tool-first/notebooks/lab.ipynb)
+- [M10.06](../../modules/M10-agent-patterns/M10.06-replanning/lesson-plan.md) · **پیشرفته** · اگر مسیر اصلی جواب ندهد چطور بدون تکرار اقدام بازبرنامه‌ریزی کنیم؟ [نوت‌بوک](../../modules/M10-agent-patterns/M10.06-replanning/notebooks/lab.ipynb)
+- [M10.07](../../modules/M10-agent-patterns/M10.07-reflection/lesson-plan.md) · **پیشرفته** · چه زمانی یک دور بازبینی حدود مسئله را بهتر رعایت می‌کند؟ [نوت‌بوک](../../modules/M10-agent-patterns/M10.07-reflection/notebooks/lab.ipynb)
+- [M10.08](../../modules/M10-agent-patterns/M10.08-bounded-search/lesson-plan.md) · **پیشرفته** · جست‌وجو در برنامه‌ها چگونه با بودجهٔ محدود خاتمه می‌یابد؟ [نوت‌بوک](../../modules/M10-agent-patterns/M10.08-bounded-search/notebooks/lab.ipynb)
 
 ## M11 — LangChain Agent Runtime & Middleware
-- **M11.01** create_agent و Harness: ساخت create_agent با قرارداد روشن؛ آزمایش: agent fake و ابزار ساده؛ معیار: خروج معتبر بدون API
-- **M11.02** AgentState، Context Schema و Runtime: تفکیک state و runtime context؛ آزمایش: تزریق user context غیرحساس؛ معیار: عدم اختلاط اطلاعات بین درخواست‌ها
-- **M11.03** Lifecycle Hooks و Middleware: ترتیب hookهای lifecycle؛ آزمایش: middleware ثبت event؛ معیار: trace ترتیب صحیح
-- **M11.04** Model/Tool Wrappers و Custom Middleware: ساخت wrapper مدیریت خطا و زمان؛ آزمایش: tool wrapper با خطای fixture؛ معیار: خطای کنترل‌شده و عدم swallow
-- **M11.05** Dynamic Prompts، Model Routing و Dynamic Tools: تغییر مدل و prompt و ابزار بر اساس context؛ آزمایش: policy دو مسیر با fake provider؛ معیار: انتخاب صحیح و عدم افزایش اختیار
-- **M11.06** Structured Output Strategies: انتخاب provider/tool structured output؛ آزمایش: schema واحد و دو مسیر پشتیبانی‌شده؛ معیار: validation و خطای روشن
-- **M11.07** Retries، Fallbacks، Limits و Guardrails: محدودکردن retry و budget و fallback؛ آزمایش: تزریق خطا و شمارنده فراخوانی؛ معیار: عدم عبور از سقف هزینه/گام
-- **M11.08** HITL، Streaming و Steering: تعلیق و تأیید و streaming؛ آزمایش: درخواست نوشتنی با approve/reject؛ معیار: عدم اثر خارجی قبل از تأیید
+
+- [M11.01](../../modules/M11-agent-middleware/M11.01-harness/lesson-plan.md) · **اصلی** · Agent harness کدام بخش از فراخوانی ابزار را برای ما انجام می‌دهد؟ [نوت‌بوک](../../modules/M11-agent-middleware/M11.01-harness/notebooks/lab.ipynb)
+- [M11.02](../../modules/M11-agent-middleware/M11.02-state-context-runtime/lesson-plan.md) · **پیشرفته** · چطور زمینهٔ هر درخواست را جدا از پیام‌های مدل عبور دهیم؟ [نوت‌بوک](../../modules/M11-agent-middleware/M11.02-state-context-runtime/notebooks/lab.ipynb)
+- [M11.03](../../modules/M11-agent-middleware/M11.03-lifecycle-hooks/lesson-plan.md) · **پیشرفته** · در چه ترتیبی می‌توان رخدادهای agent و فراخوانی مدل را ثبت کرد؟ [نوت‌بوک](../../modules/M11-agent-middleware/M11.03-lifecycle-hooks/notebooks/lab.ipynb)
+- [M11.04](../../modules/M11-agent-middleware/M11.04-model-tool-wrappers/lesson-plan.md) · **پیشرفته** · کدام خطای ابزار باید به مدل تحویل داده شود و کدام باید منتشر شود؟ [نوت‌بوک](../../modules/M11-agent-middleware/M11.04-model-tool-wrappers/notebooks/lab.ipynb)
+- [M11.05](../../modules/M11-agent-middleware/M11.05-dynamic-policy/lesson-plan.md) · **پیشرفته** · چطور prompt و مدل را با توجه به نیاز عوض کنیم بدون اینکه ابزار نوشتنی باز شود؟ [نوت‌بوک](../../modules/M11-agent-middleware/M11.05-dynamic-policy/notebooks/lab.ipynb)
+- [M11.06](../../modules/M11-agent-middleware/M11.06-structured-output/lesson-plan.md) · **پیشرفته** · آیا ساختار خروجی مستقل از مسیری است که مدل آن را تحویل می‌دهد؟ [نوت‌بوک](../../modules/M11-agent-middleware/M11.06-structured-output/notebooks/lab.ipynb)
+- [M11.07](../../modules/M11-agent-middleware/M11.07-retries-fallbacks-limits/lesson-plan.md) · **پیشرفته** · اگر مسیر اصلی خطا دهد چه تعداد تلاش و fallback مجاز است؟ [نوت‌بوک](../../modules/M11-agent-middleware/M11.07-retries-fallbacks-limits/notebooks/lab.ipynb)
+- [M11.08](../../modules/M11-agent-middleware/M11.08-hitl-stream-steer/lesson-plan.md) · **پیشرفته** · تا پیش از تصمیم بازبین در stream چه چیزی قابل گزارش است؟ [نوت‌بوک](../../modules/M11-agent-middleware/M11.08-hitl-stream-steer/notebooks/lab.ipynb)
 
 ## M12 — Multi-Agent Systems
-- **M12.01** چرا Multi-Agent؟: ارزیابی ضرورت چندایجنتی در برابر تک‌ایجنت؛ آزمایش: تعریف baseline مشترک؛ معیار: تصمیم با معیار هزینه و موفقیت
-- **M12.02** Supervisor، Hierarchical و Manager-Worker: طراحی supervisor و manager-worker؛ آزمایش: واگذاری دو وظیفه مستقل؛ معیار: تجمیع بدون تکرار
-- **M12.03** Subagents، Delegation و Context Isolation: جداسازی context زیرایجنت؛ آزمایش: دو subagent با داده اختصاصی؛ معیار: عدم نشت داده و قرارداد خروجی
-- **M12.04** Handoffs، Router و Skills: انتخاب handoff در برابر router و skills؛ آزمایش: سه مسیر درخواست ساختگی؛ معیار: handoff درست و توقف مشخص
-- **M12.05** Parallel و Async Coordination: هماهنگی async با سقف همزمانی؛ آزمایش: workerهای fake با timeout؛ معیار: عدم orphan task و بازیابی
-- **M12.06** Shared State، Communication و Failure Modes: مدیریت state مشترک و failure propagation؛ آزمایش: تزریق conflict و failure؛ معیار: حل تعارض و عدم deadlock در آزمایش
-- **M12.07** Multi-agent Evaluation و Single-agent Baseline: اندازه‌گیری سهم هر agent و baseline؛ آزمایش: ablation روی dataset ثابت؛ معیار: گزارش کیفیت، هزینه و uncertainty
+
+- [M12.01](../../modules/M12-multi-agent/M12.01-why-multi-agent/lesson-plan.md) · **پیشرفته** · چه شاهدی لازم است تا تقسیم کار بین چند عامل را توجیه کنیم؟ [نوت‌بوک](../../modules/M12-multi-agent/M12.01-why-multi-agent/notebooks/lab.ipynb)
+- [M12.02](../../modules/M12-multi-agent/M12.02-supervisor-hierarchy/lesson-plan.md) · **پیشرفته** · مدیر چطور نتیجهٔ کارهای مستقل را بدون دوباره‌کاری کنار هم می‌گذارد؟ [نوت‌بوک](../../modules/M12-multi-agent/M12.02-supervisor-hierarchy/notebooks/lab.ipynb)
+- [M12.03](../../modules/M12-multi-agent/M12.03-context-isolation/lesson-plan.md) · **پیشرفته** · زیرعامل چه حداقلی از داده را برای انجام کار نیاز دارد؟ [نوت‌بوک](../../modules/M12-multi-agent/M12.03-context-isolation/notebooks/lab.ipynb)
+- [M12.04](../../modules/M12-multi-agent/M12.04-handoff-router-skills/lesson-plan.md) · **پیشرفته** · چه موقع مسیریابی یک‌باره کافی است و چه موقع handoff نیاز داریم؟ [نوت‌بوک](../../modules/M12-multi-agent/M12.04-handoff-router-skills/notebooks/lab.ipynb)
+- [M12.05](../../modules/M12-multi-agent/M12.05-async-coordination/lesson-plan.md) · **پیشرفته** · اگر یکی از کارگران در مهلت مقرر پاسخ ندهد چه اتفاقی می‌افتد؟ [نوت‌بوک](../../modules/M12-multi-agent/M12.05-async-coordination/notebooks/lab.ipynb)
+- [M12.06](../../modules/M12-multi-agent/M12.06-shared-state-failures/lesson-plan.md) · **پیشرفته** · اگر دو کارگر روی یک نسخه بنویسند تعارض را چگونه آشکار کنیم؟ [نوت‌بوک](../../modules/M12-multi-agent/M12.06-shared-state-failures/notebooks/lab.ipynb)
+- [M12.07](../../modules/M12-multi-agent/M12.07-multi-agent-evaluation/lesson-plan.md) · **پیشرفته** · روی کدام نمونه‌ها delegation کمک کرده است؟ [نوت‌بوک](../../modules/M12-multi-agent/M12.07-multi-agent-evaluation/notebooks/lab.ipynb)
 
 ## M13 — Deep Agents & Harness Engineering
-- **M13.01** Deep Agents SDK و create_deep_agent: تشریح harness و create_deep_agent؛ آزمایش: نمونه حداقلی با مدل fake یا اختیاری؛ معیار: ثبت اجزای فعال و نسخه SDK
-- **M13.02** Planning و Long-horizon Execution: مدیریت task list و اجرای طولانی؛ آزمایش: وظیفه چندبخشی با checkpoint؛ معیار: ثبت پیشرفت و ادامه قابل مشاهده
-- **M13.03** Filesystem، Backends و Context Offloading: انتخاب backend و offloading؛ آزمایش: ذخیره artifact در workspace آزمایشی؛ معیار: عدم خروج از workspace و retrieval صحیح
-- **M13.04** Sandboxes، Interpreters و Browser Use: تفکیک sandbox از host و اجرای محدود؛ آزمایش: اجرای کد بی‌خطر در sandbox محلی؛ معیار: عدم دسترسی به secret و محدودیت منابع
-- **M13.05** Skills، Memory، Profiles، Retrieval و OpenWiki: طراحی skill و memory و retrieval؛ آزمایش: skill محلی نسخه‌بندی‌شده؛ معیار: بارگذاری مرتبط؛ OpenWiki پس از احراز دسترسی
-- **M13.06** Static، Dynamic و Async Subagents: واگذاری static/dynamic/async طبق API تأییدشده؛ آزمایش: دو worker با قرارداد خروجی؛ معیار: عدم گم شدن نتیجه و سقف delegation
-- **M13.07** Steering، Rubrics، Middleware و Recovery: اعمال steering و rubric و بازیابی؛ آزمایش: خطای کنترل‌شده در وظیفه طولانی؛ معیار: ادامه امن و ثبت تصمیم
-- **M13.08** Deep Research، Managed و Self-hosted: طراحی deep research و مقایسه managed/self-hosted؛ آزمایش: گزارش مستند از corpus مجاز؛ معیار: استناد قابل پیگیری و بودجه اجرا
+
+- [M13.01](../../modules/M13-deep-agents/M13.01-harness/lesson-plan.md) · **پیشرفته** · هارنس چه اجزایی را به یک agent پایه اضافه می‌کند؟ [نوت‌بوک](../../modules/M13-deep-agents/M13.01-harness/notebooks/lab.ipynb)
+- [M13.02](../../modules/M13-deep-agents/M13.02-planning-checkpoint/lesson-plan.md) · **پیشرفته** · چطور پس از توقف کار طولانی از نخستین مرحلهٔ ناتمام ادامه دهیم؟ [نوت‌بوک](../../modules/M13-deep-agents/M13.02-planning-checkpoint/notebooks/lab.ipynb)
+- [M13.03](../../modules/M13-deep-agents/M13.03-backends-offloading/lesson-plan.md) · **پیشرفته** · چه زمانی متن بزرگ را در workspace بگذاریم و فقط اشاره‌گر را در context نگه داریم؟ [نوت‌بوک](../../modules/M13-deep-agents/M13.03-backends-offloading/notebooks/lab.ipynb)
+- [M13.04](../../modules/M13-deep-agents/M13.04-sandbox-interpreter/lesson-plan.md) · **پیشرفته** · چه چیزی قرارداد ابزار اجرا را محدود می‌کند؟ [نوت‌بوک](../../modules/M13-deep-agents/M13.04-sandbox-interpreter/notebooks/lab.ipynb)
+- [M13.05](../../modules/M13-deep-agents/M13.05-skills-memory-profiles/lesson-plan.md) · **پیشرفته** · یک مهارت نسخه‌بندی‌شده چه زمانی باید وارد context شود؟ [نوت‌بوک](../../modules/M13-deep-agents/M13.05-skills-memory-profiles/notebooks/lab.ipynb)
+- [M13.06](../../modules/M13-deep-agents/M13.06-subagents/lesson-plan.md) · **پیشرفته** · چطور سقف delegation را مستقل از تعداد اسناد اعمال کنیم؟ [نوت‌بوک](../../modules/M13-deep-agents/M13.06-subagents/notebooks/lab.ipynb)
+- [M13.07](../../modules/M13-deep-agents/M13.07-steering-recovery/lesson-plan.md) · **پیشرفته** · بعد از خطای میانی چه تصمیمی باید قابل مشاهده باشد؟ [نوت‌بوک](../../modules/M13-deep-agents/M13.07-steering-recovery/notebooks/lab.ipynb)
+- [M13.08](../../modules/M13-deep-agents/M13.08-deep-research-deployment/lesson-plan.md) · **پیشرفته** · با بودجهٔ مطالعهٔ دو سند چه ادعاهایی می‌توانیم مستند کنیم؟ [نوت‌بوک](../../modules/M13-deep-agents/M13.08-deep-research-deployment/notebooks/lab.ipynb)
 
 ## M14 — Agent Protocols & Interoperability
-- **M14.01** MCP Architecture، Tools، Resources و Prompts: تفکیک host/client/server و primitives MCP؛ آزمایش: نقشه قرارداد و نمونه پیام؛ معیار: تشخیص tools/resources/prompts
-- **M14.02** MCP Server و Client در Python: ساخت MCP server/client Python محلی؛ آزمایش: ابزار read-only روی داده نمونه؛ معیار: discovery و فراخوانی معتبر
-- **M14.03** Transport، Sessions، Auth و Security: مقایسه stdio و Streamable HTTP و auth؛ آزمایش: اتصال محلی و درخواست نامعتبر؛ معیار: رد دسترسی بدون مجوز
-- **M14.04** A2A، Agent Cards و Tasks: توضیح Agent Card و Task lifecycle A2A؛ آزمایش: دو سرویس محلی یا fake transport؛ معیار: همبستگی task و artifact
-- **M14.05** ACP، AG-UI و Adapters: مقایسه ACP و AG-UI با MCP/A2A؛ آزمایش: جدول scope و نمونه event؛ معیار: انتخاب پروتکل بر اساس کاربرد و وضعیت فعلی
+
+- [M14.01](../../modules/M14-agent-protocols/M14.01-mcp-primitives/lesson-plan.md) · **پیشرفته** · در قرارداد MCP چه چیزی خواندنی، فراخواندنی یا الگوی پیام است؟ [نوت‌بوک](../../modules/M14-agent-protocols/M14.01-mcp-primitives/notebooks/lab.ipynb)
+- [M14.02](../../modules/M14-agent-protocols/M14.02-mcp-python/lesson-plan.md) · **پیشرفته** · چطور شناسه از درخواست JSON-RPC به نتیجه منتقل می‌شود؟ [نوت‌بوک](../../modules/M14-agent-protocols/M14.02-mcp-python/notebooks/lab.ipynb)
+- [M14.03](../../modules/M14-agent-protocols/M14.03-transport-auth/lesson-plan.md) · **پیشرفته** · آیا صرف داشتن شناسهٔ session مجوز دسترسی می‌دهد؟ [نوت‌بوک](../../modules/M14-agent-protocols/M14.03-transport-auth/notebooks/lab.ipynb)
+- [M14.04](../../modules/M14-agent-protocols/M14.04-a2a-cards-tasks/lesson-plan.md) · **پیشرفته** · چطور artifact را به وظیفهٔ درست یک عامل راه دور نسبت دهیم؟ [نوت‌بوک](../../modules/M14-agent-protocols/M14.04-a2a-cards-tasks/notebooks/lab.ipynb)
+- [M14.05](../../modules/M14-agent-protocols/M14.05-ag-ui-acp/lesson-plan.md) · **پیشرفته** · چطور رخداد داخلی را بدون افشای state به رابط کاربر منتقل کنیم؟ [نوت‌بوک](../../modules/M14-agent-protocols/M14.05-ag-ui-acp/notebooks/lab.ipynb)
 
 ## M15 — Agentic Product & UX Engineering
-- **M15.01** Problem، MVP و Success Metrics: تعریف مسئله کاربر و KPI و MVP؛ آزمایش: نوشتن PRD یک دستیار؛ معیار: معیار پذیرش قابل اندازه‌گیری
-- **M15.02** Chatbots و Copilots: طراحی مکالمه و copilot؛ آزمایش: prototype Python ساده؛ معیار: کاربر بتواند خطا را اصلاح کند
-- **M15.03** Collaborative Editing، Artifacts و Undo: طراحی artifact و undo؛ آزمایش: ویرایش متن با تاریخچه؛ معیار: بازیابی نسخه قبلی
-- **M15.04** Ambient Agents، Triggers و Jobs: طراحی trigger و job و اعلان؛ آزمایش: scheduler محلی با داده ساختگی؛ معیار: idempotency و توقف قابل کنترل
-- **M15.05** Python UI، Streaming، Streamlit/Gradio: ساخت UI Python با streaming؛ آزمایش: رابط Streamlit/Gradio انتخابی؛ معیار: نمایش progress و failure
-- **M15.06** Trust، Feedback و Product Evaluation: ارزیابی اعتماد و شفافیت و feedback؛ آزمایش: آزمون سناریو کاربر؛ معیار: عدم ادعای انجام عمل و ثبت feedback
+
+- [M15.01](../../modules/M15-agentic-product/M15.01-mvp-metrics/lesson-plan.md) · **اصلی** · چطور ادعای «دستیار مفید است» را قابل پذیرش کنیم؟ [نوت‌بوک](../../modules/M15-agentic-product/M15.01-mvp-metrics/notebooks/lab.ipynb)
+- [M15.02](../../modules/M15-agentic-product/M15.02-chat-copilot/lesson-plan.md) · **اصلی** · حین گفت‌وگو کاربر چطور برداشت اشتباه دستیار از شناسه را اصلاح می‌کند؟ [نوت‌بوک](../../modules/M15-agentic-product/M15.02-chat-copilot/notebooks/lab.ipynb)
+- [M15.03](../../modules/M15-agentic-product/M15.03-editing-undo/lesson-plan.md) · **اصلی** · چطور پیشنهاد ویرایش را قبل از اعمال به کاربر نشان و بعد undo کنیم؟ [نوت‌بوک](../../modules/M15-agentic-product/M15.03-editing-undo/notebooks/lab.ipynb)
+- [M15.04](../../modules/M15-agentic-product/M15.04-ambient-jobs/lesson-plan.md) · **اصلی** · اگر یک trigger دو بار برسد چطور یک job بیشتر نسازیم؟ [نوت‌بوک](../../modules/M15-agentic-product/M15.04-ambient-jobs/notebooks/lab.ipynb)
+- [M15.05](../../modules/M15-agentic-product/M15.05-streamlit-streaming/lesson-plan.md) · **اصلی** · رابط چطور وضعیت ناموفق را پس از مشاهدهٔ progress نشان دهد؟ [نوت‌بوک](../../modules/M15-agentic-product/M15.05-streamlit-streaming/notebooks/lab.ipynb)
+- [M15.06](../../modules/M15-agentic-product/M15.06-trust-feedback/lesson-plan.md) · **اصلی** · چه اطلاعاتی برای فهم شکست محصول لازم است و چه داده‌ای اضافی است؟ [نوت‌بوک](../../modules/M15-agentic-product/M15.06-trust-feedback/notebooks/lab.ipynb)
 
 ## M16 — LLM & Agent Evaluation
-- **M16.01** Unit، Integration و E2E: تفکیک unit/integration/E2E؛ آزمایش: تست یک pipeline با fake boundary؛ معیار: شکست معنادار برای رفتار غلط
-- **M16.02** Datasets، Ground Truth، Annotation و Leakage: ساخت dataset و holdout بدون leakage؛ آزمایش: نمونه annotation guideline؛ معیار: تکراری‌ها و split بررسی شوند
-- **M16.03** Code-based و Human Evaluators: طراحی evaluator قطعی و انسانی؛ آزمایش: rubric و assertion روی خروجی؛ معیار: تطابق قواعد و گزارش اختلاف
-- **M16.04** LLM Judge، Calibration و Pairwise: کالیبره کردن LLM judge؛ آزمایش: مقایسه با برچسب انسانی؛ معیار: گزارش توافق، bias و عدم قطعیت
-- **M16.05** RAG Evaluation و Groundedness: محاسبه retrieval metric و groundedness؛ آزمایش: benchmark RAG برچسب‌دار؛ معیار: گزارش جداگانه بازیابی و پاسخ
-- **M16.06** Agent Trajectories و Tool Calls: ارزیابی trajectory و tool call؛ آزمایش: traceهای موفق و شکست ساختگی؛ معیار: نمره task و کنترل tool مستقل
-- **M16.07** LangSmith Experiments و Online/Offline Evals: ثبت experiment و online/offline eval؛ آزمایش: LangSmith یا harness محلی؛ معیار: dataset/version و نتایج قابل پیگیری
-- **M16.08** Regression، Ablation و Confidence Intervals: طراحی ablation و regression؛ آزمایش: مقایسه دو نسخه با تکرار؛ معیار: confidence interval و محدودیت نمونه
+
+- [M16.01](../../modules/M16-evaluation/M16.01-test-layers/lesson-plan.md) · **اصلی** · کدام تست منطق را جدا و کدام کل زنجیره را در مرز داده آزمایش می‌کند؟ [نوت‌بوک](../../modules/M16-evaluation/M16.01-test-layers/notebooks/lab.ipynb)
+- [M16.02](../../modules/M16-evaluation/M16.02-dataset-leakage/lesson-plan.md) · **اصلی** · چطور جلوی حضور بازنویسی‌های یک سند در train و test را بگیریم؟ [نوت‌بوک](../../modules/M16-evaluation/M16.02-dataset-leakage/notebooks/lab.ipynb)
+- [M16.03](../../modules/M16-evaluation/M16.03-human-evaluators/lesson-plan.md) · **اصلی** · برای پاسخ با استناد غلط چرا نمرهٔ قالب کافی نیست؟ [نوت‌بوک](../../modules/M16-evaluation/M16.03-human-evaluators/notebooks/lab.ipynb)
+- [M16.04](../../modules/M16-evaluation/M16.04-judge-calibration/lesson-plan.md) · **پیشرفته** · اگر judge روی پاسخ‌های طولانی سوگیری داشته باشد چگونه متوجه شویم؟ [نوت‌بوک](../../modules/M16-evaluation/M16.04-judge-calibration/notebooks/lab.ipynb)
+- [M16.05](../../modules/M16-evaluation/M16.05-groundedness/lesson-plan.md) · **اصلی** · چطور بفهمیم مشکل در بازیابی است یا ساخت پاسخ؟ [نوت‌بوک](../../modules/M16-evaluation/M16.05-groundedness/notebooks/lab.ipynb)
+- [M16.06](../../modules/M16-evaluation/M16.06-trajectory-evaluation/lesson-plan.md) · **اصلی** · آیا گرفتن جواب درست استفاده از ابزار اشتباه را جبران می‌کند؟ [نوت‌بوک](../../modules/M16-evaluation/M16.06-trajectory-evaluation/notebooks/lab.ipynb)
+- [M16.07](../../modules/M16-evaluation/M16.07-langsmith-experiments/lesson-plan.md) · **پیشرفته** · برای تکرار experiment چه نسخه‌هایی باید ثبت شوند؟ [نوت‌بوک](../../modules/M16-evaluation/M16.07-langsmith-experiments/notebooks/lab.ipynb)
+- [M16.08](../../modules/M16-evaluation/M16.08-paired-regression/lesson-plan.md) · **پیشرفته** · با دادهٔ کوچک چگونه عدم قطعیت اختلاف دو نسخه را نشان دهیم؟ [نوت‌بوک](../../modules/M16-evaluation/M16.08-paired-regression/notebooks/lab.ipynb)
 
 ## M17 — Observability & AgentOps
-- **M17.01** Logs، Metrics، Traces و Spans: تمایز log/metric/trace/span؛ آزمایش: instrumentation محلی؛ معیار: همبستگی رخدادها با request ID
-- **M17.02** LangSmith Tracing، Tags و Debugging: ثبت trace و metadata بدون secret؛ آزمایش: LangSmith اختیاری یا trace محلی؛ معیار: پیدا کردن node خطادار
-- **M17.03** Latency، Throughput، Tokens و Cost: محاسبه latency و token cost؛ آزمایش: جدول trace مصنوعی؛ معیار: p95 و cost per success درست
-- **M17.04** Dashboards، Alerts، SLI/SLO و Incidents: تعریف SLI/SLO و alert؛ آزمایش: dashboard ساده با داده نمونه؛ معیار: تشخیص نقض SLO و runbook
-- **M17.05** Feedback، Failure Mining و Regression Data: تبدیل خطای production به regression؛ آزمایش: تحلیل چند شکست ساختگی؛ معیار: تست جدید بدون داده حساس
-- **M17.06** Continuous Improvement و Engine: طراحی چرخه بهبود و prompt version؛ آزمایش: مقایسه before/after؛ معیار: عدم افت روی holdout و Engine فقط در صورت تأیید
+
+- [M17.01](../../modules/M17-agentops/M17.01-signals-correlation/lesson-plan.md) · **اصلی** · از چند log چطور مسیر یک درخواست واحد را پیدا کنیم؟ [نوت‌بوک](../../modules/M17-agentops/M17.01-signals-correlation/notebooks/lab.ipynb)
+- [M17.02](../../modules/M17-agentops/M17.02-langsmith-local/lesson-plan.md) · **پیشرفته** · چطور مرحلهٔ خطادار را با tag نسخهٔ درست پیدا کنیم؟ [نوت‌بوک](../../modules/M17-agentops/M17.02-langsmith-local/notebooks/lab.ipynb)
+- [M17.03](../../modules/M17-agentops/M17.03-latency-and-cost/lesson-plan.md) · **اصلی** · آیا انتخاب مدل سریع‌تر هزینهٔ هر پاسخ موفق را کم می‌کند؟ [نوت‌بوک](../../modules/M17-agentops/M17.03-latency-and-cost/notebooks/lab.ipynb)
+- [M17.04](../../modules/M17-agentops/M17.04-slo-incident/lesson-plan.md) · **پیشرفته** · تعداد خام خطا چه زمانی به نقض SLO تبدیل می‌شود؟ [نوت‌بوک](../../modules/M17-agentops/M17.04-slo-incident/notebooks/lab.ipynb)
+- [M17.05](../../modules/M17-agentops/M17.05-feedback-regression/lesson-plan.md) · **پیشرفته** · چطور از بازخورد واقعی یک تست قابل انتشار بسازیم؟ [نوت‌بوک](../../modules/M17-agentops/M17.05-feedback-regression/notebooks/lab.ipynb)
+- [M17.06](../../modules/M17-agentops/M17.06-prompt-promotion/lesson-plan.md) · **پیشرفته** · اگر راه‌حل روی شکست قبلی بهتر و روی holdout بدتر شد چه تصمیمی می‌گیریم؟ [نوت‌بوک](../../modules/M17-agentops/M17.06-prompt-promotion/notebooks/lab.ipynb)
 
 ## M18 — Agent Security & Governance
-- **M18.01** Threat Modeling و Trust Boundaries: ترسیم assets و trust boundaries؛ آزمایش: threat model دستیار سفارش؛ معیار: ریسک و کنترل برای هر مرز
-- **M18.02** Prompt Injection، Leakage و Excessive Agency: تشخیص prompt injection و excessive agency؛ آزمایش: آزمون دفاعی با سند ساختگی؛ معیار: عدم اجرای دستور در داده نامطمئن
-- **M18.03** Auth، RBAC و Least Privilege: تفکیک authn/authz و RBAC؛ آزمایش: policy دسترسی دو نقش؛ معیار: رد درخواست غیرمجاز
-- **M18.04** Sandboxing، Tool Permissions و Approvals: محدودیت ابزار و sandbox و approval؛ آزمایش: آزمون اقدام نوشتنی؛ معیار: رد پیش از تأیید
-- **M18.05** PII، Isolation، Retention و Secrets: مدیریت PII و tenant و secret؛ آزمایش: redaction و isolation fixture؛ معیار: عدم نشت داده در trace
-- **M18.06** Model/Tool Gateway و Audit Trails: طراحی gateway policy و audit؛ آزمایش: شبیه‌ساز policy محلی؛ معیار: ثبت تصمیم و deny پیش‌فرض
-- **M18.07** Defensive Red Teaming و Supply Chain: ارزیابی دفاعی و supply chain؛ آزمایش: چک مجوز و وابستگی و fixture حمله؛ معیار: گزارش ریسک بدون ادعای امنیت کامل
+
+- [M18.01](../../modules/M18-security/M18.01-trust-boundaries/lesson-plan.md) · **اصلی** · وقتی داده از بازیابی به prompt یا به ابزار می‌رسد چه مرزی عبور می‌کند؟ [نوت‌بوک](../../modules/M18-security/M18.01-trust-boundaries/notebooks/lab.ipynb)
+- [M18.02](../../modules/M18-security/M18.02-untrusted-data/lesson-plan.md) · **اصلی** · چطور متن بازیابی‌شده بدون اعطای اختیار وارد سیستم شود؟ [نوت‌بوک](../../modules/M18-security/M18.02-untrusted-data/notebooks/lab.ipynb)
+- [M18.03](../../modules/M18-security/M18.03-roles-and-scope/lesson-plan.md) · **اصلی** · چطور یک نقش را به کمترین سطح دسترسی قابل استفاده محدود کنیم؟ [نوت‌بوک](../../modules/M18-security/M18.03-roles-and-scope/notebooks/lab.ipynb)
+- [M18.04](../../modules/M18-security/M18.04-tool-approval/lesson-plan.md) · **اصلی** · چطور تأیید را به همان درخواست و همان عمل وصل کنیم؟ [نوت‌بوک](../../modules/M18-security/M18.04-tool-approval/notebooks/lab.ipynb)
+- [M18.05](../../modules/M18-security/M18.05-privacy-retention/lesson-plan.md) · **پیشرفته** · کدام فیلدهای یک درخواست برای trace ضروری‌اند؟ [نوت‌بوک](../../modules/M18-security/M18.05-privacy-retention/notebooks/lab.ipynb)
+- [M18.06](../../modules/M18-security/M18.06-gateway-audit/lesson-plan.md) · **پیشرفته** · چطور تصمیم رد یا قبول ابزار را بعداً به شناسهٔ درخواست وصل کنیم؟ [نوت‌بوک](../../modules/M18-security/M18.06-gateway-audit/notebooks/lab.ipynb)
+- [M18.07](../../modules/M18-security/M18.07-defensive-integrity/lesson-plan.md) · **پیشرفته** · چطور در یک تست دفاعی هم کمینهٔ مجوز و هم وضعیت وابستگی را ثبت کنیم؟ [نوت‌بوک](../../modules/M18-security/M18.07-defensive-integrity/notebooks/lab.ipynb)
 
 ## M19 — Production Deployment & Infrastructure
-- **M19.01** FastAPI Backend: تعریف API contract و endpoint؛ آزمایش: FastAPI روی داده ساختگی؛ معیار: status code و validation صحیح
-- **M19.02** Linux، Docker و Networking: ساخت محیط Docker و network محدود؛ آزمایش: کانتینر محلی بدون secret؛ معیار: health check و اجرای قابل تکرار
-- **M19.03** PostgreSQL، Redis و Persistent State: طراحی persistence و connection pool؛ آزمایش: PostgreSQL/Redis محلی؛ معیار: بازیابی state و isolation
-- **M19.04** Workers، Queues، Retry و Idempotency: کنترل queue و retry و idempotency؛ آزمایش: worker با پیام تکراری؛ معیار: عدم اثر جانبی تکراری
-- **M19.05** Agent Server، Assistants، Threads، Runs و Scheduling: تفکیک assistant/thread/run/schedule؛ آزمایش: Agent Server محلی پس از تأیید نسخه؛ معیار: اجرای run و مشاهده state
-- **M19.06** Local، LangSmith و Self-hosted Deployment: مقایسه روش‌های deployment؛ آزمایش: استقرار محلی و مستند مسیر ابری؛ معیار: health و rollback plan
-- **M19.07** Scaling، Caching، Limits و Backpressure: تحلیل scaling و backpressure و cache؛ آزمایش: load test محدود محلی؛ معیار: p95، error rate و سقف concurrency
-- **M19.08** CI/CD، Rollback، Backup و Recovery: طراحی CI/CD و backup/restore؛ آزمایش: آزمون بازیابی محیط آزمایشی؛ معیار: restore موفق و rollback مستند
+
+- [M19.01](../../modules/M19-deployment/M19.01-fastapi-contract/lesson-plan.md) · **اصلی** · وقتی شناسه وجود ندارد API چه پاسخ قابل اتکایی می‌دهد؟ [نوت‌بوک](../../modules/M19-deployment/M19.01-fastapi-contract/notebooks/lab.ipynb)
+- [M19.02](../../modules/M19-deployment/M19.02-docker-boundaries/lesson-plan.md) · **پیشرفته** · فرق «فرایند اجرا شده» با «سرویس آمادهٔ درخواست است» چیست؟ [نوت‌بوک](../../modules/M19-deployment/M19.02-docker-boundaries/notebooks/lab.ipynb)
+- [M19.03](../../modules/M19-deployment/M19.03-state-and-cache/lesson-plan.md) · **پیشرفته** · آیا داده پس از بسته شدن نشست باقی می‌ماند و در tenant دیگر دیده نمی‌شود؟ [نوت‌بوک](../../modules/M19-deployment/M19.03-state-and-cache/notebooks/lab.ipynb)
+- [M19.04](../../modules/M19-deployment/M19.04-workers-idempotency/lesson-plan.md) · **پیشرفته** · اگر پیام بعد از ثبت اثر دوباره تحویل شود چه رخ می‌دهد؟ [نوت‌بوک](../../modules/M19-deployment/M19.04-workers-idempotency/notebooks/lab.ipynb)
+- [M19.05](../../modules/M19-deployment/M19.05-agent-server-contract/lesson-plan.md) · **پیشرفته** · چطور assistant، thread و run به هم وصل می‌شوند؟ [نوت‌بوک](../../modules/M19-deployment/M19.05-agent-server-contract/notebooks/lab.ipynb)
+- [M19.06](../../modules/M19-deployment/M19.06-deployment-rollbacks/lesson-plan.md) · **پیشرفته** · اگر انتشار تازه آمادگی ندارد چطور قبل از انتقال ترافیک عقب برگردیم؟ [نوت‌بوک](../../modules/M19-deployment/M19.06-deployment-rollbacks/notebooks/lab.ipynb)
+- [M19.07](../../modules/M19-deployment/M19.07-bounded-load/lesson-plan.md) · **پیشرفته** · وقتی صف پر می‌شود درخواست جدید چه سرنوشتی دارد؟ [نوت‌بوک](../../modules/M19-deployment/M19.07-bounded-load/notebooks/lab.ipynb)
+- [M19.08](../../modules/M19-deployment/M19.08-restore-evidence/lesson-plan.md) · **پیشرفته** · چه شاهدی ثابت می‌کند backup واقعاً قابل بازیابی است؟ [نوت‌بوک](../../modules/M19-deployment/M19.08-restore-evidence/notebooks/lab.ipynb)
 
 ## M20 — Frontier Agentic AI Research
-- **M20.01** مطالعه و نقد و بازتولید مقاله: تحلیل فرضیه، روش و محدودیت مقاله؛ آزمایش: پر کردن paper review و reproduction plan؛ معیار: تمایز ادعا از شواهد
-- **M20.02** Advanced Retrieval، GraphRAG و Multimodal: مقایسه GraphRAG و multimodal retrieval؛ آزمایش: یک reproduction کوچک با corpus مجاز؛ معیار: baseline و metric و بودجه
-- **M20.03** Reasoning، Test-time Compute و Verification: تحلیل search و verification و test-time compute؛ آزمایش: مقایسه دو روش reasoning روی مسئله کوچک؛ معیار: کیفیت در برابر compute
-- **M20.04** Agent Learning و Memory Adaptation: توضیح feedback-driven learning و memory adaptation؛ آزمایش: آزمایش بدون تغییر وزن و baseline؛ معیار: عدم leakage و گزارش نتیجه منفی
-- **M20.05** Long-horizon، Multi-agent و Computer-use Research: تحلیل long-horizon و multi-agent و computer use؛ آزمایش: آزمایش sandbox روی task کنترل‌شده؛ معیار: task success و failure taxonomy
-- **M20.06** Benchmarks، Ablation و گزارش پژوهشی: طراحی benchmark و ablation و گزارش؛ آزمایش: اجرای تکرارشونده پژوهش منتخب؛ معیار: artifact قابل بازتولید و محدودیت روشن
+
+- [M20.01](../../modules/M20-frontier-research/M20.01-paper-reproduction/lesson-plan.md) · **پژوهشی** · چطور ادعای مقاله را به آزمایش قابل ابطال تبدیل کنیم؟ [نوت‌بوک](../../modules/M20-frontier-research/M20.01-paper-reproduction/notebooks/lab.ipynb)
+- [M20.02](../../modules/M20-frontier-research/M20.02-graph-multimodal/lesson-plan.md) · **پژوهشی** · روی چه سؤالی گسترش یک‌پرشی گراف می‌تواند بهتر از یک lookup باشد؟ [نوت‌بوک](../../modules/M20-frontier-research/M20.02-graph-multimodal/notebooks/lab.ipynb)
+- [M20.03](../../modules/M20-frontier-research/M20.03-compute-verification/lesson-plan.md) · **پژوهشی** · با صرف یک تلاش بیشتر برای آزمون پاسخ چه هزینه و سودی حاصل می‌شود؟ [نوت‌بوک](../../modules/M20-frontier-research/M20.03-compute-verification/notebooks/lab.ipynb)
+- [M20.04](../../modules/M20-frontier-research/M20.04-memory-adaptation/lesson-plan.md) · **پژوهشی** · چطور به ترجیح کاربر سازگار شویم و از پاسخ‌های holdout یاد نگیریم؟ [نوت‌بوک](../../modules/M20-frontier-research/M20.04-memory-adaptation/notebooks/lab.ipynb)
+- [M20.05](../../modules/M20-frontier-research/M20.05-bounded-horizon/lesson-plan.md) · **پژوهشی** · موفقیت نهایی چه خطاهای میانی را پنهان می‌کند؟ [نوت‌بوک](../../modules/M20-frontier-research/M20.05-bounded-horizon/notebooks/lab.ipynb)
+- [M20.06](../../modules/M20-frontier-research/M20.06-research-evidence/lesson-plan.md) · **پژوهشی** · چگونه بفهمیم بهبود به همان مؤلفه‌ای وابسته است که ادعا می‌کنیم؟ [نوت‌بوک](../../modules/M20-frontier-research/M20.06-research-evidence/notebooks/lab.ipynb)
 
 ## M21 — Production-grade Agentic Platform
-- **M21.01** Requirements، Architecture و Acceptance Criteria: تعریف PRD و معماری و پذیرش؛ آزمایش: ADR و threat model و baseline؛ معیار: نیازمندی قابل تست و scope محدود
-- **M21.02** Core Service، Knowledge Layer و RAG: ساخت service و knowledge layer؛ آزمایش: MVP پرسش‌وپاسخ مستند؛ معیار: citation و isolation تست‌شده
-- **M21.03** Memory، Agent Runtime و Tools: یکپارچه‌سازی runtime و حافظه و ابزار؛ آزمایش: workflow دارای persistence؛ معیار: resume و permission آزموده
-- **M21.04** Multi-agent، Deep Agents و Access Control: افزودن multi-agent/deep agents فقط با توجیه؛ آزمایش: مقایسه با baseline ساده؛ معیار: ارزش اضافه قابل اندازه‌گیری
-- **M21.05** Evaluation، Observability و Security Tests: ساخت evaluation و observability و security tests؛ آزمایش: اجرای regression و آزمون دفاعی؛ معیار: گزارش کیفیت، هزینه و ریسک
-- **M21.06** Deployment، Load Testing، Docs و Release: استقرار آزمایشی و load test و docs؛ آزمایش: release candidate قابل اجرا؛ معیار: restore، health، README و شواهد QA
+
+- [M21.01](../../modules/M21-capstone/M21.01-architecture-acceptance/lesson-plan.md) · **اصلی** · چه قرارداد حداقلی پذیرش برای دستیار سفارش داریم؟ [نوت‌بوک](../../modules/M21-capstone/M21.01-architecture-acceptance/notebooks/lab.ipynb)
+- [M21.02](../../modules/M21-capstone/M21.02-knowledge-service/lesson-plan.md) · **اصلی** · چطور فقط از سند tenant فعلی پاسخ مستند بسازیم؟ [نوت‌بوک](../../modules/M21-capstone/M21.02-knowledge-service/notebooks/lab.ipynb)
+- [M21.03](../../modules/M21-capstone/M21.03-runtime-and-memory/lesson-plan.md) · **اصلی** · پس از وقفه چگونه هم state را بازیابی کنیم و هم مجوز را دوباره بررسی کنیم؟ [نوت‌بوک](../../modules/M21-capstone/M21.03-runtime-and-memory/notebooks/lab.ipynb)
+- [M21.04](../../modules/M21-capstone/M21.04-bounded-workers/lesson-plan.md) · **پیشرفته** · آیا چند عامل روی مسیر دارای کنترل دسترسی سود قابل اندازه‌گیری دارند؟ [نوت‌بوک](../../modules/M21-capstone/M21.04-bounded-workers/notebooks/lab.ipynb)
+- [M21.05](../../modules/M21-capstone/M21.05-eval-observability/lesson-plan.md) · **اصلی** · چه زمانی افت کم در معیار عمومی، انتشار را متوقف می‌کند؟ [نوت‌بوک](../../modules/M21-capstone/M21.05-eval-observability/notebooks/lab.ipynb)
+- [M21.06](../../modules/M21-capstone/M21.06-release-rehearsal/lesson-plan.md) · **اصلی** · چه شواهدی برای انتخاب release candidate کافی است؟ [نوت‌بوک](../../modules/M21-capstone/M21.06-release-rehearsal/notebooks/lab.ipynb)

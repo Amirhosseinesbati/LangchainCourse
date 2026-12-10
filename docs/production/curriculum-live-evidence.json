@@ -1,0 +1,88 @@
+{
+  "started_utc": "2026-12-10T15:16:41.151445+00:00",
+  "tested_commit": "f6d6b1e04eb97c45607c337f5c6604c9e800d191",
+  "branch": "course/curriculum-notebook-refactor",
+  "pull_request": 3,
+  "provider": "AvalAI",
+  "endpoint": "https://api.avalai.ir/v1",
+  "chat_model": "gpt-4.1-mini",
+  "embedding_model": "text-embedding-3-small",
+  "sdk": {
+    "openai": "3.63.0",
+    "langchain-openai": "1.6.6"
+  },
+  "max_http_attempts": 7,
+  "minimum_gap_seconds": 65,
+  "automatic_retries": 0,
+  "prior_chat_smoke": {
+    "status": "verified",
+    "requests": 1,
+    "elapsed_seconds": 1.13,
+    "included_in_current_run": false
+  },
+  "checks": [
+    {
+      "check": "async_batch_prompt_pair",
+      "notebook": "modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb",
+      "notebook_sha256": "9e08fef5fee9a6ee6fa0ad2e9ef44fc9cb5f5e6ec39c7dac6215bf899495c46a",
+      "request_cap": 2,
+      "correct_by_prompt": {
+        "v1": 1,
+        "v2": 1
+      },
+      "cases": 1,
+      "execution": "M03.06 prompt pair and label, using ChatOpenAI.abatch (M04.07 scope) with max_concurrency=1",
+      "prompt_sha256": {
+        "v1": "10393f7ee0618f0f5a239a23ce1e1b14d167b64cc032b5cbf4d0ad8fad2f5f52",
+        "v2": "b93941dd2f13491181ba0ffb085141008ae0f5d14197c4467b3701578f92bacb"
+      },
+      "status": "verified",
+      "attempted_requests": 2,
+      "elapsed_seconds_including_pacing": 66.53
+    },
+    {
+      "check": "grounded_rag",
+      "notebook": "modules/M07-rag-engineering/M07.01-two-step-rag/notebooks/lab.ipynb",
+      "notebook_sha256": "9158e67c01c72e2a7e8394cc8275dbc0254d049421b0d212f4efa3b4306b731d",
+      "request_cap": 1,
+      "return_duration_and_source_match": true,
+      "citations_validated_by_notebook": true,
+      "no_evidence_abstention": true,
+      "execution": "M07.01 notebook retrieval, schema, validator and c9 with an instrumented client",
+      "status": "verified",
+      "attempted_requests": 1,
+      "elapsed_seconds_including_pacing": 64.83
+    },
+    {
+      "check": "autonomous_multiround_tool_loop",
+      "notebook": "modules/M05-tools-integrations/M05.04-manual-loop/notebooks/lab.ipynb",
+      "notebook_sha256": "a19fbbb4b4dd6429e4390c532ec298b674898b369995e2f37b4e1a931594494d",
+      "request_cap": 3,
+      "loop_status": "completed",
+      "distinct_expected_tool_rounds": true,
+      "verified_fixture_values": false,
+      "executed_tool_count": 2,
+      "execution": "M05.04 tools and loop, with a sequential prompt and a three-round cap",
+      "status": "assertion_failed",
+      "attempted_requests": 3,
+      "elapsed_seconds_including_pacing": 194.86
+    },
+    {
+      "check": "batched_embeddings_retrieval_comparison",
+      "notebook": "modules/M06-indexing/M06.04-embedding-models/notebooks/lab.ipynb",
+      "notebook_sha256": "b9ee509a3571259931ca1bea44b1dc93421c56ad1b03cffd968f5c788f33bafc",
+      "request_cap": 1,
+      "inputs": 10,
+      "dimensions": 1536,
+      "labeled_queries": 4,
+      "sparse_recall_at_3": 0.625,
+      "dense_recall_at_3": 0.875,
+      "execution": "M06.04 headings, fixture, ranking, and metric. Corpus and query embeddings sent in one batch.",
+      "status": "verified",
+      "attempted_requests": 1,
+      "elapsed_seconds_including_pacing": 64.64
+    }
+  ],
+  "http_attempts": 7,
+  "finished_utc": "2026-12-10T15:23:12.123410+00:00"
+}

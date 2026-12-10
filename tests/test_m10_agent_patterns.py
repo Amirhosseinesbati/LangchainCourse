@@ -25,8 +25,8 @@ class AgentPatternsTests(unittest.TestCase):
                 parts=["".join(c["source"]) for c in nb["cells"] if c["cell_type"]=="code"
                        and "skip-execution" not in c["metadata"].get("tags",[])]
                 with TemporaryDirectory() as work:
-                    actual=subprocess.run([sys.executable,"-I","-c","\n\n".join(parts)+"\nassert offline_checks_passed\n"],
-                                         cwd=work,capture_output=True,text=True,timeout=35)
+                    actual=subprocess.run([sys.executable,"-I","-X","utf8","-c","\n\n".join(parts)+"\nassert offline_checks_passed\n"],
+                                         cwd=work,capture_output=True,encoding="utf-8",timeout=35)
                 self.assertEqual(actual.returncode,0,actual.stderr)
 
     def test_equal_fixtures_and_bounded_cost(self):

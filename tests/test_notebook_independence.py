@@ -6,6 +6,37 @@ import unittest
 
 
 class NotebookIndependenceTests(unittest.TestCase):
+    def test_curriculum_and_lesson_notebooks_agree(self):
+        root = Path(__file__).resolve().parents[1]
+
+        def units(relative_path):
+            data = json.loads((root / relative_path).read_text(encoding="utf-8"))
+            return {unit["id"]: unit for module in data["modules"] for unit in module["units"]}
+
+        curriculum = units("docs/curriculum.yaml")
+        planned = units("docs/detailed-plans/lesson-plans.json")
+        self.assertEqual(len(curriculum), 149)
+        self.assertEqual(curriculum.keys(), planned.keys())
+        actual = {
+            path.relative_to(root).as_posix()
+            for path in (root / "modules").glob("M*/M*.*/notebooks/lab.ipynb")
+        }
+        self.assertEqual(len(actual), 149)
+        self.assertEqual(actual, {unit["notebook"] for unit in curriculum.values()})
+        for unit_id, lesson in planned.items():
+            with self.subTest(unit=unit_id):
+                entry = curriculum[unit_id]
+                for field in ("notebook", "track", "prerequisites"):
+                    self.assertEqual(lesson[field], entry[field])
+                self.assertIn(lesson["track"], {"core", "advanced", "research"})
+                path = root / lesson["notebook"]
+                self.assertTrue(path.parent.parent.name.startswith(unit_id + "-"))
+                for prerequisite in lesson["prerequisites"]:
+                    self.assertIn(prerequisite, planned)
+                    self.assertLess(prerequisite, unit_id)
+                    if lesson["track"] == "core":
+                        self.assertEqual(planned[prerequisite]["track"], "core")
+
     def test_existing_lesson_notebooks_are_independent(self):
         root=Path(__file__).resolve().parents[1]
         paths=sorted((root/"modules").glob("M*/M*.*/notebooks/*.ipynb"))
