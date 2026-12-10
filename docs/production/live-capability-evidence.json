@@ -1,0 +1,641 @@
+{
+  "date": "2026-12-04",
+  "baseline_sha": "aff69d19fa42a95e55d986a5673cd2325889d086",
+  "connectivity": [
+    {
+      "endpoint": "https://api.avalai.ir/v1/models",
+      "method": "HEAD, unauthenticated",
+      "status": 401
+    },
+    {
+      "endpoint": "https://api.avalapis.ir/v1/models",
+      "method": "HEAD, unauthenticated",
+      "status": "TIMEOUT"
+    },
+    {
+      "endpoint": "https://api.avalai.org/v1/models",
+      "method": "HEAD, unauthenticated",
+      "status": 401
+    }
+  ],
+  "initial_budget_usd": 1,
+  "initial_request_limit": 7,
+  "paid_model_requests": null,
+  "blocked_reason": "All six initial instructor probes now have a successful result. Independent notebook/project experiments require a separate request budget and private local execution.",
+  "expected_capabilities": [
+    {
+      "test": "chat completions",
+      "status": "VERIFIED",
+      "evidence": "probe_results[0]",
+      "scope": "Basic response correctness for the reported model and endpoint"
+    },
+    {
+      "test": "responses",
+      "status": "VERIFIED",
+      "evidence": "probe_results[1]",
+      "scope": "Response completed and expected text matched."
+    },
+    {
+      "test": "strict structured output",
+      "status": "VERIFIED",
+      "evidence": "probe_results[2]",
+      "scope": "Strict JSON schema and expected count matched."
+    },
+    {
+      "test": "streaming",
+      "status": "VERIFIED",
+      "evidence": "probe_results[3]",
+      "scope": "Stream completed with the expected text."
+    },
+    {
+      "test": "vision",
+      "status": "VERIFIED",
+      "evidence": "probe_results[6]",
+      "scope": "Identified the taller bar in the actual PNG sent in this basic image probe."
+    },
+    {
+      "test": "async/batch",
+      "status": "BLOCKED"
+    },
+    {
+      "test": "tool execution",
+      "status": "VERIFIED",
+      "evidence": "probe_results[7]",
+      "scope": "Forced tool choice returned the expected read_stock call. The local read was executed, and the model returned the correct quantity after receiving its result."
+    },
+    {
+      "test": "autonomous tool selection",
+      "status": "BLOCKED"
+    },
+    {
+      "test": "multi-turn tool loop",
+      "status": "BLOCKED",
+      "evidence": "probe_results[7]",
+      "scope": "One forced request/result round trip passed. Independent autonomous multi-round lesson execution is still required."
+    },
+    {
+      "test": "comparative experiments",
+      "status": "BLOCKED"
+    }
+  ],
+  "notebook_cells": [
+    {
+      "unit": "M03.01",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.01-direct-api/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.01",
+      "cell_id": "example-1",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.01-direct-api/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.01",
+      "cell_id": "chat-inspect",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.01-direct-api/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.01",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.01-direct-api/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.01",
+      "cell_id": "responses-inspect",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.01-direct-api/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.01",
+      "cell_id": "cleanup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.01-direct-api/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.02",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.02-messages-trust/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.02",
+      "cell_id": "example-1",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.02-messages-trust/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.02",
+      "cell_id": "cleanup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.02-messages-trust/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.03",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.03-few-shot/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.03",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.03-few-shot/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.03",
+      "cell_id": "cleanup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.03-few-shot/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.04",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.04-decomposition/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.04",
+      "cell_id": "example-1",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.04-decomposition/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.04",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.04-decomposition/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.04",
+      "cell_id": "cleanup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.04-decomposition/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.05",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.05-structured-output/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.05",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.05-structured-output/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.05",
+      "cell_id": "cleanup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.05-structured-output/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.06",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.06",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.06",
+      "cell_id": "example-3",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb",
+      "reason": "Report-only cell requires completed live predictions. Empty-state reporting was checked locally."
+    },
+    {
+      "unit": "M03.06",
+      "cell_id": "cleanup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.06-prompt-evaluation/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.07",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.07-model-selection/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.07",
+      "cell_id": "example-1",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.07-model-selection/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M03.07",
+      "cell_id": "cleanup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M03-prompt-engineering/M03.07-model-selection/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.01",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.01-ecosystem-agent/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.01",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.01-ecosystem-agent/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.01",
+      "cell_id": "example-3",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.01-ecosystem-agent/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.02",
+      "cell_id": "create-model",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.02-chat-models/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.02",
+      "cell_id": "first-request",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.02-chat-models/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.02",
+      "cell_id": "inspect",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.02-chat-models/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.02",
+      "cell_id": "factory",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.02-chat-models/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.02",
+      "cell_id": "experiment",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.02-chat-models/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.03",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.03-messages-content/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.03",
+      "cell_id": "example-1",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.03-messages-content/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.03",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.03-messages-content/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.04",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.04-prompts-parsers/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.04",
+      "cell_id": "example-1",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.04-prompts-parsers/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.04",
+      "cell_id": "example-3",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.04-prompts-parsers/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.06",
+      "cell_id": "real-setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.06-lcel-composition/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.06",
+      "cell_id": "real-lab",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.06-lcel-composition/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.07",
+      "cell_id": "real-setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.07-execution-resilience/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M04.07",
+      "cell_id": "real-lab",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M04-langchain-core/M04.07-execution-resilience/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.01",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.01-calling-execution/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.01",
+      "cell_id": "example-1",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.01-calling-execution/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.01",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.01-calling-execution/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.02",
+      "cell_id": "real-setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.02-typed-tool/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.02",
+      "cell_id": "real-lab",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.02-typed-tool/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.03",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.03-schema-toolmessage/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.03",
+      "cell_id": "example-1",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.03-schema-toolmessage/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.03",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.03-schema-toolmessage/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.04",
+      "cell_id": "setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.04-manual-loop/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.04",
+      "cell_id": "example-2",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.04-manual-loop/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.05",
+      "cell_id": "web-live",
+      "provider": "Public Python documentation",
+      "status": "FAIL",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.05-integrations/notebooks/lab.ipynb",
+      "reason": "Direct HTTPX GET failed during the TLS handshake after the existing ten-second timeout. No credential, proxy-policy change, or TLS bypass.",
+      "endpoint": "https://docs.python.org/3/library/sqlite3.html"
+    },
+    {
+      "unit": "M05.06",
+      "cell_id": "real-setup",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.06-dynamic-permissions/notebooks/lab.ipynb"
+    },
+    {
+      "unit": "M05.06",
+      "cell_id": "real-lab",
+      "provider": "AvalAI",
+      "status": "BLOCKED",
+      "evidence": "https://github.com/Amirhosseinesbati/LangchainCourse/blob/aff69d19fa42a95e55d986a5673cd2325889d086/modules/M05-tools-integrations/M05.06-dynamic-permissions/notebooks/lab.ipynb"
+    }
+  ],
+  "project_experiments": [
+    {
+      "project": "promptbench",
+      "status": "BLOCKED"
+    },
+    {
+      "project": "structura_ai",
+      "status": "BLOCKED"
+    },
+    {
+      "project": "toolpilot",
+      "status": "BLOCKED"
+    }
+  ],
+  "candidate_source_sha": "abf2c50b50623e1017c0e50879b05ec8d1c57de4",
+  "candidate_model_hint": "gpt-4.1-mini passed all six instructor probes on the reported endpoint. The tool probe uses forced selection.",
+  "candidate_base_url": "https://api.avalai.ir/v1",
+  "credential_status": "Entered privately by the owner at the interactive probe. No credential was shared with the agent or written to course evidence.",
+  "sdk_from_tested_lock": {
+    "openai": "3.63.0",
+    "langchain": "1.4.2",
+    "langchain-openai": "1.6.6",
+    "httpx": "0.28.1"
+  },
+  "probe_results": [
+    {
+      "check": "chat",
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "route": "/chat/completions",
+      "sdk": "3.63.0",
+      "date": "2026-12-04T16:36:49.996263+00:00",
+      "status": "verified",
+      "seconds": 11.584,
+      "output_token_limit": 120,
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks chat"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "responses",
+      "route": "/responses",
+      "date": "2026-12-04T16:38:23.349453+00:00",
+      "seconds": 3.01,
+      "status": "verified"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "schema",
+      "route": "/chat/completions",
+      "date": "2026-12-04T16:38:26.358576+00:00",
+      "seconds": 1.152,
+      "status": "verified"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "stream",
+      "route": "/chat/completions",
+      "date": "2026-12-04T16:38:27.516741+00:00",
+      "seconds": 1.029,
+      "status": "verified"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "tools",
+      "route": "/chat/completions",
+      "date": "2026-12-04T16:38:28.544721+00:00",
+      "seconds": 0.191,
+      "status": "attempted_failed",
+      "error_type": "RateLimitError",
+      "http_status": 429
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "sdk": "3.63.0",
+      "evidence_origin": "Owner-provided sanitized output from an interactive Windows PowerShell run of scripts.live_probe --checks responses schema stream tools vision",
+      "output_token_limit": 120,
+      "check": "vision",
+      "route": "/chat/completions",
+      "date": "2026-12-04T16:38:28.731884+00:00",
+      "seconds": 1.952,
+      "status": "attempted_failed",
+      "error_type": "RateLimitError",
+      "http_status": 429
+    },
+    {
+      "check": "vision",
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "route": "/chat/completions",
+      "sdk": "3.63.0",
+      "date": "2026-12-04T17:31:42.967762+00:00",
+      "status": "verified",
+      "seconds": 0.992,
+      "http_attempts": 1,
+      "request_gap_seconds": 65,
+      "output_token_limit": 120,
+      "evidence_origin": "Owner-provided sanitized output from Windows PowerShell using scripts.live_probe --checks vision tools --request-gap-seconds 65 at commit e1f6bae."
+    },
+    {
+      "check": "tools",
+      "model": "gpt-4.1-mini",
+      "endpoint": "https://api.avalai.ir/v1",
+      "route": "/chat/completions",
+      "sdk": "3.63.0",
+      "date": "2026-12-04T17:31:43.965214+00:00",
+      "status": "verified",
+      "seconds": 130.009,
+      "http_attempts": 2,
+      "request_gap_seconds": 65,
+      "output_token_limit": 120,
+      "evidence_origin": "Owner-provided sanitized output from Windows PowerShell using scripts.live_probe --checks vision tools --request-gap-seconds 65 at commit e1f6bae."
+    }
+  ],
+  "request_accounting": {
+    "authorized_initial_request_ceiling": 7,
+    "verified_probe_checks": 6,
+    "failed_probe_checks": 2,
+    "total_http_attempts_min": 9,
+    "total_http_attempts_max": 10,
+    "billed_requests": null,
+    "cost_usd": null,
+    "notes": "The initial tool probe reported one failed outcome for one or two requests. The verified retry made three requests. Tool elapsed time includes the pacing delays. The earlier HTTP 429 responses do not establish cause or billing.",
+    "authorized_followup_request_ceiling": 3
+  },
+  "authorized_retry": {
+    "request_ceiling": 3,
+    "checks": {
+      "vision": 1,
+      "tools": 2
+    },
+    "result": "BOTH_VERIFIED",
+    "stop_on_429": true,
+    "http_attempts": 3,
+    "request_gap_seconds": 65,
+    "results": [
+      "probe_results[6]",
+      "probe_results[7]"
+    ]
+  }
+}

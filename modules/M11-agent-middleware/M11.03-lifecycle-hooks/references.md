@@ -1,0 +1,1 @@
+- [مستند رسمی LangChain](https://docs.langchain.com/oss/python/langchain/middleware/custom)، برای قرارداد API؛ نمونهٔ دوره بر پایهٔ نسخهٔ قفل‌شده آزمایش شده است. تاریخ مرور: ۲۰۲۶/۱۲/۰۴.

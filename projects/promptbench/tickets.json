@@ -1,0 +1,146 @@
+[
+  {
+    "id": "T01",
+    "split": "demo",
+    "text": "پرداخت ناموفق",
+    "label": "billing"
+  },
+  {
+    "id": "T02",
+    "split": "demo",
+    "text": "درخواست بازپرداخت",
+    "label": "billing"
+  },
+  {
+    "id": "T03",
+    "split": "demo",
+    "text": "رمز حساب فراموش شده",
+    "label": "technical"
+  },
+  {
+    "id": "T04",
+    "split": "demo",
+    "text": "نرم‌افزار باز نمی‌شود",
+    "label": "technical"
+  },
+  {
+    "id": "T05",
+    "split": "demo",
+    "text": "آدرس شعبه چیست",
+    "label": "other"
+  },
+  {
+    "id": "T06",
+    "split": "demo",
+    "text": "ساعت کاری فروشگاه",
+    "label": "other"
+  },
+  {
+    "id": "T07",
+    "split": "dev",
+    "text": "هزینه ارسال سفارش",
+    "label": "billing"
+  },
+  {
+    "id": "T08",
+    "split": "dev",
+    "text": "وجه خرید به حسابم برنگشت",
+    "label": "billing"
+  },
+  {
+    "id": "T09",
+    "split": "dev",
+    "text": "خطا هنگام ورود به حساب",
+    "label": "technical"
+  },
+  {
+    "id": "T10",
+    "split": "dev",
+    "text": "صفحه سفید می‌ماند",
+    "label": "technical"
+  },
+  {
+    "id": "T11",
+    "split": "dev",
+    "text": "شماره تماس شعبه مرکزی",
+    "label": "other"
+  },
+  {
+    "id": "T12",
+    "split": "dev",
+    "text": "روز تعطیل باز هستید",
+    "label": "other"
+  },
+  {
+    "id": "T13",
+    "split": "test",
+    "text": "فاکتور مبلغ اشتباه دارد",
+    "label": "billing"
+  },
+  {
+    "id": "T14",
+    "split": "test",
+    "text": "تراکنش برگشت خورد",
+    "label": "billing"
+  },
+  {
+    "id": "T15",
+    "split": "test",
+    "text": "از کارت دوبار پول کم شد",
+    "label": "billing"
+  },
+  {
+    "id": "T16",
+    "split": "test",
+    "text": "هزینه اشتراک را چگونه بدهم",
+    "label": "billing"
+  },
+  {
+    "id": "T17",
+    "split": "test",
+    "text": "رمز جدید کار نمی‌کند",
+    "label": "technical"
+  },
+  {
+    "id": "T18",
+    "split": "test",
+    "text": "برنامه هنگام ذخیره بسته می‌شود",
+    "label": "technical"
+  },
+  {
+    "id": "T19",
+    "split": "test",
+    "text": "خطای اتصال بعد از به‌روزرسانی",
+    "label": "technical"
+  },
+  {
+    "id": "T20",
+    "split": "test",
+    "text": "صفحه بارگذاری نمی‌شود",
+    "label": "technical"
+  },
+  {
+    "id": "T21",
+    "split": "test",
+    "text": "آدرس انبار کجاست",
+    "label": "other"
+  },
+  {
+    "id": "T22",
+    "split": "test",
+    "text": "چه رنگ‌هایی موجود است",
+    "label": "other"
+  },
+  {
+    "id": "T23",
+    "split": "test",
+    "text": "زمان تحویل را اعلام کنید",
+    "label": "other"
+  },
+  {
+    "id": "T24",
+    "split": "test",
+    "text": "ساعت پاسخگویی پشتیبانی",
+    "label": "other"
+  }
+]

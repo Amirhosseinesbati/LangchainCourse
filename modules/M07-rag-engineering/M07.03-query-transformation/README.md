@@ -1,0 +1,9 @@
+# M07.03 — Query Rewriting، Multi-query و Decomposition
+
+وضعیت: پیش‌نویس؛ اجراهای آفلاین و live و رسانه جدا ارزیابی می‌شوند.
+
+تبدیل پرسش را با حفظ قصد کاربر، محدودیت تعداد جست‌وجو و dedup پیاده کنید.
+
+[جزوه](notes.fa.md) · [برنامه درس](lesson-plan.md) · [نوت‌بوک](notebooks/lab.ipynb) · [تمرین](exercises.md) · [راه‌حل](solutions.md) · [راهنمای مدرس](teacher-guide.md) · [منابع](references.md) · [اسلاید منبع](slides/lecture.json)
+
+پیش‌نیاز M05 و M06؛ Python 3.12/3.13 و محیط foundation. مراحل پولی طبق environments/m07/README.md. فایل‌های PDF/PPTX توسط workflow موجود ساخته می‌شوند.

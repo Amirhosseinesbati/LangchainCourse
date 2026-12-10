@@ -1,0 +1,16 @@
+# Direct release candidates verified on PyPI 2026-12-04; transitive lock pending CI.
+-r ../m04/requirements.in
+-r ../notebooks.in
+langchain-community==0.4.2
+langchain-text-splitters==1.2.0
+langchain-postgres==0.0.19
+psycopg[binary]>=3,<4
+pgvector
+pypdf
+reportlab
+numpy
+scikit-learn
+faiss-cpu==1.16.0
+qdrant-client==1.20.0
+Pillow
+matplotlib

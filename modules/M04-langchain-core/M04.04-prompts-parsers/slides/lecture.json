@@ -1,0 +1,80 @@
+{
+  "id": "M04.04",
+  "slides": [
+    {
+      "type": "title",
+      "title": "قالب پرامپت و خروجی قابل استفاده",
+      "body": "ChatPromptTemplate، parser و structured output واقعی را روی مدل سازگار مقایسه کنید.",
+      "tag": "M04.04"
+    },
+    {
+      "type": "flow",
+      "title": "جریان مفهوم",
+      "items": [
+        [
+          "dict",
+          "داده"
+        ],
+        [
+          "PromptValue",
+          "قالب"
+        ],
+        [
+          "AIMessage",
+          "مدل"
+        ],
+        [
+          "Parsed",
+          "خروجی"
+        ]
+      ],
+      "body": "ChatPromptTemplate، parser و structured output واقعی را روی مدل سازگار مقایسه کنید."
+    },
+    {
+      "type": "cards",
+      "title": "نکات کلیدی",
+      "items": [
+        [
+          "Template",
+          "پیام‌ها"
+        ],
+        [
+          "Parser",
+          "بعد از تولید"
+        ],
+        [
+          "Schema",
+          "قید ساختار"
+        ],
+        [
+          "Meaning",
+          "معیار وظیفه"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "پیاده‌سازی اصلی",
+      "code": "structured = model.with_structured_output(\n    Ticket, method='json_schema',\n    strict=True, include_raw=True,\n)\nresult = (structured_prompt | structured).invoke(\n    {'ticket': 'خطای ورود'}\n)",
+      "body": "قطعه منتخب؛ تنظیم مدل و تعریف اجزا در نوت‌بوک مستقل."
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش",
+      "items": [
+        "تیکت پرداخت را جایگزین کنید و خروجی parsed و parsing_error و صحت معنایی را جدا بررسی کنید.",
+        "خروجی واقعی و خطا را جدا ثبت کنید.",
+        "هیچ پاسخ از پیش نوشته جای اجرای مدل نیست."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "مرور",
+      "items": [
+        "اگر parsed وجود دارد، تنها ساختار تأیید شده است؛ برچسب و فوریت با مرجع مستقل سنجیده می‌شوند.",
+        "پیچیدگی را فقط در صورت نیاز اضافه کنید.",
+        "منابع و جزئیات در جزوه."
+      ]
+    }
+  ]
+}

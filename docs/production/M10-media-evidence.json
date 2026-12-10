@@ -1,0 +1,200 @@
+{
+  "design": "editorial-v4",
+  "status": "draft",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M10.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M10-agent-patterns/M10.01-autonomy/notes.fa.md": "9e7012f2258d9e3310a329b46e2625e9c0e67d0359299fc4e49d5f5424a55c93",
+        "modules/M10-agent-patterns/M10.01-autonomy/references.md": "3da7e1fea0d4af54610d0c5ad816266a41cbeb6b2995773610ee920210b50dc8",
+        "modules/M10-agent-patterns/M10.01-autonomy/slides/lecture.json": "ba9784e7e62ca4296d31d1b527bf6e8326422fbd094437ca3cfb78e84feab987"
+      },
+      "files": {
+        "modules/M10-agent-patterns/M10.01-autonomy/notes.fa.pdf": {
+          "sha256": "2bb6073fd8630c41712acf6778dc52f34cc3e8ad486bc8614bc23b69706272cd",
+          "bytes": 80372
+        },
+        "modules/M10-agent-patterns/M10.01-autonomy/slides/lecture.pptx": {
+          "sha256": "f3c4b4157b9256960bdc702680dfdbdba5ffdc492cc967f105cc73565af28d55",
+          "bytes": 34733
+        },
+        "modules/M10-agent-patterns/M10.01-autonomy/slides/lecture.pdf": {
+          "sha256": "bc497bf01abf87d9e69b3e7834612486406a086688d52e2b260f6a997807bfbd",
+          "bytes": 80142
+        }
+      }
+    },
+    {
+      "id": "M10.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M10-agent-patterns/M10.02-call-chain-router/notes.fa.md": "e673211d4789e3ccee5f61861bee5e75bf4a85bd484c8477e45548ee663f09e8",
+        "modules/M10-agent-patterns/M10.02-call-chain-router/references.md": "e63727eafe159cb474c8e337ca3d714d06fbc02289049544bcee3a36a74c2fad",
+        "modules/M10-agent-patterns/M10.02-call-chain-router/slides/lecture.json": "12f94381f7186468eac6386461392f2a5618151a199489c8b1c0accaf06cf60d"
+      },
+      "files": {
+        "modules/M10-agent-patterns/M10.02-call-chain-router/notes.fa.pdf": {
+          "sha256": "098fd94d86e2a879b1e128942ffd3269bb40a166fff492e8c6b15c1e216b80c8",
+          "bytes": 83319
+        },
+        "modules/M10-agent-patterns/M10.02-call-chain-router/slides/lecture.pptx": {
+          "sha256": "8c980d843d2694c54e460fe1d8e28f6f571603dbf1b3ff08651e9907e190f391",
+          "bytes": 34733
+        },
+        "modules/M10-agent-patterns/M10.02-call-chain-router/slides/lecture.pdf": {
+          "sha256": "8a8480f967e6f1aea91ae681e3547397f027cb890bd1b1678d095367c8c26d01",
+          "bytes": 80850
+        }
+      }
+    },
+    {
+      "id": "M10.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M10-agent-patterns/M10.03-workers/notes.fa.md": "984157520b71f5605fe7ebca602239db21128a9d7c7d2928f0aeaeb5f4998ee0",
+        "modules/M10-agent-patterns/M10.03-workers/references.md": "770201cf83d1747cfb6676e556d33ac46db3083e36261c6831bafb3e11659964",
+        "modules/M10-agent-patterns/M10.03-workers/slides/lecture.json": "eed766253eac3ebb3219a41cc152fbf92a67d121854309b762b932c961b412a2"
+      },
+      "files": {
+        "modules/M10-agent-patterns/M10.03-workers/notes.fa.pdf": {
+          "sha256": "25547e7986dc2e0600f6cb908c6e831c24f711436244369da1dd911766636d17",
+          "bytes": 82349
+        },
+        "modules/M10-agent-patterns/M10.03-workers/slides/lecture.pptx": {
+          "sha256": "7ae0136484d4b179e9d995573d99119c633f312649de3ac523425532e03e9b98",
+          "bytes": 34762
+        },
+        "modules/M10-agent-patterns/M10.03-workers/slides/lecture.pdf": {
+          "sha256": "4d2f4e30ce499eb945458b76fae1b49ee2ef7b9e5b09351f307cf5b8da2b07f5",
+          "bytes": 81767
+        }
+      }
+    },
+    {
+      "id": "M10.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M10-agent-patterns/M10.04-plan-do/notes.fa.md": "bbc4c2da14abe5ac017767c3abaa6736a2841a0fc461dbeccfde558512d899fa",
+        "modules/M10-agent-patterns/M10.04-plan-do/references.md": "59ad197bcd9d09d53ff74b657a5d34c50917e9950b3f4fc68ee26fac7deb974c",
+        "modules/M10-agent-patterns/M10.04-plan-do/slides/lecture.json": "ac5410d803259626bf6a18f63b75b5e1c3608123cbaafadd57ddd674d673bbab"
+      },
+      "files": {
+        "modules/M10-agent-patterns/M10.04-plan-do/notes.fa.pdf": {
+          "sha256": "1efef265d6b7b44700b220c5a304d013cab34f65d9061acc88f886f67f07f3d0",
+          "bytes": 79206
+        },
+        "modules/M10-agent-patterns/M10.04-plan-do/slides/lecture.pptx": {
+          "sha256": "0e5903f8c1e68cd39f0e67402bcf83e836f363f8ef26247b98c3622848d355c0",
+          "bytes": 34775
+        },
+        "modules/M10-agent-patterns/M10.04-plan-do/slides/lecture.pdf": {
+          "sha256": "79004d34e825611c066e2ee2ad381c1cc7dd9dcdb327dc223c7840400f964a98",
+          "bytes": 82616
+        }
+      }
+    },
+    {
+      "id": "M10.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M10-agent-patterns/M10.05-react-tool-first/notes.fa.md": "af1dec3b29f243b5df00308e8b4cb54925f0252261f4847826936bccaf318bd4",
+        "modules/M10-agent-patterns/M10.05-react-tool-first/references.md": "cae7b758c107b76ce3c8d6c1c2fe08fad95cf48a3805e3cd104fc680f4dee613",
+        "modules/M10-agent-patterns/M10.05-react-tool-first/slides/lecture.json": "3bc26b078ce50e4b15cfcc3e7d452741db6afbef92edba0248f09668ac1114d5"
+      },
+      "files": {
+        "modules/M10-agent-patterns/M10.05-react-tool-first/notes.fa.pdf": {
+          "sha256": "44207f2e3d916c5a5a9d883cb432704e17356ab200b9b244b2c1f979fd9ea6a0",
+          "bytes": 83585
+        },
+        "modules/M10-agent-patterns/M10.05-react-tool-first/slides/lecture.pptx": {
+          "sha256": "2000a9f836c5c4b8e6cc2d597559b266fae3bc92340943cace5a3715cc341040",
+          "bytes": 34795
+        },
+        "modules/M10-agent-patterns/M10.05-react-tool-first/slides/lecture.pdf": {
+          "sha256": "33303c5bd6f5eefa287ebf116405dfe5e9aad0ec5cc94a1295a3dbda214fbc37",
+          "bytes": 81226
+        }
+      }
+    },
+    {
+      "id": "M10.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M10-agent-patterns/M10.06-replanning/notes.fa.md": "746f73b4d1ffd10c4c0159629a6ed778eb6701bf2f60a08584b15bb6b72344fb",
+        "modules/M10-agent-patterns/M10.06-replanning/references.md": "3da7e1fea0d4af54610d0c5ad816266a41cbeb6b2995773610ee920210b50dc8",
+        "modules/M10-agent-patterns/M10.06-replanning/slides/lecture.json": "9798d8d87fd654e21d97e6f9c5528d8fb856572ad4d3d655eb825b5b7e5aab72"
+      },
+      "files": {
+        "modules/M10-agent-patterns/M10.06-replanning/notes.fa.pdf": {
+          "sha256": "30e2f9a9487db502cba10252f25949d92068023e69adb5db0b383c674cd871c1",
+          "bytes": 80271
+        },
+        "modules/M10-agent-patterns/M10.06-replanning/slides/lecture.pptx": {
+          "sha256": "810058e8f7f808239037d8ac8d9dadad88625d661cd5a727a68e5556572b6862",
+          "bytes": 34779
+        },
+        "modules/M10-agent-patterns/M10.06-replanning/slides/lecture.pdf": {
+          "sha256": "c5ad4b8f570c1a281f788d0498171941d02825368511eeaa7fac087a1b21ba73",
+          "bytes": 81837
+        }
+      }
+    },
+    {
+      "id": "M10.07",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M10-agent-patterns/M10.07-reflection/notes.fa.md": "88403f7eccced49f9649a9f90065b722880fd9f677900326a827f95dfdcd0b4e",
+        "modules/M10-agent-patterns/M10.07-reflection/references.md": "27703b2caa6117bea0d6b61bbc1e283a7e3a6279e0ed482fa2389cd618e2954a",
+        "modules/M10-agent-patterns/M10.07-reflection/slides/lecture.json": "79bf9869bd53a3d807d1c7dc088906920728a477fbd2149d8c270c51ff268fc3"
+      },
+      "files": {
+        "modules/M10-agent-patterns/M10.07-reflection/notes.fa.pdf": {
+          "sha256": "9ca050a9e1f64a00005d041436131191247353644529eb0d8b7ccad6f719871c",
+          "bytes": 86262
+        },
+        "modules/M10-agent-patterns/M10.07-reflection/slides/lecture.pptx": {
+          "sha256": "47fe95dd225dc4d97c2b65734342644d48ea5514f8067b1c909e8c194a0dc689",
+          "bytes": 34760
+        },
+        "modules/M10-agent-patterns/M10.07-reflection/slides/lecture.pdf": {
+          "sha256": "e7f762a6ca1ed7e24e4280b14b723112935b5a39a2b3f2ae83de70c0d9d93a8b",
+          "bytes": 81568
+        }
+      }
+    },
+    {
+      "id": "M10.08",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M10-agent-patterns/M10.08-bounded-search/notes.fa.md": "c4d021dcc28394ad5b0446c2fff910d609db8d8e8d9780b2d7eac562244766e0",
+        "modules/M10-agent-patterns/M10.08-bounded-search/references.md": "1d4ac6fc6e6e7ed0f60dfc3a889e3f9367f2987b2b39250c3f26ca7b3c258cf5",
+        "modules/M10-agent-patterns/M10.08-bounded-search/slides/lecture.json": "6e35c437eecc25bd369431fb771ff0311f1a582948f4446d0db0d9768c8ea975"
+      },
+      "files": {
+        "modules/M10-agent-patterns/M10.08-bounded-search/notes.fa.pdf": {
+          "sha256": "7e7109298e4c5c63bded447bbad5762cbcb4f7939b017dfb80b6ed2e5c18d8ee",
+          "bytes": 83864
+        },
+        "modules/M10-agent-patterns/M10.08-bounded-search/slides/lecture.pptx": {
+          "sha256": "4b3f875ae5a8eb7074ce2834a782b3578062b0db84f744c0f043371b96d213e3",
+          "bytes": 34803
+        },
+        "modules/M10-agent-patterns/M10.08-bounded-search/slides/lecture.pdf": {
+          "sha256": "2af241018304de754d0fe69f28034807e2d7552722c6ed3fc9737d83ac427d9a",
+          "bytes": 83424
+        }
+      }
+    }
+  ],
+  "qa": "All pages rendered and fonts checked, visual contact sheets inspected after correcting text overlap and sparse reference pages; draft."
+}

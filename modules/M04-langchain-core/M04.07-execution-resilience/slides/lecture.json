@@ -1,0 +1,108 @@
+{
+  "id": "M04.07",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Streaming، Async، Batch، Retry و Fallback",
+      "tag": "Stream\n→ Retry\n→ Observe",
+      "body": "قطعه‌های stream را مشاهده کنید و retry و fallback محدود با callback بدون شبکه اجرا کنید."
+    },
+    {
+      "type": "cards",
+      "title": "رفتار اجرا",
+      "items": [
+        [
+          "Stream",
+          "قطعه‌ها"
+        ],
+        [
+          "Async",
+          "انتظار غیرمسدودکننده"
+        ],
+        [
+          "Batch",
+          "چند ورودی"
+        ],
+        [
+          "Callback",
+          "مشاهده رخداد"
+        ]
+      ]
+    },
+    {
+      "type": "flow",
+      "title": "Retry محدود",
+      "items": [
+        [
+          "Call",
+          "تلاش اول"
+        ],
+        [
+          "Timeout",
+          "خطای موقت"
+        ],
+        [
+          "Retry",
+          "تلاش دوم"
+        ],
+        [
+          "Done",
+          "نتیجه یا خطا"
+        ]
+      ],
+      "body": "تکرار تنها عملیات مجاز؛ سقف تلاش مشخص."
+    },
+    {
+      "type": "code",
+      "title": "تلاش مجدد محدود با with_retry",
+      "code": "attempts = []\ndef flaky(_):\n    attempts.append(1)\n    if len(attempts) == 1:\n        raise TimeoutError('test')\n    return 'recovered'\nretrying = RunnableLambda(flaky).with_retry(\n    retry_if_exception_type=(TimeoutError,),\n    stop_after_attempt=2, wait_exponential_jitter=False)",
+      "body": "خطای عمدی محلی برای آموزش retry؛ اجرای stream واقعی جداست."
+    },
+    {
+      "type": "cards",
+      "title": "محدودیت‌های تولید",
+      "items": [
+        [
+          "Budget",
+          "سقف هزینه"
+        ],
+        [
+          "Deadline",
+          "زمان کل"
+        ],
+        [
+          "Idempotency",
+          "اثر تکرار"
+        ],
+        [
+          "Privacy",
+          "trace بدون داده محرمانه"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "Streaming واقعی",
+      "code": "for chunk in model.stream('Explain RAG briefly.'):\n    print(chunk.content, end='', flush=True)",
+      "body": "اجرای واقعی فقط پس از فعال‌سازی آگاهانه؛ نتیجه هنوز تأیید نشده."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "خطای دائمی و خطای validation را از timeout موقت جدا کنید. چرا نباید کل pipeline دارای write را retry کرد؟",
+        "خروجی را با تست مستقل بررسی کنید.",
+        "تفاوت اجرای واقعی کتابخانه و پاسخ ساختگی مدل را توضیح دهید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "Learning LangChain، فصل اول؛ ارجاع در references.md.",
+        "مستندات رسمی LangChain و AvalAI.",
+        "تست SDK آفلاین معادل تست سرویس واقعی نیست."
+      ]
+    }
+  ]
+}

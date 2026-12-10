@@ -1,0 +1,3 @@
+# M05 checkpoint — 2026-12-04
+
+Six draft units, 30 slide sources, six notebooks, 13 standard-library behavior tests and two SDK tests. ToolPilot offline core implemented with synthetic SQLite, allowlisted operations, approval flag from trusted host, atomic successful receipt and bounded scripted loop. No real model, network, file read or production security claim. Book excerpts chapter 6 pp141–151, current official tool/model/middleware and AvalAI function calling, Python SQLite docs reviewed. SDK and notebook CI results must be verified; slide renders require visual inspection. No recording authorized.

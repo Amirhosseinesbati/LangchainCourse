@@ -1,0 +1,63 @@
+{
+  "id": "M05.02",
+  "slides": [
+    {
+      "type": "title",
+      "title": "تعریف ابزار نوع‌دار در پایتون",
+      "tag": "Function\n→ Contract",
+      "body": "ابزار typed خواندنی بسازید و schema و نتیجه اجرای کتابخانه را بررسی کنید."
+    },
+    {
+      "type": "cards",
+      "title": "قرارداد یک ابزار",
+      "items": [
+        [
+          "Name",
+          "نام یکتا"
+        ],
+        [
+          "Description",
+          "شرایط کاربرد"
+        ],
+        [
+          "Schema",
+          "نوع و قید"
+        ],
+        [
+          "Result",
+          "خروجی محدود"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "ابزار typed",
+      "code": "@tool\ndef read_stock(sku: str) -> str:\n    \"\"\"Read the inventory of one SKU.\"\"\"\n    return str(inventory.get(sku, 'not found'))\nprint(read_stock.name, read_stock.args)\nprint(read_stock.invoke({'sku': 'BOOK'}))",
+      "body": "تابع دامنه مستقل از adapter می‌ماند."
+    },
+    {
+      "type": "code",
+      "title": "مدل و انتخاب ابزار",
+      "code": "bound = model.bind_tools([get_stock, read_policy])\nanswer = bound.invoke('Read the returns policy.')\nprint(answer.tool_calls)",
+      "body": "یک درخواست واقعی با انتخاب ابزار؛ هیچ پاسخ مدل از پیش نوشته نشده."
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین و معیار تسلط",
+      "items": [
+        "ابزار read_policy با enum مجاز طراحی کنید؛ چرا path دلخواه مناسب نیست؟",
+        "نتیجه واقعی ابزار را از پیشنهاد مدل جدا کنید.",
+        "محدودیت آزمایش را گزارش کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و جمع‌بندی",
+      "items": [
+        "خروجی واقعی و پاسخ مدل را از هم جدا کنید.",
+        "داده مصنوعی با اجرای ساختگی یکی نیست.",
+        "منابع و تمرین‌ها در جزوه و نوت‌بوک."
+      ]
+    }
+  ]
+}

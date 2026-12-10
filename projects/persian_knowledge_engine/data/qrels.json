@@ -1,0 +1,272 @@
+[
+  {
+    "id": "returns-1",
+    "split": "dev",
+    "language": "fa",
+    "query": "مهلت مرجوعی کالا",
+    "relevant": [
+      "returns"
+    ]
+  },
+  {
+    "id": "returns-2",
+    "split": "dev",
+    "language": "fa",
+    "query": "چند روز فرصت پس دادن محصول دارم؟",
+    "relevant": [
+      "returns"
+    ]
+  },
+  {
+    "id": "returns-3",
+    "split": "test",
+    "language": "en",
+    "query": "What is the return window?",
+    "relevant": [
+      "returns"
+    ]
+  },
+  {
+    "id": "returns-4",
+    "split": "test",
+    "language": "fa",
+    "query": "برای ثبت مرجوعی چه شناسه‌ای لازم است؟",
+    "relevant": [
+      "returns"
+    ]
+  },
+  {
+    "id": "returns-5",
+    "split": "test",
+    "language": "en",
+    "query": "Can I return a defective item?",
+    "relevant": [
+      "returns"
+    ]
+  },
+  {
+    "id": "warranty-1",
+    "split": "dev",
+    "language": "fa",
+    "query": "ضمانت باتری",
+    "relevant": [
+      "warranty"
+    ]
+  },
+  {
+    "id": "warranty-2",
+    "split": "dev",
+    "language": "fa",
+    "query": "گارانتی باتری چند ماه است؟",
+    "relevant": [
+      "warranty"
+    ]
+  },
+  {
+    "id": "warranty-3",
+    "split": "test",
+    "language": "en",
+    "query": "Is misuse covered?",
+    "relevant": [
+      "warranty"
+    ]
+  },
+  {
+    "id": "warranty-4",
+    "split": "test",
+    "language": "fa",
+    "query": "چه آسیبی مشمول ضمانت نیست؟",
+    "relevant": [
+      "warranty"
+    ]
+  },
+  {
+    "id": "warranty-5",
+    "split": "test",
+    "language": "en",
+    "query": "How long is the battery warranty?",
+    "relevant": [
+      "warranty"
+    ]
+  },
+  {
+    "id": "shipping-1",
+    "split": "dev",
+    "language": "fa",
+    "query": "تحویل تهران",
+    "relevant": [
+      "shipping"
+    ]
+  },
+  {
+    "id": "shipping-2",
+    "split": "dev",
+    "language": "fa",
+    "query": "زمان رسیدن سفارش در تهران چقدر است؟",
+    "relevant": [
+      "shipping"
+    ]
+  },
+  {
+    "id": "shipping-3",
+    "split": "test",
+    "language": "en",
+    "query": "International shipping available?",
+    "relevant": [
+      "shipping"
+    ]
+  },
+  {
+    "id": "shipping-4",
+    "split": "test",
+    "language": "fa",
+    "query": "آیا به خارج کشور ارسال دارید؟",
+    "relevant": [
+      "shipping"
+    ]
+  },
+  {
+    "id": "shipping-5",
+    "split": "test",
+    "language": "en",
+    "query": "How many business days for Tehran delivery?",
+    "relevant": [
+      "shipping"
+    ]
+  },
+  {
+    "id": "payments-1",
+    "split": "dev",
+    "language": "fa",
+    "query": "پرداخت با کارت",
+    "relevant": [
+      "payments"
+    ]
+  },
+  {
+    "id": "payments-2",
+    "split": "dev",
+    "language": "fa",
+    "query": "چگونه مبلغ خرید را بپردازم؟",
+    "relevant": [
+      "payments"
+    ]
+  },
+  {
+    "id": "payments-3",
+    "split": "test",
+    "language": "en",
+    "query": "Can I pay cash on delivery?",
+    "relevant": [
+      "payments"
+    ]
+  },
+  {
+    "id": "payments-4",
+    "split": "test",
+    "language": "fa",
+    "query": "آیا پرداخت هنگام تحویل دارید؟",
+    "relevant": [
+      "payments"
+    ]
+  },
+  {
+    "id": "payments-5",
+    "split": "test",
+    "language": "en",
+    "query": "Which payment method is supported?",
+    "relevant": [
+      "payments"
+    ]
+  },
+  {
+    "id": "support-1",
+    "split": "dev",
+    "language": "fa",
+    "query": "ساعات پشتیبانی",
+    "relevant": [
+      "support"
+    ]
+  },
+  {
+    "id": "support-2",
+    "split": "dev",
+    "language": "fa",
+    "query": "چه زمانی می‌توانم تماس بگیرم؟",
+    "relevant": [
+      "support"
+    ]
+  },
+  {
+    "id": "support-3",
+    "split": "test",
+    "language": "en",
+    "query": "Is email support available?",
+    "relevant": [
+      "support"
+    ]
+  },
+  {
+    "id": "support-4",
+    "split": "test",
+    "language": "fa",
+    "query": "روزهای کاری مرکز تماس چیست؟",
+    "relevant": [
+      "support"
+    ]
+  },
+  {
+    "id": "support-5",
+    "split": "test",
+    "language": "en",
+    "query": "When does phone support close?",
+    "relevant": [
+      "support"
+    ]
+  },
+  {
+    "id": "refunds-1",
+    "split": "dev",
+    "language": "fa",
+    "query": "بازپرداخت",
+    "relevant": [
+      "refunds"
+    ]
+  },
+  {
+    "id": "refunds-2",
+    "split": "dev",
+    "language": "fa",
+    "query": "پول مرجوعی کی برمی‌گردد؟",
+    "relevant": [
+      "refunds"
+    ]
+  },
+  {
+    "id": "refunds-3",
+    "split": "test",
+    "language": "en",
+    "query": "How long do refunds take?",
+    "relevant": [
+      "refunds"
+    ]
+  },
+  {
+    "id": "refunds-4",
+    "split": "test",
+    "language": "fa",
+    "query": "مبلغ به کدام کارت برمی‌گردد؟",
+    "relevant": [
+      "refunds"
+    ]
+  },
+  {
+    "id": "refunds-5",
+    "split": "test",
+    "language": "en",
+    "query": "What happens after return approval?",
+    "relevant": [
+      "refunds"
+    ]
+  }
+]

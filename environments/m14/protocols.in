@@ -1,0 +1,6 @@
+# M14 | separate protocol SDK environment
+mcp==2.3.0
+a2a-sdk==1.4.0
+ag-ui-protocol==1.0.0
+ipykernel
+nbformat

@@ -1,0 +1,30 @@
+{
+  "train": [
+    "مدل داده را می آموزد",
+    "مدل زبان را می آموزد",
+    "داده مدل را بهتر می کند",
+    "مدل پاسخ می دهد",
+    "داده پاسخ را تغییر می دهد",
+    "زبان از داده یاد می گیرد",
+    "the model learns from data",
+    "the model predicts the next token",
+    "the model reads the prompt",
+    "data changes the model",
+    "the model generates a response",
+    "a model learns language"
+  ],
+  "dev": [
+    "مدل از داده یاد می گیرد",
+    "مدل پاسخ را تغییر می دهد",
+    "the model predicts a token",
+    "a model reads data"
+  ],
+  "test": [
+    "زبان داده را تغییر می دهد",
+    "مدل متن را می آموزد",
+    "the model reads language",
+    "the model generates the next token",
+    "a model predicts a new token",
+    "داده پاسخ جدید می دهد"
+  ]
+}

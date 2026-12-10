@@ -1,0 +1,9 @@
+{
+  "version": "course-rag-v1",
+  "split": "holdout-fixture",
+  "cases": [
+    {"id":"returns","group":"policy-returns","gold":["R1"],"answer":"Returns are available for seven days."},
+    {"id":"hours","group":"policy-hours","gold":["H1"],"answer":"Support is open at 09:00."},
+    {"id":"unknown","group":"policy-missing","gold":[],"answer":null}
+  ]
+}

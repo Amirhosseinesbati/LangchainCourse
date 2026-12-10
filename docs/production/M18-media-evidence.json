@@ -1,0 +1,182 @@
+{
+  "status": "draft",
+  "design": "editorial-v4",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M18.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M18-security/M18.01-trust-boundaries/notes.fa.md": "f0a8e16944ab9e28052a98fff9b1a472d1d4160e215e99bdc2e6739b6a60e5f0",
+        "modules/M18-security/M18.01-trust-boundaries/references.md": "7317d3b8e576c141e462e6daf05608b94a6e614e27291ec3166c95484bb89f9b",
+        "modules/M18-security/M18.01-trust-boundaries/slides/lecture.json": "9027d2225ca7db8495536468a03224c58baf3e30d36dde0386f855fb90772743"
+      },
+      "files": {
+        "modules/M18-security/M18.01-trust-boundaries/notes.fa.pdf": {
+          "sha256": "ad9f21042cbb5545849213b9ed8a993171ac84241f6e23d961fd703a653e4e5e",
+          "bytes": 79746
+        },
+        "modules/M18-security/M18.01-trust-boundaries/slides/lecture.pptx": {
+          "sha256": "034e0c7e6f7ec8f53902205aeb790c04c2991b0bd1f8fb1bd9ae12fbfb721395",
+          "bytes": 34746
+        },
+        "modules/M18-security/M18.01-trust-boundaries/slides/lecture.pdf": {
+          "sha256": "4a235be34cf0ca72b1e54df09855d0fb67473a2327de566bc6cbceadf8b7753d",
+          "bytes": 79526
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M18.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M18-security/M18.02-untrusted-data/notes.fa.md": "98a06199d1e278d96172337a6113d2de37a6f5237fa5f441711a6564077004b9",
+        "modules/M18-security/M18.02-untrusted-data/references.md": "76ff943cff7c4262069ffdaeca90d585ed75aed63d9968f30be1b50ff91ee0d4",
+        "modules/M18-security/M18.02-untrusted-data/slides/lecture.json": "81e24d6fa0a809e13110f6f237acaa5225d16379166f6266b95da8ba3d2a716d"
+      },
+      "files": {
+        "modules/M18-security/M18.02-untrusted-data/notes.fa.pdf": {
+          "sha256": "ddc6d528ad4fb2d0114e87c1ee5107fba919e67ee1b728dba032729c29ab6eb2",
+          "bytes": 81918
+        },
+        "modules/M18-security/M18.02-untrusted-data/slides/lecture.pptx": {
+          "sha256": "96e657818710a41510f72419857929b50eec3d3fd20d8a21ffd891b2b825f7e1",
+          "bytes": 34786
+        },
+        "modules/M18-security/M18.02-untrusted-data/slides/lecture.pdf": {
+          "sha256": "fdde103ed2aaf43d0b4255f58b08832ef6c3303e1c0c0230c1ecb33dcfc0b663",
+          "bytes": 80665
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M18.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M18-security/M18.03-roles-and-scope/notes.fa.md": "5a6448707e2caa635cce495eb48df5a469f203ef7c3f3bb507505f8e28d635bd",
+        "modules/M18-security/M18.03-roles-and-scope/references.md": "8b36950893f89261e3dcc66bc742f6e0756f310f363c8471db51e6977979086d",
+        "modules/M18-security/M18.03-roles-and-scope/slides/lecture.json": "ddfc85bbe14d654599e39a3f1a07b81ee30b3d26238a93ae332aec1d268f2ee9"
+      },
+      "files": {
+        "modules/M18-security/M18.03-roles-and-scope/notes.fa.pdf": {
+          "sha256": "3d1bb053e91c8a04a4c31f39db75f78173939cc1df055b09df875d58e4cb96d2",
+          "bytes": 82956
+        },
+        "modules/M18-security/M18.03-roles-and-scope/slides/lecture.pptx": {
+          "sha256": "52d9abe2429c19574104130ac59ba802daeda1cba4bb0772785efaa6e961e5f4",
+          "bytes": 34729
+        },
+        "modules/M18-security/M18.03-roles-and-scope/slides/lecture.pdf": {
+          "sha256": "e8ca442aa4e91a6be8a8e965777bf4f0323b4cb1c38c9fc8766ffdf5b051970f",
+          "bytes": 81771
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M18.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M18-security/M18.04-tool-approval/notes.fa.md": "a0fd36896ac97f4a980177e722de809de48a95e46518de2b798886efbb5c51e4",
+        "modules/M18-security/M18.04-tool-approval/references.md": "f37395652c0326440003c955ecbff782c434be494507c0ff6aceb38f69e27e85",
+        "modules/M18-security/M18.04-tool-approval/slides/lecture.json": "a84db650d996f3e2c5ec862b5402fb59cdbd00150954a00e6c0b7cefbde1dfd7"
+      },
+      "files": {
+        "modules/M18-security/M18.04-tool-approval/notes.fa.pdf": {
+          "sha256": "cb18ee326622582515663dd020e70ab06551aa0c18577a09ad568fbe989f15cc",
+          "bytes": 81452
+        },
+        "modules/M18-security/M18.04-tool-approval/slides/lecture.pptx": {
+          "sha256": "e7065d6addccc10776a517d2196591448fcab62b7e76d1f0511e5341ee1f6136",
+          "bytes": 34802
+        },
+        "modules/M18-security/M18.04-tool-approval/slides/lecture.pdf": {
+          "sha256": "51c5d3fbb80f5d3043531c5a90a1f2724acfdb4bc830886a1c8f82ff3459d7ea",
+          "bytes": 81031
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M18.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M18-security/M18.05-privacy-retention/notes.fa.md": "4029261a34df9a11045af9a6a7875397fbf0bead5a18f059aacb3e67b6938d49",
+        "modules/M18-security/M18.05-privacy-retention/references.md": "e9fd0b9ce0b36c324ff8214f8ed5ccbe7f2cbb7d8c10a18243dd4834f775be48",
+        "modules/M18-security/M18.05-privacy-retention/slides/lecture.json": "1120ee1c95cc3eb4961afe0d52d51f8ecb631d2961180367c163397dbaa88c16"
+      },
+      "files": {
+        "modules/M18-security/M18.05-privacy-retention/notes.fa.pdf": {
+          "sha256": "19cffcf86f0e708042a4a5ebabb3c1ea9b2ca301d1bd3fc74f96a99460745fc1",
+          "bytes": 81715
+        },
+        "modules/M18-security/M18.05-privacy-retention/slides/lecture.pptx": {
+          "sha256": "0641bf6b7d3cbdd3dc43a54e59163ce0b7e235629558fe98833e512ba9cb727c",
+          "bytes": 34765
+        },
+        "modules/M18-security/M18.05-privacy-retention/slides/lecture.pdf": {
+          "sha256": "66424e6bc9bdf39dd432a46d0dc13cd8969844ea8ea417085b8910691560032e",
+          "bytes": 80884
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M18.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M18-security/M18.06-gateway-audit/notes.fa.md": "030fc81f38701acd93e0f96f3819c92319c3bf1de8c88074cca527bd13a15e63",
+        "modules/M18-security/M18.06-gateway-audit/references.md": "f8f59e7db922ddb0b0fddfe066f2f62b9a490e6d45102bb0dabba7057d8348a5",
+        "modules/M18-security/M18.06-gateway-audit/slides/lecture.json": "cc7162dfec39910b369d31a5ba5990d06d83c10a88bd707a793e1fd090e2903b"
+      },
+      "files": {
+        "modules/M18-security/M18.06-gateway-audit/notes.fa.pdf": {
+          "sha256": "5cee08569014d3a2c9f3a70acef619237d024baa54bc8712947a0e24dd15642e",
+          "bytes": 81792
+        },
+        "modules/M18-security/M18.06-gateway-audit/slides/lecture.pptx": {
+          "sha256": "5ea250cbc02cb5051108493035b110abfa5f7e4cea54b24429d17015e34098cb",
+          "bytes": 34753
+        },
+        "modules/M18-security/M18.06-gateway-audit/slides/lecture.pdf": {
+          "sha256": "6fd846b1057631afe5c603dff2959371774aa5c8caa4e86059fd74587984b9c2",
+          "bytes": 80221
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M18.07",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M18-security/M18.07-defensive-integrity/notes.fa.md": "e35e1f28bb1e8c26d99da870b5e66137d64879e21844a8c2d7343ca468b9e141",
+        "modules/M18-security/M18.07-defensive-integrity/references.md": "20e695251e6fd95ad1c8c5888d8ebd7bd29b0e027889169ae3df561709589942",
+        "modules/M18-security/M18.07-defensive-integrity/slides/lecture.json": "51cfa292ee70d9bc63a9ef9f8f6a4bec3658b3a173633fb51f2aae5fd378cf70"
+      },
+      "files": {
+        "modules/M18-security/M18.07-defensive-integrity/notes.fa.pdf": {
+          "sha256": "fbfee28fa36f2ba7fca086d0c6e33207053542093b69be2a13bfc8434f45f918",
+          "bytes": 80965
+        },
+        "modules/M18-security/M18.07-defensive-integrity/slides/lecture.pptx": {
+          "sha256": "107a1a249912beec8193826f9cdbce4d78a900e514281ecd540d0008e0936e07",
+          "bytes": 34785
+        },
+        "modules/M18-security/M18.07-defensive-integrity/slides/lecture.pdf": {
+          "sha256": "8786b37d9bdc3366f5b111dc0088ec8f9abab5da612f891e9db9b8b91eda5426",
+          "bytes": 81416
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    }
+  ]
+}

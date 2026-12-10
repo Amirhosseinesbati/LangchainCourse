@@ -1,0 +1,3 @@
+# M03 checkpoint — 2026-12-04
+
+Seven draft lesson packages, 43 slide sources, seven notebooks, 12 new behavioral test cases and module notebook test. Prior M01/M02 media CI run 47324790150 succeeded; new slides still require visual review and fresh CI. AvalAI docs excerpts and CoT/Self-Consistency abstracts reviewed; book dataset section pp224–225 retrieved. Per-unit sources remain partial, not full source audit. Live API helper and one-request interactive smoke script added; no live call performed, no real credential stored or transferred to repository. SDK dependencies not locked or live-tested. Root base lock remains dependency-free. No recording authorized.

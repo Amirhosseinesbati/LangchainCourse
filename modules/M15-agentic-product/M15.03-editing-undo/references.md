@@ -1,0 +1,1 @@
+- [منبع اولیه](https://www.rfc-editor.org/rfc/rfc9110.html#name-if-match)؛ قرارداد، معیار یا ابزار این درس. مرور: ۲۰۲۶/۱۲/۰۵.

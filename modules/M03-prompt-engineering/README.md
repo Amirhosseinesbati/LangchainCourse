@@ -1,17 +1,13 @@
 # M03 — LLM Interaction & Prompt Engineering
 
-Status: planned.
+هفت بسته محتوای اولیه، 43 اسلاید منبع، هفت نوت‌بوک آفلاین و مسیر اجرای واقعی محدود AvalAI. هنوز نتیجه واقعی API ثبت نشده.
 
-Book: مقدمه؛ فصل ۱، ص ۷–۱۵
+- [M03.01 — ارتباط مستقیم با API مدل‌ها](M03.01-direct-api/README.md)
+- [M03.02 — پیام‌ها، نقش‌ها و مرز اعتماد](M03.02-messages-trust/README.md)
+- [M03.03 — Zero-shot، Few-shot و Dynamic Prompting](M03.03-few-shot/README.md)
+- [M03.04 — Decomposition، Self-consistency و روش‌های استدلال](M03.04-decomposition/README.md)
+- [M03.05 — Structured Output و Constrained Generation](M03.05-structured-output/README.md)
+- [M03.06 — Prompt Evaluation، Versioning و Optimization](M03.06-prompt-evaluation/README.md)
+- [M03.07 — انتخاب مدل، هزینه و کیفیت](M03.07-model-selection/README.md)
 
-Prerequisites: M01, M02
-
-- M03.01: API مستقیم مدل‌ها
-- M03.02: پیام‌ها و نقش‌ها
-- M03.03: Zero-shot و Few-shot
-- M03.04: Decomposition و Self-consistency
-- M03.05: Structured Output و Constrained Generation
-- M03.06: Prompt Evaluation و Versioning
-- M03.07: انتخاب مدل، هزینه و کیفیت
-
-Project: Prompt comparison lab. Detailed lessons and verified implementations pending.
+[پروژه آزمایشگاهی](project/README.md)

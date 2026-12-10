@@ -1,0 +1,1 @@
+- [منبع اولیه](https://www.gov.uk/service-manual/measuring-success)؛ قرارداد، معیار یا ابزار این درس. مرور: ۲۰۲۶/۱۲/۰۵.

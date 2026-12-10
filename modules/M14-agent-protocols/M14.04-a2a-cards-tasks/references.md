@@ -1,0 +1,1 @@
+- [مستند رسمی](https://a2a-protocol.org/latest/specification/agent-card/)؛ قرارداد نسخهٔ آموزش. تاریخ مرور: ۲۰۲۶/۱۲/۰۵.

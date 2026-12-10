@@ -1,0 +1,157 @@
+{
+  "status": "draft",
+  "design": "editorial-v4",
+  "font": "Vazirmatn",
+  "units": [
+    {
+      "id": "M21.01",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M21-capstone/M21.01-architecture-acceptance/notes.fa.md": "3429e230752dac03087e40b46533ed564df94513119e6368471b606cba18c70f",
+        "modules/M21-capstone/M21.01-architecture-acceptance/references.md": "2d826b3260669744b4022d1686bfa73be0d556ea6bf67a07696b9883f046f098",
+        "modules/M21-capstone/M21.01-architecture-acceptance/slides/lecture.json": "5929d015a0d87dd8157cf59a40b38047abf5a6094fd9577153a37d06f0c8c284"
+      },
+      "files": {
+        "modules/M21-capstone/M21.01-architecture-acceptance/notes.fa.pdf": {
+          "sha256": "7282eab9aefdd2b53e2d9caa05a5b7fc273bd1540a014546704eb5819250b2c4",
+          "bytes": 81634
+        },
+        "modules/M21-capstone/M21.01-architecture-acceptance/slides/lecture.pptx": {
+          "sha256": "2422c92158f2659c0cbaa8108c649112f876273f952170bf4c566c8ef2c404ed",
+          "bytes": 34773
+        },
+        "modules/M21-capstone/M21.01-architecture-acceptance/slides/lecture.pdf": {
+          "sha256": "b939246f0f959d607ac6a862691fecda10b1fdccd1fb345a64151e51aabc9114",
+          "bytes": 80863
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M21.02",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M21-capstone/M21.02-knowledge-service/notes.fa.md": "a59362863177c115138661901e6700a8167b289f21302ef69bbba27a0c352c71",
+        "modules/M21-capstone/M21.02-knowledge-service/references.md": "fd1fc945fd4bf3129155655337d8626e4cb365c51bb81410a711aa9d46675d33",
+        "modules/M21-capstone/M21.02-knowledge-service/slides/lecture.json": "5695af4b430de763684dfea0f7e0373c645d1ae5e51c1135b575aa7c98d0006e"
+      },
+      "files": {
+        "modules/M21-capstone/M21.02-knowledge-service/notes.fa.pdf": {
+          "sha256": "621e8655aaa61f3f18bb896a5e6e2a993cc05aa69753637d44932afa7dfc2527",
+          "bytes": 81075
+        },
+        "modules/M21-capstone/M21.02-knowledge-service/slides/lecture.pptx": {
+          "sha256": "06a1bd7530a4ce1c68921fe235bd466661ca32eb5a1242be596c899cf8c18a2d",
+          "bytes": 34782
+        },
+        "modules/M21-capstone/M21.02-knowledge-service/slides/lecture.pdf": {
+          "sha256": "85c38a6710a58b12d4658c13d36c51972c277e31bbbb79b1c5841f71ce861026",
+          "bytes": 80453
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M21.03",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M21-capstone/M21.03-runtime-and-memory/notes.fa.md": "9cd6c8bb20a7a5f63876c74c2d2cd8be697941a281b9a96388fed83ee3153a40",
+        "modules/M21-capstone/M21.03-runtime-and-memory/references.md": "9db2ad5ff699932d722873ae2aed4650621a58e1282cc404b2575c03ac34164c",
+        "modules/M21-capstone/M21.03-runtime-and-memory/slides/lecture.json": "e2b4d93f0073bb22e263b11c46118b1acbf8efab0f58c0c6baaf4b7440b5c9a1"
+      },
+      "files": {
+        "modules/M21-capstone/M21.03-runtime-and-memory/notes.fa.pdf": {
+          "sha256": "e66488d9041c8abf2059143cd68b092274e712ad7ff9add55ffa687d1c140387",
+          "bytes": 86222
+        },
+        "modules/M21-capstone/M21.03-runtime-and-memory/slides/lecture.pptx": {
+          "sha256": "305be5fc856d5eb274ce7d34d73f89d5778cd2d8caada71a8959169e2d36fc95",
+          "bytes": 34783
+        },
+        "modules/M21-capstone/M21.03-runtime-and-memory/slides/lecture.pdf": {
+          "sha256": "b09149fcd88f782b8a7a8e03b44b51237e1b33aeef72673a1d48b1bd403161c1",
+          "bytes": 81866
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M21.04",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M21-capstone/M21.04-bounded-workers/notes.fa.md": "1aac1e751f3dd73591220a0d0fee7f6f2d25fc00498b78176f9ea7568c2c3e8d",
+        "modules/M21-capstone/M21.04-bounded-workers/references.md": "49ba7a0730a485f67d9549b15447ebd774c2d491c90f0899efb1cfd2bd99bd81",
+        "modules/M21-capstone/M21.04-bounded-workers/slides/lecture.json": "fba070a85fa1939e4d5c26cf72f01888c435d026a161b251d08dc0545d39e6ee"
+      },
+      "files": {
+        "modules/M21-capstone/M21.04-bounded-workers/notes.fa.pdf": {
+          "sha256": "5798bff90beae1aec20ad043609a2993b4e911b05c77bebe458b97d828c86dca",
+          "bytes": 81970
+        },
+        "modules/M21-capstone/M21.04-bounded-workers/slides/lecture.pptx": {
+          "sha256": "a78ae35855a946aef0fed899ae2f8152e28045843b7ea85a5cb0e2ae9ca85700",
+          "bytes": 34796
+        },
+        "modules/M21-capstone/M21.04-bounded-workers/slides/lecture.pdf": {
+          "sha256": "82f4698ae5310177721035fb310aba14e0f003ba5b6940a7ade8fd35f881b201",
+          "bytes": 81041
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M21.05",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M21-capstone/M21.05-eval-observability/notes.fa.md": "03ff811226e543383037b2a63fb9f14c550736a188221d5b957b3cceeea0deee",
+        "modules/M21-capstone/M21.05-eval-observability/references.md": "1fdc5c3568d2d99fa6e4a986c61516561495826d6f770ac198fd2765d5a6c017",
+        "modules/M21-capstone/M21.05-eval-observability/slides/lecture.json": "5c01afcebac9c77c37ab15b9820ebc7eb4a90124aae65784a06efa1f4226617d"
+      },
+      "files": {
+        "modules/M21-capstone/M21.05-eval-observability/notes.fa.pdf": {
+          "sha256": "3b094bda814c3ac3206657cb417696ec91d773a934f59ffb5cfd0cc1003db7b2",
+          "bytes": 80038
+        },
+        "modules/M21-capstone/M21.05-eval-observability/slides/lecture.pptx": {
+          "sha256": "5957d4283667c2df389442942864d99b7b960b5c31a5b713ec4f48c0e5f7e0d1",
+          "bytes": 34771
+        },
+        "modules/M21-capstone/M21.05-eval-observability/slides/lecture.pdf": {
+          "sha256": "74478e21b8398cd9989ce3eeae8944f7eb2c940acca7b2c228dbf9b2e9d5b813",
+          "bytes": 80392
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    },
+    {
+      "id": "M21.06",
+      "note_pages": 2,
+      "slide_pages": 4,
+      "sources": {
+        "modules/M21-capstone/M21.06-release-rehearsal/notes.fa.md": "f8d03588a8e631ffbb40588611a21d5678c096b6391de03b39d4a78a2d6dd8d3",
+        "modules/M21-capstone/M21.06-release-rehearsal/references.md": "81c1e02cd92484322c94e36c0b798c4537c4a7f501d15e11fe99e78fc93e7689",
+        "modules/M21-capstone/M21.06-release-rehearsal/slides/lecture.json": "720574933581cdb8604e22dff62f334f833222a3ee176921b2e3ef64786e37b5"
+      },
+      "files": {
+        "modules/M21-capstone/M21.06-release-rehearsal/notes.fa.pdf": {
+          "sha256": "794a3380cd9d58316fb4c9a05fe8851f0e8b3345398b5a23d8cabe978d446590",
+          "bytes": 79690
+        },
+        "modules/M21-capstone/M21.06-release-rehearsal/slides/lecture.pptx": {
+          "sha256": "ba74f0b5157691f7744a635af28c9d4755e32e503ebaf5032f64e9ab47225b88",
+          "bytes": 34771
+        },
+        "modules/M21-capstone/M21.06-release-rehearsal/slides/lecture.pdf": {
+          "sha256": "50f27588a2535f73481337f6ec69853b324b49dbeb5c8c38c98e166ecae3b745",
+          "bytes": 80676
+        }
+      },
+      "qa": "automated page render and font check; human review pending"
+    }
+  ]
+}

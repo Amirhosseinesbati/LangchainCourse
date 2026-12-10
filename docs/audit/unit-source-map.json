@@ -1,0 +1,3399 @@
+{
+  "date": "2026-12-04",
+  "curriculum_commit": "fcf91a0409cd42f314d6d5807686249d87b88ebe",
+  "scope": "unit-level reference mapping, not exhaustive source audit",
+  "source_status_definitions": {
+    "page_excerpt": "retrieved page excerpt or navigation; not full review",
+    "abstract_reviewed": "arXiv abstract inspected; no full-text or reproduction",
+    "candidate": "not retrieved in this pass",
+    "index_reviewed": "top-level index retrieved"
+  },
+  "book_edition": "Learning LangChain, Oshin and Campos, 2025; printed pages, not PDF page indices",
+  "sources": [
+    {
+      "id": "D01",
+      "url": "https://docs.langchain.com/oss/python/langchain/overview",
+      "title": "LangChain overview",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D02",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "title": "LangGraph overview",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D03",
+      "url": "https://docs.langchain.com/oss/python/deepagents/overview",
+      "title": "Deep Agents overview",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D04",
+      "url": "https://docs.langchain.com/langsmith/observability",
+      "title": "LangSmith observability",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D05",
+      "url": "https://docs.astral.sh/uv/concepts/projects/",
+      "title": "uv projects",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D06",
+      "url": "https://docs.langchain.com/llms.txt",
+      "title": "Documentation index",
+      "status": "index_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D07",
+      "url": "https://docs.langchain.com/oss/python/migrate/langchain-v1",
+      "title": "Migration v1",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D08",
+      "url": "https://docs.langchain.com/oss/python/langchain/models",
+      "title": "Models",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D09",
+      "url": "https://docs.langchain.com/oss/python/langchain/tools",
+      "title": "Tools",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D10",
+      "url": "https://docs.langchain.com/oss/python/deepagents/retrieval",
+      "title": "Retrieval (canonical redirect observed)",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D11",
+      "url": "https://docs.langchain.com/oss/python/langchain/middleware/overview",
+      "title": "Middleware",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D12",
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent",
+      "title": "Multi-agent",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D13",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "title": "Persistence",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D14",
+      "url": "https://docs.langchain.com/oss/python/langgraph/functional-api",
+      "title": "Functional API",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D15",
+      "url": "https://docs.langchain.com/langsmith/evaluation",
+      "title": "Evaluation",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D16",
+      "url": "https://docs.langchain.com/langsmith/deployment",
+      "title": "Deployment",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D17",
+      "url": "https://docs.langchain.com/oss/python/langchain/agents",
+      "title": "Agents",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D18",
+      "url": "https://docs.langchain.com/oss/python/langchain/messages",
+      "title": "Messages",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D19",
+      "url": "https://docs.langchain.com/oss/python/langchain/structured-output",
+      "title": "Structured output",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D20",
+      "url": "https://docs.langchain.com/oss/python/langchain/short-term-memory",
+      "title": "Short-term memory",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D21",
+      "url": "https://docs.langchain.com/oss/python/langgraph/graph-api",
+      "title": "Graph API",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D22",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "title": "Interrupts",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D23",
+      "url": "https://docs.langchain.com/oss/python/deepagents/context-engineering",
+      "title": "Context engineering",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D24",
+      "url": "https://docs.langchain.com/oss/python/deepagents/backends",
+      "title": "Backends",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D25",
+      "url": "https://docs.langchain.com/oss/python/deepagents/subagents",
+      "title": "Subagents",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D26",
+      "url": "https://docs.langchain.com/oss/python/deepagents/skills",
+      "title": "Skills",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D27",
+      "url": "https://docs.langchain.com/oss/python/langchain/mcp",
+      "title": "MCP integration",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D28",
+      "url": "https://docs.langchain.com/langsmith/llm-gateway",
+      "title": "LLM Gateway",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D29",
+      "url": "https://docs.langchain.com/langsmith/tool-gateway",
+      "title": "Tool Gateway",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D30",
+      "url": "https://docs.python.org/3.12/tutorial/",
+      "title": "Python 3.12 tutorial",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D31",
+      "url": "https://docs.python.org/3.12/library/asyncio.html",
+      "title": "Python 3.12 asyncio",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D32",
+      "url": "https://pydantic.dev/docs/validation/latest/get-started/",
+      "title": "Pydantic validation",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D33",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "title": "Agent patterns (2024 historical industrial reference)",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D34",
+      "url": "https://genai.owasp.org/",
+      "title": "OWASP GenAI",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D35",
+      "url": "https://reference.langchain.com/python/",
+      "title": "Python API reference",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D36",
+      "url": "https://docs.pytest.org/",
+      "title": "pytest",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D37",
+      "url": "https://git-scm.com/doc",
+      "title": "Git",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D38",
+      "url": "https://docs.pytorch.org/",
+      "title": "PyTorch",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D39",
+      "url": "https://numpy.org/doc/",
+      "title": "NumPy",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D40",
+      "url": "https://modelcontextprotocol.io/",
+      "title": "MCP specification",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D41",
+      "url": "https://a2a-protocol.org/",
+      "title": "A2A specification",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D42",
+      "url": "https://docs.streamlit.io/",
+      "title": "Streamlit",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D43",
+      "url": "https://fastapi.tiangolo.com/",
+      "title": "FastAPI",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D44",
+      "url": "https://docs.docker.com/",
+      "title": "Docker",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D45",
+      "url": "https://www.postgresql.org/docs/",
+      "title": "PostgreSQL",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D46",
+      "url": "https://redis.io/docs/latest/",
+      "title": "Redis",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D47",
+      "url": "https://opentelemetry.io/docs/",
+      "title": "OpenTelemetry",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D48",
+      "url": "https://docs.github.com/actions",
+      "title": "GitHub Actions",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D49",
+      "url": "https://qdrant.tech/documentation/",
+      "title": "Qdrant",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D50",
+      "url": "https://platform.openai.com/docs/",
+      "title": "Model provider docs (example)",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D51",
+      "url": "https://huggingface.co/docs/tokenizers/",
+      "title": "Tokenizers",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D52",
+      "url": "https://docs.langchain.com/oss/python/integrations/providers/overview",
+      "title": "Integration directory; verify exact URL",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D53",
+      "url": "https://agentclientprotocol.com/",
+      "title": "Agent Client Protocol",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D54",
+      "url": "https://docs.ag-ui.com/",
+      "title": "AG-UI",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D55",
+      "url": "https://json-schema.org/",
+      "title": "JSON Schema",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D56",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "title": "HTTP Semantics",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D57",
+      "url": "https://pypi.org/project/langchain/",
+      "title": "LangChain package listing (cached)",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D58",
+      "url": "https://pypi.org/project/langgraph/",
+      "title": "LangGraph package listing (cached)",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D59",
+      "url": "https://pypi.org/project/deepagents/",
+      "title": "Deep Agents package listing (cached)",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D60",
+      "url": "https://pypi.org/project/langsmith/",
+      "title": "LangSmith package listing (cached)",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "D61",
+      "url": "https://www.gradio.app/docs",
+      "title": "Gradio",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D62",
+      "url": "https://docs.python.org/3.12/library/sqlite3.html",
+      "title": "SQLite",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D63",
+      "url": "https://docs.python.org/3.12/library/typing.html",
+      "title": "Typing",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D64",
+      "url": "https://docs.python.org/3.12/library/unittest.html",
+      "title": "Unittest",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D65",
+      "url": "https://docs.astral.sh/ruff/",
+      "title": "Ruff",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D66",
+      "url": "https://github.com/facebookresearch/faiss/wiki",
+      "title": "FAISS",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D67",
+      "url": "https://github.com/pgvector/pgvector",
+      "title": "pgvector",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D68",
+      "url": "https://pypdf.readthedocs.io/",
+      "title": "PDF extraction",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D69",
+      "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "title": "Context engineering industrial source",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "D70",
+      "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+      "title": "Long-running harnesses",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P01",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "title": "Attention Is All You Need",
+      "status": "abstract_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "P02",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "title": "RAG for Knowledge-Intensive NLP Tasks",
+      "status": "abstract_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "P03",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "title": "ReAct",
+      "status": "abstract_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "P04",
+      "url": "https://arxiv.org/abs/2401.18059",
+      "title": "RAPTOR",
+      "status": "abstract_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "P05",
+      "url": "https://arxiv.org/abs/2212.10496",
+      "title": "HyDE",
+      "status": "abstract_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "P06",
+      "url": "https://arxiv.org/abs/2303.11366",
+      "title": "Reflexion",
+      "status": "abstract_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "P07",
+      "url": "https://arxiv.org/abs/2309.02427",
+      "title": "CoALA",
+      "status": "abstract_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "P08",
+      "url": "https://arxiv.org/abs/2112.01488",
+      "title": "ColBERTv2",
+      "status": "abstract_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "P09",
+      "url": "https://arxiv.org/abs/2404.16130",
+      "title": "GraphRAG",
+      "status": "abstract_reviewed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "P10",
+      "url": "https://arxiv.org/abs/2203.02155",
+      "title": "InstructGPT",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P11",
+      "url": "https://arxiv.org/abs/2305.18290",
+      "title": "DPO",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P12",
+      "url": "https://arxiv.org/abs/2201.11903",
+      "title": "Chain-of-thought prompting",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P13",
+      "url": "https://arxiv.org/abs/2203.11171",
+      "title": "Self-consistency",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P14",
+      "url": "https://arxiv.org/abs/2004.04906",
+      "title": "DPR",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P15",
+      "url": "https://arxiv.org/abs/1603.09320",
+      "title": "HNSW",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P16",
+      "url": "https://arxiv.org/abs/2310.08560",
+      "title": "MemGPT",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P17",
+      "url": "https://arxiv.org/abs/2305.10601",
+      "title": "Tree of Thoughts",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P18",
+      "url": "https://arxiv.org/abs/2310.06770",
+      "title": "SWE-bench",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P19",
+      "url": "https://arxiv.org/abs/2311.12983",
+      "title": "GAIA",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P20",
+      "url": "https://arxiv.org/abs/2401.15884",
+      "title": "Corrective RAG",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P21",
+      "url": "https://arxiv.org/abs/2005.14165",
+      "title": "GPT-3",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P22",
+      "url": "https://arxiv.org/abs/1508.07909",
+      "title": "BPE for neural MT",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P23",
+      "url": "https://arxiv.org/abs/2305.14314",
+      "title": "LLM-as-judge / MT-Bench",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P24",
+      "url": "https://arxiv.org/abs/2310.11511",
+      "title": "Self-RAG",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "P25",
+      "url": "https://arxiv.org/abs/2307.03172",
+      "title": "Lost in the Middle",
+      "status": "candidate",
+      "checked_on": null
+    },
+    {
+      "id": "A01",
+      "url": "https://docs.avalai.org/en/api-reference/introduction",
+      "title": "API base URL and authentication",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A02",
+      "url": "https://docs.avalai.org/en/libraries",
+      "title": "Python SDK configuration",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A03",
+      "url": "https://docs.avalai.org/en/guides/deployment-checklist",
+      "title": "Endpoint choice and deployment",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A04",
+      "url": "https://docs.avalai.org/en/news/2025-06-15-expanded-api-access-domains",
+      "title": "Official domains",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A05",
+      "url": "https://docs.avalai.org/en/guides/ai-workflows",
+      "title": "Candidate chat model",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A06",
+      "url": "https://docs.avalai.org/en/api-reference/embeddings",
+      "title": "Embedding models",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A07",
+      "url": "https://docs.avalai.org/en/guides/tools",
+      "title": "Tool availability",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A08",
+      "url": "https://docs.avalai.org/en/guides/function-calling",
+      "title": "Function calling",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A09",
+      "url": "https://docs.avalai.org/en/models/index",
+      "title": "Model capability catalog",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "A10",
+      "url": "https://docs.avalai.org/en/rate-limits",
+      "title": "Rate limits",
+      "status": "page_excerpt",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "units": [
+    {
+      "id": "M01.01",
+      "title": "معرفی دوره و محیط توسعه",
+      "book": {
+        "locator": "1:1–4",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D30",
+        "A01",
+        "A02",
+        "A04"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M01.02",
+      "title": "Python مقدماتی و ساختارهای داده",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D30"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M01.03",
+      "title": "Python پیشرفته، OOP و اصول طراحی",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D30",
+        "D63"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M01.04",
+      "title": "Typing، Pydantic و JSON Schema",
+      "book": {
+        "locator": "1:13–16",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D32",
+        "D55",
+        "D63"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M01.05",
+      "title": "Asyncio، Concurrency، HTTP و API",
+      "book": {
+        "locator": "1:16–22",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D31",
+        "D56",
+        "A10"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M01.06",
+      "title": "Git، وابستگی‌ها، pytest و Debugging",
+      "book": {
+        "locator": "1:3–4",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D05",
+        "D36",
+        "D37",
+        "D48",
+        "D65"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M02.01",
+      "title": "تاریخچه AI و مدل‌های بنیادی",
+      "book": {
+        "locator": "Preface:primer",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D30",
+        "P21"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M02.02",
+      "title": "جبر خطی، احتمال و بهینه‌سازی",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D39",
+        "D38"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M02.03",
+      "title": "Tokenization و BPE",
+      "book": {
+        "locator": "Preface:tokenization",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D51",
+        "P22"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M02.04",
+      "title": "Language Modeling و Autoregressive Generation",
+      "book": {
+        "locator": "Preface:LLM primer",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P21",
+        "D38"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M02.05",
+      "title": "Transformer و Attention",
+      "book": {
+        "locator": "Preface:LLM primer",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P01",
+        "D38"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M02.06",
+      "title": "Pretraining، SFT، RLHF و DPO",
+      "book": {
+        "locator": "Preface:fine-tuning",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P10",
+        "P11"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M02.07",
+      "title": "Inference، Sampling، KV Cache و Quantization",
+      "book": {
+        "locator": "Preface:model parameters",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D08",
+        "D38"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M02.08",
+      "title": "Reasoning، Multimodality و محدودیت‌ها",
+      "book": {
+        "locator": "Preface:LLM primer",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D08",
+        "P25"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M03.01",
+      "title": "API مستقیم مدل‌ها",
+      "book": {
+        "locator": "1:4–7",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D50",
+        "D56",
+        "A01",
+        "A02",
+        "A03",
+        "A05"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M03.02",
+      "title": "پیام‌ها و نقش‌ها",
+      "book": {
+        "locator": "1:4–7",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D18",
+        "D34"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M03.03",
+      "title": "Zero-shot و Few-shot",
+      "book": {
+        "locator": "Preface:prompting;1:7–13",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P21",
+        "D18"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M03.04",
+      "title": "Decomposition و Self-consistency",
+      "book": {
+        "locator": "Preface:prompting",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P12",
+        "P13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M03.05",
+      "title": "Structured Output و Constrained Generation",
+      "book": {
+        "locator": "1:13–16;8:173–176",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D19",
+        "D32",
+        "D55",
+        "A08",
+        "A09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M03.06",
+      "title": "Prompt Evaluation و Versioning",
+      "book": {
+        "locator": "10:224–234",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M03.07",
+      "title": "انتخاب مدل، هزینه و کیفیت",
+      "book": {
+        "locator": "1:4–7;10:247–250",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D08",
+        "D15",
+        "A09",
+        "A10"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M04.01",
+      "title": "معماری اکوسیستم و اولین ایجنت ساده",
+      "book": {
+        "locator": "1:1–4",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "D07",
+        "D17"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": "Preview first agent; full tool loop after M05.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M04.02",
+      "title": "Chat Models و init_chat_model",
+      "book": {
+        "locator": "1:4–7",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D08",
+        "D35",
+        "A01",
+        "A02",
+        "A09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M04.03",
+      "title": "Messages و Content Blocks",
+      "book": {
+        "locator": "1:4–7",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D18",
+        "D07"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M04.04",
+      "title": "Prompts، Parsers و Structured Output",
+      "book": {
+        "locator": "1:7–16;8:173–176",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D08",
+        "D19",
+        "D35"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M04.05",
+      "title": "Runnable Interface",
+      "book": {
+        "locator": "1:16–18",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D35",
+        "D07"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M04.06",
+      "title": "LCEL، Composition و Branching",
+      "book": {
+        "locator": "1:18–22",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D35",
+        "D07"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M04.07",
+      "title": "Streaming، Async، Batch، Retry و Fallback",
+      "book": {
+        "locator": "1:16–22;8:176–179",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D08",
+        "D35",
+        "D31",
+        "A10"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M05.01",
+      "title": "Tool Calling در برابر اجرای واقعی",
+      "book": {
+        "locator": "6:135–143",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D09",
+        "D17",
+        "P03",
+        "A07",
+        "A08"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M05.02",
+      "title": "ساخت ابزار Python و @tool",
+      "book": {
+        "locator": "6:139–143",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D09",
+        "D32"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M05.03",
+      "title": "Tool Schema و ToolMessage",
+      "book": {
+        "locator": "6:139–143",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D09",
+        "D18",
+        "D55",
+        "A08"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M05.04",
+      "title": "حلقه دستی Model–Tool و مدیریت خطا",
+      "book": {
+        "locator": "6:136–148",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D09",
+        "D17",
+        "P03"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M05.05",
+      "title": "Web، API، SQL و Files",
+      "book": {
+        "locator": "3:87–92;6:139–148",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D09",
+        "D62",
+        "D56"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M05.06",
+      "title": "Dynamic Tools و Permissions",
+      "book": {
+        "locator": "6:148–153;9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D09",
+        "D34"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M06.01",
+      "title": "Information Retrieval و Knowledge Pipeline",
+      "book": {
+        "locator": "2:23–25",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D10",
+        "P02"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M06.02",
+      "title": "Parsing، OCR، PDF و جداول",
+      "book": {
+        "locator": "2:30–32",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D68",
+        "D52"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M06.03",
+      "title": "Chunking و Metadata",
+      "book": {
+        "locator": "2:32–36",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D10",
+        "D35"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M06.04",
+      "title": "Sparse/Dense Embeddings و Contrastive Learning",
+      "book": {
+        "locator": "2:25–30,36–38",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P14",
+        "D39",
+        "A06"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M06.05",
+      "title": "Similarity و Vector Search از پایه",
+      "book": {
+        "locator": "2:27–30,39–44",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D39",
+        "D66"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M06.06",
+      "title": "Vector Stores، HNSW و IVF",
+      "book": {
+        "locator": "2:39–44",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D66",
+        "D67",
+        "D49",
+        "P15",
+        "A06"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M06.07",
+      "title": "Incremental Indexing و Deduplication",
+      "book": {
+        "locator": "2:44–48",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D35",
+        "D07",
+        "D67"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M06.08",
+      "title": "Multi-vector، Parent-child، RAPTOR و ColBERT",
+      "book": {
+        "locator": "2:48–56",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P04",
+        "P08",
+        "D07"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M07.01",
+      "title": "2-Step RAG و پاسخ مستند",
+      "book": {
+        "locator": "3:57–68",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P02",
+        "D10",
+        "A06",
+        "A09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M07.02",
+      "title": "BM25، Dense، Hybrid و MMR",
+      "book": {
+        "locator": "2:25–30;3:59–63",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P14",
+        "D49"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M07.03",
+      "title": "Query Rewriting، Multi-query و Decomposition",
+      "book": {
+        "locator": "3:68–74",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D10",
+        "D35"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M07.04",
+      "title": "HyDE، RAG-Fusion و RRF",
+      "book": {
+        "locator": "3:74–81",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P05",
+        "D35"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M07.05",
+      "title": "Reranking و Late Interaction",
+      "book": {
+        "locator": "2:54–56;3:59–63",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P08",
+        "D35"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M07.06",
+      "title": "Routing، Metadata Filtering و Text-to-SQL",
+      "book": {
+        "locator": "3:81–92",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D62",
+        "D10",
+        "D34"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M07.07",
+      "title": "Context Compression، Citations و Abstention",
+      "book": {
+        "locator": "3:63–68;4:107–114",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P25",
+        "D10"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M07.08",
+      "title": "Corrective، Adaptive، Agentic، Graph و Multimodal RAG",
+      "book": {
+        "locator": "10:217–223",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P20",
+        "P24",
+        "P09",
+        "D10",
+        "D17"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M08.07",
+        "M10.05"
+      ],
+      "note": "Core introduction only; advanced agentic implementation after M08/M10; GraphRAG and multimodal reproduction M20.02.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M07.09",
+      "title": "Evaluation، Benchmarking و Freshness",
+      "book": {
+        "locator": "10:224–250",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D04"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M08.01",
+      "title": "Graph Theory و State Machines",
+      "book": {
+        "locator": "4:98–105",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D02",
+        "D21"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M08.02",
+      "title": "StateGraph، Nodes و Edges",
+      "book": {
+        "locator": "4:101–105",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D21",
+        "D35"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M08.03",
+      "title": "Reducers و Channels",
+      "book": {
+        "locator": "4:101–105",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D21",
+        "D35"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M08.04",
+      "title": "Conditional Edges، Command، Send و Parallel",
+      "book": {
+        "locator": "5:125–133;8:186–189",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D21",
+        "D35"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M08.05",
+      "title": "Pregel، Supersteps و Functional API",
+      "book": {
+        "locator": "4:98–105",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D14",
+        "D21"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M08.06",
+      "title": "Persistence، Threads، Checkpointers و Stores",
+      "book": {
+        "locator": "4:105–107;9:201–204",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M08.07",
+      "title": "Streaming، Interrupts، Resume، Time Travel و Fault Tolerance",
+      "book": {
+        "locator": "8:176–186;9:202–204",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D22",
+        "D13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M08.08",
+      "title": "Subgraphs، State Migration، Studio و Testing",
+      "book": {
+        "locator": "7:161–165;9:205–213",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D02",
+        "D21"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M09.01",
+      "title": "Context، State و Memory",
+      "book": {
+        "locator": "4:95–101",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D20",
+        "P07"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M09.02",
+      "title": "Short-term Memory",
+      "book": {
+        "locator": "4:96–107",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D20",
+        "D13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M09.03",
+      "title": "Long-term، Semantic، Episodic و Procedural Memory",
+      "book": {
+        "locator": "11:255–257",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P07",
+        "P16",
+        "D23"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M09.04",
+      "title": "Trimming، Summarization و Compression",
+      "book": {
+        "locator": "4:107–114",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D20",
+        "D23",
+        "P25"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M09.05",
+      "title": "Storage، Retrieval، Update و Consolidation",
+      "book": {
+        "locator": "4:105–107;11:255–257",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D13",
+        "P16"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M09.06",
+      "title": "Context Engineering، Offloading و Token Budget",
+      "book": {
+        "locator": "4:107–114;11:255–257",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D23",
+        "D69"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M09.07",
+      "title": "Evaluation، Privacy، Forgetting و Poisoning",
+      "book": {
+        "locator": "9:213–214;10:228–250",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D34",
+        "D15",
+        "D20"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M10.01",
+      "title": "Autonomy و Reliability",
+      "book": {
+        "locator": "5:115–118",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D33",
+        "P07"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M10.02",
+      "title": "LLM Call، Chain و Router",
+      "book": {
+        "locator": "5:118–133",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D33",
+        "D21"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M10.03",
+      "title": "Chaining، Parallelization و Orchestrator-Workers",
+      "book": {
+        "locator": "5:121–133;8:186–189",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D33",
+        "D21"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M10.04",
+      "title": "Agent Loop و Plan-Do از پایه",
+      "book": {
+        "locator": "6:136–143",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P03",
+        "D17"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M10.05",
+      "title": "ReAct، Always-call-tool-first و Agentic RAG",
+      "book": {
+        "locator": "6:139–148;10:217–223",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P03",
+        "D10",
+        "D33",
+        "A07",
+        "A08"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M10.06",
+      "title": "Plan-and-Execute، Replanning و Decomposition",
+      "book": {
+        "locator": "6:136–138",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P07",
+        "D33"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M10.07",
+      "title": "Reflection، Reflexion و Evaluator-Optimizer",
+      "book": {
+        "locator": "7:155–161",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P06",
+        "D33"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M10.08",
+      "title": "Search-based Planning و Termination",
+      "book": {
+        "locator": "6:136–138",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P17",
+        "D33"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M11.01",
+      "title": "create_agent و Harness",
+      "book": {
+        "locator": "6:139–143",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D17",
+        "D07",
+        "A07",
+        "A09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M11.02",
+      "title": "AgentState، Context Schema و Runtime",
+      "book": {
+        "locator": "4:101–107;6:139–143",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D17",
+        "D13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M11.03",
+      "title": "Lifecycle Hooks و Middleware",
+      "book": {
+        "locator": "6:139–153",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D11",
+        "D07"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M11.04",
+      "title": "Model/Tool Wrappers و Custom Middleware",
+      "book": {
+        "locator": "6:139–153",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D11",
+        "D09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M11.05",
+      "title": "Dynamic Prompts، Model Routing و Dynamic Tools",
+      "book": {
+        "locator": "5:125–133;6:148–153",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D11",
+        "D17",
+        "D09",
+        "A09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M11.06",
+      "title": "Structured Output Strategies",
+      "book": {
+        "locator": "8:173–176",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D19",
+        "D07",
+        "A08",
+        "A09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M11.07",
+      "title": "Retries، Fallbacks، Limits و Guardrails",
+      "book": {
+        "locator": "8:171–173;9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D11",
+        "D34",
+        "A10"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M11.08",
+      "title": "HITL، Streaming و Steering",
+      "book": {
+        "locator": "8:176–186",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D22",
+        "D11",
+        "D17"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M12.01",
+      "title": "چرا Multi-Agent؟",
+      "book": {
+        "locator": "7:165–170",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D12",
+        "D33"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M12.02",
+      "title": "Supervisor، Hierarchical و Manager-Worker",
+      "book": {
+        "locator": "7:167–170",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D12",
+        "D25"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M12.03",
+      "title": "Subagents، Delegation و Context Isolation",
+      "book": {
+        "locator": "7:161–170",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D12",
+        "D25"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M12.04",
+      "title": "Handoffs، Router و Skills",
+      "book": {
+        "locator": "7:165–170",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D12",
+        "D26"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M12.05",
+      "title": "Parallel و Async Coordination",
+      "book": {
+        "locator": "8:186–189",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D12",
+        "D31"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M12.06",
+      "title": "Shared State، Communication و Failure Modes",
+      "book": {
+        "locator": "7:161–170;8:186–189",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D21",
+        "D12"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M12.07",
+      "title": "Multi-agent Evaluation و Single-agent Baseline",
+      "book": {
+        "locator": "10:235–247",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D12"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M13.01",
+      "title": "Deep Agents SDK و create_deep_agent",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D03",
+        "D17",
+        "D59",
+        "A09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M13.02",
+      "title": "Planning و Long-horizon Execution",
+      "book": {
+        "locator": "6:136–138 (concept)",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D03",
+        "D70"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M13.03",
+      "title": "Filesystem، Backends و Context Offloading",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D24",
+        "D23"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M08.06"
+      ],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M13.04",
+      "title": "Sandboxes، Interpreters و Browser Use",
+      "book": {
+        "locator": "9:213–214 (security)",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D03",
+        "D24",
+        "D34"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M05.06"
+      ],
+      "note": "Interpreters beta; core uses controlled sandbox only.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M13.05",
+      "title": "Skills، Memory، Profiles، Retrieval و OpenWiki",
+      "book": {
+        "locator": "11:255–257 (concept)",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D26",
+        "D23",
+        "D03"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": "Profiles beta; OpenWiki availability and scope pending.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M13.06",
+      "title": "Static، Dynamic و Async Subagents",
+      "book": {
+        "locator": "7:165–170 (concept)",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D25",
+        "D03"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": "Dynamic subagents beta; stable alternative required.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M13.07",
+      "title": "Steering، Rubrics، Middleware و Recovery",
+      "book": {
+        "locator": "8:179–189 (concept)",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D03",
+        "D22",
+        "D11"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": "Grading rubrics and event streaming beta where relevant.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M13.08",
+      "title": "Deep Research، Managed و Self-hosted",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D03",
+        "D16",
+        "D70"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": "Managed Deep Agents beta; SDK path required.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M14.01",
+      "title": "MCP Architecture، Tools، Resources و Prompts",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D40",
+        "D27"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M14.02",
+      "title": "MCP Server و Client در Python",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D27",
+        "D40",
+        "D09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M05.02"
+      ],
+      "note": "langchain.mcp MCPAdapter beta; independent protocol lab required.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M14.03",
+      "title": "Transport، Sessions، Auth و Security",
+      "book": {
+        "locator": "9:213–214 (security)",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D40",
+        "D27",
+        "D56"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M14.04",
+      "title": "A2A، Agent Cards و Tasks",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D41"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M14.05",
+      "title": "ACP، AG-UI و Adapters",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D53",
+        "D54",
+        "D41"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M15.01",
+      "title": "Problem، MVP و Success Metrics",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "D33"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M15.02",
+      "title": "Chatbots و Copilots",
+      "book": {
+        "locator": "11:252–254",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D18",
+        "D33"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M15.03",
+      "title": "Collaborative Editing، Artifacts و Undo",
+      "book": {
+        "locator": "11:254–255",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D21",
+        "D13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M15.04",
+      "title": "Ambient Agents، Triggers و Jobs",
+      "book": {
+        "locator": "11:255–257;9:202–204",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D16",
+        "D13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M15.05",
+      "title": "Python UI، Streaming، Streamlit/Gradio",
+      "book": {
+        "locator": "8:176–179",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D42",
+        "D61",
+        "D08"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M15.06",
+      "title": "Trust، Feedback و Product Evaluation",
+      "book": {
+        "locator": "10:247–250;11:251–257",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D04"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M16.01",
+      "title": "Unit، Integration و E2E",
+      "book": {
+        "locator": "10:216–224,234–235",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D36",
+        "D64",
+        "D15"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M16.02",
+      "title": "Datasets، Ground Truth، Annotation و Leakage",
+      "book": {
+        "locator": "10:224–228",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M16.03",
+      "title": "Code-based و Human Evaluators",
+      "book": {
+        "locator": "10:228–234",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D64"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M16.04",
+      "title": "LLM Judge، Calibration و Pairwise",
+      "book": {
+        "locator": "10:228–234",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P23",
+        "D15",
+        "A09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M16.05",
+      "title": "RAG Evaluation و Groundedness",
+      "book": {
+        "locator": "10:217–223,228–234",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "P02"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M07.09"
+      ],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M16.06",
+      "title": "Agent Trajectories و Tool Calls",
+      "book": {
+        "locator": "10:235–247",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D04"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M10.04",
+        "M12.07"
+      ],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M16.07",
+      "title": "LangSmith Experiments و Online/Offline Evals",
+      "book": {
+        "locator": "10:224–250",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D60"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M16.08",
+      "title": "Regression، Ablation و Confidence Intervals",
+      "book": {
+        "locator": "10:234–247",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D39"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M17.01",
+      "title": "Logs، Metrics، Traces و Spans",
+      "book": {
+        "locator": "10:247–250",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D04",
+        "D47"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M17.02",
+      "title": "LangSmith Tracing، Tags و Debugging",
+      "book": {
+        "locator": "10:247–248",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D04",
+        "D60"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M04.07"
+      ],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M17.03",
+      "title": "Latency، Throughput، Tokens و Cost",
+      "book": {
+        "locator": "10:247–250",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D04",
+        "D39",
+        "A10"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M17.04",
+      "title": "Dashboards، Alerts، SLI/SLO و Incidents",
+      "book": {
+        "locator": "10:247–250",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D04",
+        "D47"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M17.05",
+      "title": "Feedback، Failure Mining و Regression Data",
+      "book": {
+        "locator": "10:248–250",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D04"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M17.06",
+      "title": "Continuous Improvement و Engine",
+      "book": {
+        "locator": "10:248–250",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D04",
+        "D06"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": "Engine availability and API pending; local feedback loop required.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M18.01",
+      "title": "Threat Modeling و Trust Boundaries",
+      "book": {
+        "locator": "9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D34"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M18.02",
+      "title": "Prompt Injection، Leakage و Excessive Agency",
+      "book": {
+        "locator": "9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D34",
+        "D09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M18.03",
+      "title": "Auth، RBAC و Least Privilege",
+      "book": {
+        "locator": "9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D34",
+        "D43"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M18.04",
+      "title": "Sandboxing، Tool Permissions و Approvals",
+      "book": {
+        "locator": "8:179–186;9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D22",
+        "D34",
+        "D24"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M11.08"
+      ],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M18.05",
+      "title": "PII، Isolation، Retention و Secrets",
+      "book": {
+        "locator": "9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D34",
+        "D04"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M18.06",
+      "title": "Model/Tool Gateway و Audit Trails",
+      "book": {
+        "locator": "9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D28",
+        "D29",
+        "D34"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": "LLM and Tool Gateway beta; local policy simulation mandatory.",
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M18.07",
+      "title": "Defensive Red Teaming و Supply Chain",
+      "book": {
+        "locator": "9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D34",
+        "D48"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M19.01",
+      "title": "FastAPI Backend",
+      "book": {
+        "locator": "9:197–200",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D43",
+        "D55"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M19.02",
+      "title": "Linux، Docker و Networking",
+      "book": {
+        "locator": "9:191–197",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D44",
+        "D56"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M19.03",
+      "title": "PostgreSQL، Redis و Persistent State",
+      "book": {
+        "locator": "9:193–197;9:201–204",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D45",
+        "D46",
+        "D13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M08.06"
+      ],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M19.04",
+      "title": "Workers، Queues، Retry و Idempotency",
+      "book": {
+        "locator": "9:201–204;8:186–189",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D46",
+        "D31",
+        "D13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M19.05",
+      "title": "Agent Server، Assistants، Threads، Runs و Scheduling",
+      "book": {
+        "locator": "9:200–205",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D16",
+        "D02"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M19.06",
+      "title": "Local، LangSmith و Self-hosted Deployment",
+      "book": {
+        "locator": "9:204–213",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D16",
+        "D44",
+        "A03",
+        "A04",
+        "A10"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M19.07",
+      "title": "Scaling، Caching، Limits و Backpressure",
+      "book": {
+        "locator": "9:202–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D16",
+        "D04"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M19.08",
+      "title": "CI/CD، Rollback، Backup و Recovery",
+      "book": {
+        "locator": "9:205–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D48",
+        "D44",
+        "D45"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M20.01",
+      "title": "مطالعه و نقد و بازتولید مقاله",
+      "book": {
+        "locator": null,
+        "verification": "supplemental"
+      },
+      "source_ids": [
+        "P01",
+        "P02",
+        "P03"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M20.02",
+      "title": "Advanced Retrieval، GraphRAG و Multimodal",
+      "book": {
+        "locator": "2:48–56 (concept)",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P04",
+        "P08",
+        "P09"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M06.08",
+        "M07.09"
+      ],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M20.03",
+      "title": "Reasoning، Test-time Compute و Verification",
+      "book": {
+        "locator": "6:136–138;7:155–161",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P17",
+        "P13"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M20.04",
+      "title": "Agent Learning و Memory Adaptation",
+      "book": {
+        "locator": "7:155–161",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P06",
+        "P07",
+        "P16"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [
+        "M09.05",
+        "M10.07"
+      ],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M20.05",
+      "title": "Long-horizon، Multi-agent و Computer-use Research",
+      "book": {
+        "locator": "7:165–170;11:255–257",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P18",
+        "P19",
+        "D70"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M20.06",
+      "title": "Benchmarks، Ablation و گزارش پژوهشی",
+      "book": {
+        "locator": "10:224–247",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P18",
+        "P19",
+        "D15"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M21.01",
+      "title": "Requirements، Architecture و Acceptance Criteria",
+      "book": {
+        "locator": "5:115–133;10:216–224",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D33",
+        "D34"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M21.02",
+      "title": "Core Service، Knowledge Layer و RAG",
+      "book": {
+        "locator": "2:23–56;3:57–92",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "P02",
+        "D10",
+        "D43"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M21.03",
+      "title": "Memory، Agent Runtime و Tools",
+      "book": {
+        "locator": "4:95–114;6:135–153",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D13",
+        "D17",
+        "D09",
+        "A07",
+        "A08"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M21.04",
+      "title": "Multi-agent، Deep Agents و Access Control",
+      "book": {
+        "locator": "7:155–170",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D12",
+        "D03",
+        "D34"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M21.05",
+      "title": "Evaluation، Observability و Security Tests",
+      "book": {
+        "locator": "10:215–250;9:213–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D15",
+        "D04",
+        "D34"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    },
+    {
+      "id": "M21.06",
+      "title": "Deployment، Load Testing، Docs و Release",
+      "book": {
+        "locator": "9:191–214",
+        "verification": "toc_locator_only; confirm body before authoring"
+      },
+      "source_ids": [
+        "D16",
+        "D48",
+        "D44"
+      ],
+      "source_verification": "page excerpts / abstract / candidate only; exact sections and implementation pending",
+      "additional_prerequisites_for_advanced_lab": [],
+      "note": null,
+      "review_state": "mapped_not_approved",
+      "api_version": null
+    }
+  ]
+}

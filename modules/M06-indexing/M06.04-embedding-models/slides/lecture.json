@@ -1,0 +1,127 @@
+{
+  "id": "M06.04",
+  "slides": [
+    {
+      "type": "title",
+      "title": "مدل‌های Embedding؛ از Sparse تا Dense",
+      "tag": "M06.04 · Embedding Models",
+      "body": "نمایش واژگانی و dense را مقایسه، هندسه و آموزش contrastive را درک و embedding واقعی دوزبانه ارزیابی کنید."
+    },
+    {
+      "type": "flow",
+      "title": "جریان مسئله",
+      "items": [
+        [
+          "Text",
+          "پرسش و سند"
+        ],
+        [
+          "Encode",
+          "بردار"
+        ],
+        [
+          "Rank",
+          "شباهت"
+        ],
+        [
+          "Evaluate",
+          "Recall و MRR"
+        ]
+      ],
+      "body": "شاهد، نتیجه و منشأ را جدا از نمایش عددی حفظ کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "Sparse و Dense",
+      "items": [
+        "Bag-of-words فراوانی واژه را ذخیره می‌کند؛ TF-IDF به واژه کم‌تکرار وزن بیشتر می‌دهد.",
+        "فضای sparse از vocabulary وابسته به corpus استفاده می‌کند.",
+        "Dense embedding خروجی مدل آموزش‌دیده است، نه فهرست معانی قابل خواندن هر بعد."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Contrastive learning",
+      "items": [
+        "در نمونه ساده، query به positive نزدیک و به negative دور می‌شود.",
+        "softmax روی شباهت‌های تقسیم‌شده بر temperature احتمال نسبی جفت مثبت را می‌سازد؛ loss منفی لگاریتم آن است.",
+        "این یک illustration از objective است و آموزش مدل embedding کامل نیست.",
+        "hard negative و false negative در کیفیت مهم‌اند."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "قرارداد مدل",
+      "items": [
+        "از embed_documents برای اسناد و embed_query برای پرسش استفاده کنید.",
+        "در بعضی مدل‌ها instruction و encoding این دو فرق دارد.",
+        "بردار مدل‌های متفاوت حتی با ابعاد برابر سازگار نیست.",
+        "نام و نسخه مدل، dimension و preprocessing را در schema/manifest ذخیره کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "ارزیابی دوزبانه",
+      "items": [
+        "Recall@k و MRR را روی پرسش‌های فارسی، انگلیسی و بین‌زبانی گزارش کنید.",
+        "برچسب‌ها باید قبل از مشاهده رتبه تعریف شوند.",
+        "چند پرسش ساختگی برای smoke test مناسب‌اند، نه benchmark مدل.",
+        "امتیاز cosine احتمال ارتباط نیست."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "هزینه و مهاجرت",
+      "items": [
+        "Embedding دسته‌ای سربار شبکه را کاهش می‌دهد؛ limits و خطاها را ثبت کنید.",
+        "cache key باید شامل متن و fingerprint مدل باشد.",
+        "مهاجرت مدل نیاز به ایندکس جدا و ارزیابی مقایسه‌ای دارد.",
+        "هیچ کلید یا داده شخصی در notebook ثبت نشود."
+      ]
+    },
+    {
+      "type": "code",
+      "title": "شروع آزمایش مستقل",
+      "code": "corpus = {\n    \"returns\": \"مهلت مرجوعی کالا هفت روز پس از دریافت است.\",\n    \"delivery\": \"تحویل سفارش در تهران دو روز کاری طول می‌کشد.\",\n    \"warranty\": \"ضمانت باتری دوازده ماه است.\",\n    \"refunds\": \"بازپرداخت بعد از تأیید مرجوعی انجام می‌شود.\",\n    \"shipping_en\": \"International shipping is not available.\",\n    \"returns_en\": \"Defective products may be returned within seven days.\",",
+      "body": "قطعه آغازین؛ اجرای کامل و آزمون‌ها در lab.ipynb."
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش و مشاهده",
+      "items": [
+        "۱. داده دوزبانه و برچسب‌های از پیش تعیین‌شده",
+        "۲. TF-IDF واقعی از پایه",
+        "۳. معیارها و مثال objective",
+        "۴. فراخوانی واقعی AvalAI",
+        "۵. مقایسه واقعی"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین مستقل",
+      "items": [
+        "واژه‌ای پرتکرار اضافه کنید و وزن IDF آن را بررسی کنید.",
+        "پرسش مترادف و انگلیسی را در baseline واژگانی و مدل واقعی مقایسه کنید.",
+        "یک embedding model سازگار دیگر انتخاب کنید و پس از ایندکس مستقل کیفیت و هزینه را ثبت کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "معیار بررسی پاسخ",
+      "items": [
+        "IDF با افزایش document frequency کاهش می‌یابد؛ تغییر vocabulary مستلزم محاسبه دوباره baseline است.",
+        "نتیجه sparse برای واژه ناموجود خالی است؛ نتیجه dense باید واقعاً از API گرفته و با qrels مقایسه شود.",
+        "هر مدل فضای برداری جدا دارد؛ طول بردار و نام مدل را ثبت و qrels ثابت را استفاده کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۲، صفحات ۲۵–۲۹، ۳۶–۳۹.",
+        "مستندات و پژوهش‌های اصلی در references.md.",
+        "اجرای خارجی و رندر نیازمند تأیید جداگانه است."
+      ]
+    }
+  ]
+}

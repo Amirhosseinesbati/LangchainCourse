@@ -1,0 +1,80 @@
+{
+  "id": "M05.03",
+  "slides": [
+    {
+      "type": "title",
+      "title": "قرارداد ابزار و ارتباط نتیجه با درخواست",
+      "body": "schema واقعی ابزار، آرگومان پیشنهادی مدل و ToolMessage متناظر را از ابتدا اجرا کنید.",
+      "tag": "M05.03"
+    },
+    {
+      "type": "flow",
+      "title": "نقشه اجرای مفهوم",
+      "items": [
+        [
+          "AIMessage",
+          "call id"
+        ],
+        [
+          "Validate",
+          "آرگومان"
+        ],
+        [
+          "Tool",
+          "نتیجه"
+        ],
+        [
+          "ToolMessage",
+          "همان id"
+        ]
+      ],
+      "body": "schema واقعی ابزار، آرگومان پیشنهادی مدل و ToolMessage متناظر را از ابتدا اجرا کنید."
+    },
+    {
+      "type": "cards",
+      "title": "نکات کلیدی",
+      "items": [
+        [
+          "Name",
+          "ابزار مشخص"
+        ],
+        [
+          "Arguments",
+          "ورودی معتبر"
+        ],
+        [
+          "Call ID",
+          "ارتباط درخواست"
+        ],
+        [
+          "Result",
+          "شاهد اجرا"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "title": "کد اصلی",
+      "code": "for call in ai.tool_calls:\n    args = StockArgs.model_validate(call['args'])\n    value = read_stock.invoke(args.model_dump())\n    history.append(ToolMessage(\n        content=value, tool_call_id=call['id']))",
+      "body": "قطعه منتخب؛ تنظیم مدل و تعریف ابزارها در نوت‌بوک مستقل."
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش",
+      "items": [
+        "فراخوانی دو SKU را مشاهده کنید. اگر فقط یکی خوانده شد، ادعای تکمیل هر دو را نپذیرید؛ test-a و test-b را جابه‌جا و correlation را بررسی کنید.",
+        "حداکثر 2 درخواست واقعی؛ در صورت شکست، خطا را ثبت کنید.",
+        "نتیجه ابزار و پاسخ نهایی را جدا بررسی کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "مرور",
+      "items": [
+        "شناسه هر درخواست مستقل است؛ نام یکسان ابزار کافی نیست.",
+        "فراخوانی مدل مجوز اجرا نیست.",
+        "منابع و جزئیات در جزوه."
+      ]
+    }
+  ]
+}

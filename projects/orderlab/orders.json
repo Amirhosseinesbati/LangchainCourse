@@ -1,0 +1,47 @@
+[
+  {
+    "id": "A01",
+    "item": " book ",
+    "quantity": 2
+  },
+  {
+    "id": "A02",
+    "item": "pen",
+    "quantity": 3
+  },
+  {
+    "id": "A03",
+    "item": "Book",
+    "quantity": 4
+  },
+  {
+    "id": "A01",
+    "item": "pen",
+    "quantity": 99
+  },
+  {
+    "id": "A04",
+    "item": "paper",
+    "quantity": 0
+  },
+  {
+    "id": "A05",
+    "item": "pen",
+    "quantity": true
+  },
+  {
+    "id": "A06",
+    "item": "paper",
+    "quantity": 5
+  },
+  {
+    "id": "A07",
+    "item": "",
+    "quantity": 1
+  },
+  {
+    "id": "A08",
+    "item": "pen",
+    "quantity": 2
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "id": "M07.08",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Corrective، Adaptive، Agentic، Graph و Multimodal RAG",
+      "tag": "M07.08 · RAG",
+      "body": "الگوهای retrieval تطبیقی و اصلاحی را در workflow محدود اجرا و Graph و Multimodal را با مثال واقعی و مرز ادعا بشناسید."
+    },
+    {
+      "type": "flow",
+      "title": "معماری درس",
+      "items": [
+        [
+          "Route",
+          "پیچیدگی"
+        ],
+        [
+          "Retrieve",
+          "متن / graph / تصویر"
+        ],
+        [
+          "Grade",
+          "کافی؟"
+        ],
+        [
+          "Repair",
+          "محدود یا امتناع"
+        ]
+      ],
+      "body": "مرحله retrieval و شواهد را از generation و صحت جدا کنید."
+    },
+    {
+      "type": "bullets",
+      "title": "Corrective RAG",
+      "items": [
+        "در CRAG ارزیاب retrieval کیفیت را بررسی و اقدام اصلاحی مانند retrieval دیگر و پالایش اطلاعات را انتخاب می‌کند.",
+        "کتاب self-corrective loop با grade و rewrite را مطرح می‌کند.",
+        "نمونه ما loop محدود محلی است؛ وب بیرونی و مدل evaluator مقاله بازتولید نشده‌اند."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Adaptive RAG",
+      "items": [
+        "سطح پیچیدگی پرسش می‌تواند مسیر بدون retrieval، یک‌مرحله‌ای یا چندمرحله‌ای تعیین کند.",
+        "سیاست کسب‌وکار نیاز به grounding دارد حتی اگر پرسش ساده باشد.",
+        "classifier خطاپذیر است؛ route و سقف هزینه را ثبت کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Agentic RAG",
+      "items": [
+        "مدل ممکن است ابزار retrieval را انتخاب کند؛ autonomy هزینه و فضای خطا را افزایش می‌دهد.",
+        "tool باید scope ثابت، خروجی محدود و recursion/iteration limit داشته باشد.",
+        "M08 گراف را عمیق‌تر بررسی می‌کند.",
+        "این درس agent محدود و graph ساده دارد."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Graph RAG",
+      "items": [
+        "گراف entity/relation برای سؤال رابطه‌ای یا global summary مفید است.",
+        "نمونه traversal روی داده تألیفی و provenance اجرا می‌شود، نه پیاده‌سازی community summarization مقاله Microsoft GraphRAG.",
+        "استخراج entity خود به ارزیابی نیاز دارد."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Multimodal RAG",
+      "items": [
+        "جدول یا تصویر ممکن است اطلاعاتی داشته باشد که متن از دست می‌دهد.",
+        "مسیر نمونه تصویر واقعی تولید می‌کند، metadata تصویر را بازیابی و تصویر را به مدل vision می‌دهد.",
+        "مدل باید modality را پشتیبانی کند؛ کیفیت OCR و استدلال بصری جدا سنجیده می‌شود."
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "قرارداد ارزیابی",
+      "items": [
+        [
+          "Input",
+          "پرسش واقعی"
+        ],
+        [
+          "Corpus",
+          "داده تألیفی"
+        ],
+        [
+          "Evidence",
+          "شناسه و متن"
+        ],
+        [
+          "Failure",
+          "ثبت خطا"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "آزمایش عملی",
+      "items": [
+        "۱. workflow اصلاحی واقعی با LangGraph و heuristic",
+        "۲. Graph traversal با provenance، نه Microsoft GraphRAG کامل",
+        "۳. adaptive routing محدود و تصویر واقعی",
+        "۴. Agentic RAG واقعی با ابزار فقط‌خواندنی و سقف iteration",
+        "۵. Multimodal واقعی؛ AVALAI_VISION_MODEL باید سازگار باشد"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "loop بدون نتیجه را با سقف دو تلاش آزمایش کنید.",
+        "یک مسیر دو یالی با منشأ هر یال استخراج کنید.",
+        "agent و 2-Step را از لحاظ تعداد ابزار و latency مقایسه کنید؛ خروجی تصویر را با مقدار مرجع بسنجید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "راهنمای پاسخ",
+      "items": [
+        "شرط توقف باید صریح باشد؛ هیچ loop نامحدود نباشد.",
+        "هر یال یک source دارد؛ مسیر بدون شاهد تولید نشود.",
+        "فقط پس از اجرای live نتیجه مقایسه و خطا ثبت شود؛ مثال بصری بنچمارک نیست."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "منابع و مرز ادعا",
+      "items": [
+        "Learning LangChain، فصل ۳ و بخش مرتبط فصل ۱۰.",
+        "پژوهش‌ها و مستندات در references.md.",
+        "تست‌های مدل واقعی و بازبینی رسانه جدا هستند."
+      ]
+    }
+  ]
+}

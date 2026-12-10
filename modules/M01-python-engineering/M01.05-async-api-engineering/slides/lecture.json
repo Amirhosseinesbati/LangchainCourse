@@ -1,0 +1,90 @@
+{
+  "id": "M01.05",
+  "slides": [
+    {
+      "type": "title",
+      "title": "HTTP و همزمانی؛ از درخواست تا پاسخ",
+      "label": "CORE",
+      "tag": "Request\n→ Await\n→ Response",
+      "body": "درخواست واقعی محلی، انتظار همزمان، timeout و retry کنترل‌شده را اجرا کنید."
+    },
+    {
+      "type": "cards",
+      "title": "اجزای API",
+      "items": [
+        [
+          "Method",
+          "نوع عملیات"
+        ],
+        [
+          "Headers",
+          "metadata و auth"
+        ],
+        [
+          "Body",
+          "داده درخواست"
+        ],
+        [
+          "Status",
+          "وضعیت پاسخ"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Coroutine و Task",
+      "items": [
+        "async def یک coroutine تعریف می‌کند.",
+        "await برای انتظار غیرمسدودکننده",
+        "TaskGroup برای چرخه عمر گروه",
+        "CPU-bound را با I/O-bound اشتباه نگیرید."
+      ]
+    },
+    {
+      "type": "code",
+      "title": "اجرای هم‌زمان دو کار",
+      "code": "async def read_item(i):\n    await asyncio.sleep(0.01)\n    return i * 2\nresults = await asyncio.gather(\n    read_item(1), read_item(2))\nprint(results)",
+      "body": "انتظار کنترل‌شده برای فهم concurrency؛ آزمایش HTTP واقعی جداست."
+    },
+    {
+      "type": "cards",
+      "title": "کنترل اجرا",
+      "items": [
+        [
+          "Semaphore",
+          "سقف کار فعال"
+        ],
+        [
+          "Timeout",
+          "سقف انتظار"
+        ],
+        [
+          "Retry",
+          "تلاش محدود"
+        ],
+        [
+          "Cancellation",
+          "توقف و پاک‌سازی"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "تمرین",
+      "items": [
+        "خطای موقت و دائمی شبیه‌سازی کنید.",
+        "تعداد تلاش‌ها را اندازه بگیرید.",
+        "برای عملیات نوشتنی سیاست جدا تعریف کنید."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "مرور قبل از تمرین",
+      "items": [
+        "همزمانی، timeout و retry مسائل متفاوتی هستند.",
+        "مثال حل‌شده و پاسخ خودآزمایی را در جزوه مرور کنید.",
+        "نوت‌بوک مستقل را از ابتدا اجرا کنید."
+      ]
+    }
+  ]
+}
